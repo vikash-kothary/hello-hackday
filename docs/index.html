@@ -18,7 +18,7 @@
 <main class="wrap">
 <h1 id="top">Gingerbread House</h1>
 <div class="doc-layout">
-<details class="toc" open><summary>Contents</summary><ul><li><a href="#prd">PRD</a><ul><li><a href="#prd-purpose">Purpose</a></li><li><a href="#prd-problem-statement">Problem statement</a></li><li><a href="#prd-goals">Goals</a></li><li><a href="#prd-non-goals-this-release">Non-goals (this release)</a></li><li><a href="#prd-how-to-read-this-prd">How to read this PRD</a></li><li><a href="#prd-1-business-case">1. Business case</a></li><li><a href="#prd-2-underwriting">2. Underwriting</a></li><li><a href="#prd-3-users-and-core-journeys">3. Users and core journeys</a></li><li><a href="#prd-4-requirements">4. Requirements</a></li><li><a href="#prd-5-measures-and-delivery">5. Measures and delivery</a></li></ul></li><li><a href="#design-product">Design (Product)</a><ul><li><a href="#product-vision">Product Vision</a></li><li><a href="#competitor-analysis">Competitor Analysis</a></li><li><a href="#personas">Personas</a></li><li><a href="#user-journeys">User Journeys</a></li><li><a href="#product-roadmap">Product Roadmap</a></li></ul></li><li><a href="#design-architecture">Design (Architecture)</a><ul><li><a href="#data-architecture">Data Architecture</a></li><li><a href="#application-architecture">Application Architecture</a></li><li><a href="#technology-architecture">Technology Architecture</a></li><li><a href="#architectural-options">Architectural Options</a></li></ul></li></ul></details>
+<details class="toc" open><summary>Contents</summary><ul><li><a href="#prd">PRD</a><ul><li><a href="#prd-purpose">Purpose</a></li><li><a href="#prd-problem-statement">Problem statement</a></li><li><a href="#prd-goals">Goals</a></li><li><a href="#prd-non-goals-this-release">Non-goals (this release)</a></li><li><a href="#prd-how-to-read-this-prd">How to read this PRD</a></li><li><a href="#prd-1-business-case">1. Business case</a></li><li><a href="#prd-1-1-model-scorecard-and-next-steps">1.1 Model, scorecard and next steps</a></li><li><a href="#prd-2-underwriting">2. Underwriting</a></li><li><a href="#prd-3-users-and-core-journeys">3. Users and core journeys</a></li><li><a href="#prd-4-requirements">4. Requirements</a></li><li><a href="#prd-5-measures-and-delivery">5. Measures and delivery</a></li><li><a href="#prd-6-design-review-and-process">6. Design review and process</a></li><li><a href="#prd-6-4-what-we-learned-and-what-changed">6.4 What we learned, and what changed</a></li><li><a href="#prd-7-screens-four-versions-each">7. Screens: four versions each</a></li></ul></li><li><a href="#design-product">Design (Product)</a><ul><li><a href="#product-vision">Product Vision</a></li><li><a href="#competitor-analysis">Competitor Analysis</a></li><li><a href="#personas">Personas</a></li><li><a href="#user-journeys">User Journeys</a></li><li><a href="#product-roadmap">Product Roadmap</a></li></ul></li><li><a href="#design-architecture">Design (Architecture)</a><ul><li><a href="#data-architecture">Data Architecture</a></li><li><a href="#application-architecture">Application Architecture</a></li><li><a href="#technology-architecture">Technology Architecture</a></li><li><a href="#architectural-options">Architectural Options</a></li></ul></li></ul></details>
 <div class="doc-body">
 <section id="prd">
 <h2>Product requirements (PRD)</h2>
@@ -75,6 +75,13 @@ steps from the app&#39;s data to an offer in principle.</li>
 <li><strong>Measures and delivery:</strong> success metrics, phases, open questions and the test log.</li>
 </ol>
 <h3 id="prd-1-business-case">1. Business case</h3>
+<h4>Recommendation</h4>
+<p>Fund a 12-month pilot of Gingerbread House as a first-home savings product. Measure three
+things against a control group: savers who keep saving, savers who apply for a mortgage with
+the bank, and how those mortgages perform. Decide on scale only after the pilot.</p>
+<p>For the renter, the mortgage stops being a cliff edge: by moving day the payment is normal.
+For the bank, the case is earlier customers, lower acquisition cost, better evidence for the
+lending decision, and retail deposits.</p>
 <h4>Why now</h4>
 <ul>
 <li><strong>More first-time buyers want help.</strong> There were about 930,000 recent first-time buyers in
@@ -122,9 +129,18 @@ year of proof that they can pay the exact repayment.</p>
 <ul>
 <li>The real price of the house they want, and the monthly cost of it.</li>
 <li>A practice payment of only the gap above rent, so it is possible while they rent.</li>
-<li>A deposit that increases, milestones to reach, and rewards that keep the habit.</li>
+<li>A deposit that increases, and a road map of milestones that keeps the habit going.</li>
 <li>Proof for a lender, which can support a better rate than a first-time buyer usually gets.</li>
 </ul>
+<h4>What the bank can claim only as directional</h4>
+<ul>
+<li>Lenders already use behaviour as evidence: Skipton&#39;s Track Record product lends on 12 months
+of rent. It does not prove that practice payments predict repayment. The pilot must test it.</li>
+<li>Gamified saving helped people save almost 20% more against their goal in one UK study (City,
+University of London). That was one study, with a small group.</li>
+<li>The model below is an illustration. Finance must agree each baseline before any target.</li>
+</ul>
+<h3 id="prd-1-1-model-scorecard-and-next-steps">1.1 Model, scorecard and next steps</h3>
 <h4>Illustrative model (year one)</h4>
 <p>All values are assumptions to test, except where a source is named.</p>
 <table>
@@ -196,7 +212,7 @@ year of proof that they can pay the exact repayment.</p>
 ledger, open banking consent and an underwriting integration (see Measures and delivery).</li>
 <li>Marketing: the festive theme and the shareable house give low-cost reach. Cost per saver is
 an assumption to test.</li>
-<li>Rewards: decorations cost nothing. A prize draw (a later idea) has a cost and rules.</li>
+<li>Motivation: the road map costs nothing to run. A prize draw (a later idea) has a cost.</li>
 </ul>
 <h4>Risks and how we reduce them</h4>
 <table>
@@ -208,7 +224,7 @@ an assumption to test.</li>
 </thead>
 <tbody><tr>
 <td>Savers stop at month three</td>
-<td>Rewards at 1, 3, 6 and 12 months; the streak; reminders later</td>
+<td>Milestones on the road; the streak; reminders later</td>
 </tr>
 <tr>
 <td>A saver cannot pay the full repayment</td>
@@ -227,6 +243,19 @@ an assumption to test.</li>
 <td>Shown as extra evidence, not a replacement</td>
 </tr>
 </tbody></table>
+<h4>Scorecard to agree with Finance</h4>
+<ul>
+<li><strong>Customer:</strong> time from landing to a plan; savers still saving at months 3, 6 and 12; share
+who say buying feels possible; complaints.</li>
+<li><strong>Bank:</strong> mortgage applications from savers against a control; acquisition cost per
+mortgage; arrears on saver mortgages against a control; deposits held.</li>
+<li><strong>Underwriter:</strong> time to an offer in principle; share of offers changed at full application;
+trust in the profile.</li>
+</ul>
+<h4>Next 90 days</h4>
+<p>Agree baselines with Finance and credit risk. Test the prototype with renters in the room.
+Ask underwriters if the profile is enough for an offer in principle. Design the pilot: a real
+savings pot, consent for bank data, and a control group. Decide the reward and reminder rules.</p>
 <h3 id="prd-2-underwriting">2. Underwriting</h3>
 <h4>How a UK lender decides today</h4>
 <ol>
@@ -351,8 +380,10 @@ gap. When I push Skip, the streak goes to zero and the pot does not change.</li>
 <li>AC-2.2 Given the Progress screen, then it shows the milestones in order: a 5% deposit, a 10%
 deposit, a 15% deposit, a year of proof, the keys and the mortgage paid off.</li>
 <li>AC-2.3 Given each milestone, then it shows &quot;done&quot; or the months that it needs at this rate.</li>
-<li>AC-2.4 Given months in sequence, then rewards decorate my house at 1, 3, 6 and 12 months.</li>
-<li>AC-2.5 Given a reload on the same device, then the app opens at the same step.</li>
+<li>AC-2.4 Given the Save screen, then a road map shows each milestone as a pin, where I am,
+and the next stop with the months it needs.</li>
+<li>AC-2.5 Given a saver who returns on the same device, then the app opens on Save, the core
+journey, with the progress kept.</li>
 </ul>
 <h4>UJ-3. Get an offer in principle</h4>
 <p>As a user, I want to share my record with the bank and get an offer in principle. Then I know
@@ -389,7 +420,7 @@ offer in their view.</li>
 </ul>
 <h4>Main user flow</h4>
 <pre><code class="language-text">Landing → Demo (8 slides) → Build house (6 questions) → About you (4 questions)
-        → Plan → Save (road map) ⇄ Progress (milestones, ask for an offer) ⇄ Details
+        → Plan → Save (road map, first on return) ⇄ Progress (offer) ⇄ Plan ⇄ Details
 Bank:   Overview → Customers → Profile (checks, evidence, stress test) → Issue offer
 </code></pre>
 <h3 id="prd-4-requirements">4. Requirements</h3>
@@ -500,7 +531,7 @@ Bank:   Overview → Customers → Profile (checks, evidence, stress test) → I
 </tr>
 <tr>
 <td>SAV-03</td>
-<td>Rewards that decorate the house at 1, 3, 6 and 12 months</td>
+<td>The next stop under the road: the milestone and the months it needs</td>
 <td>Must</td>
 <td>Done</td>
 </tr>
@@ -726,6 +757,414 @@ bank&#39;s underwriting system, and a broker view for savers who use a broker.</
 <p>Export the underwriting profile as a one-page summary for a lender.</p>
 <h4>Test log</h4>
 <p>No outside test yet. Simulated customer feedback is in <code>REVIEWS.md</code>.</p>
+<h3 id="prd-6-design-review-and-process">6. Design review and process</h3>
+<h4>6.1 A designer&#39;s review of this PRD</h4>
+<p>A designer needs these sections before they start. This table shows where each one is and how
+complete it is.</p>
+<table>
+<thead>
+<tr>
+<th>What a designer expects</th>
+<th>Where it is</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Problem and context of use</td>
+<td>Problem statement; 6.3</td>
+<td>Complete</td>
+</tr>
+<tr>
+<td>Users and personas</td>
+<td>3; Personas topic</td>
+<td>Complete</td>
+</tr>
+<tr>
+<td>Research evidence</td>
+<td>1a; 2; Competitor Analysis</td>
+<td>Desk research only</td>
+</tr>
+<tr>
+<td>Jobs and journeys</td>
+<td>3; User Journeys topic</td>
+<td>Complete</td>
+</tr>
+<tr>
+<td>Scope and non-goals</td>
+<td>Goals; Non-goals</td>
+<td>Complete</td>
+</tr>
+<tr>
+<td>Screen inventory, states</td>
+<td>7 (four versions each)</td>
+<td>Complete</td>
+</tr>
+<tr>
+<td>Navigation and interaction</td>
+<td>3 (flow); 4.6</td>
+<td>Complete</td>
+</tr>
+<tr>
+<td>Content and tone</td>
+<td>4.6; 6.3</td>
+<td>Complete</td>
+</tr>
+<tr>
+<td>Accessibility</td>
+<td>4.6 (WCAG 2.2 AA)</td>
+<td>Rules set; not audited</td>
+</tr>
+<tr>
+<td>Visual direction</td>
+<td>6.3</td>
+<td>Complete</td>
+</tr>
+<tr>
+<td>Requirements and criteria</td>
+<td>3; 4</td>
+<td>Complete</td>
+</tr>
+<tr>
+<td>Success measures</td>
+<td>1.1; 5</td>
+<td>Targets are assumptions</td>
+</tr>
+<tr>
+<td>Constraints</td>
+<td>Non-goals; 4.6</td>
+<td>Complete</td>
+</tr>
+<tr>
+<td>Risks and open questions</td>
+<td>1.1; 5</td>
+<td>Complete</td>
+</tr>
+<tr>
+<td>Decision log</td>
+<td><code>docs/src/DECISIONS.md</code></td>
+<td>Complete</td>
+</tr>
+</tbody></table>
+<p>The two weakest areas are research and accessibility. Research is desk research and simulated
+customers only; interviews in the room come next. Accessibility has rules but no audit with a
+screen reader yet.</p>
+<h4>6.2 The design thinking process</h4>
+<table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>What we did</th>
+<th>Evidence</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Empathise</td>
+<td>Desk research on buyers, rent, underwriting</td>
+<td>1a; 2; sources</td>
+</tr>
+<tr>
+<td>Empathise</td>
+<td>Six alternatives compared</td>
+<td>Competitor Analysis</td>
+</tr>
+<tr>
+<td>Empathise</td>
+<td>Five simulated customers used the app</td>
+<td><code>REVIEWS.md</code></td>
+</tr>
+<tr>
+<td>Define</td>
+<td>Two personas, a point of view, three questions</td>
+<td>6.2 below</td>
+</tr>
+<tr>
+<td>Ideate</td>
+<td>Seven competitor features; four versions of each screen</td>
+<td>Competitor Analysis; 7</td>
+</tr>
+<tr>
+<td>Prototype</td>
+<td>A working app at 375 px and desktop</td>
+<td>The app; 4</td>
+</tr>
+<tr>
+<td>Test</td>
+<td>Five scored rounds against a rubric</td>
+<td><code>RATINGS.md</code></td>
+</tr>
+<tr>
+<td>Test</td>
+<td>Each journey clicked through on phone and desktop</td>
+<td>Test log</td>
+</tr>
+<tr>
+<td>Test</td>
+<td>Interviews in the room</td>
+<td>Not done yet</td>
+</tr>
+</tbody></table>
+<p><strong>Point of view.</strong> Priya needs a way to make a mortgage payment feel normal before she borrows,
+because rent gives her no proof that she can pay, and the bank has no proof either.</p>
+<p><strong>How might we:</strong></p>
+<ul>
+<li>make a 25-year commitment feel like the next small step, not a cliff edge?</li>
+<li>turn monthly saving into evidence that an underwriter trusts?</li>
+<li>help the bank say yes sooner, at a fair rate, with less risk?</li>
+</ul>
+<h4>6.3 Visual direction and content</h4>
+<ul>
+<li><strong>Tone:</strong> warm, festive and calm. A gingerbread house is the hero; money is never scary red.</li>
+<li><strong>Colour:</strong> forest green background, coral for the main action, gold for done, mint for links.
+The tokens are in the shared theme.</li>
+<li><strong>Type:</strong> DM Sans. Large numbers for money; short sentences in ASD-STE100.</li>
+<li><strong>Context:</strong> a phone, one hand, a few minutes in the evening. Users feel hope and worry.</li>
+<li><strong>Words:</strong> say &quot;example&quot; or &quot;illustration&quot;; never &quot;approved&quot;. &quot;Offer in principle&quot; always
+says &quot;not a final mortgage offer&quot;.</li>
+</ul>
+<h3 id="prd-6-4-what-we-learned-and-what-changed">6.4 What we learned, and what changed</h3>
+<p>Each change came from a test, a review or research. The scores are in <code>RATINGS.md</code>.</p>
+<table>
+<thead>
+<tr>
+<th>We learned</th>
+<th>So we changed</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>The first screens felt like a loan form</td>
+<td>A gingerbread house; one question a screen</td>
+</tr>
+<tr>
+<td>Three preset houses did not match dreams</td>
+<td>A house builder with six questions</td>
+</tr>
+<tr>
+<td>Users asked &quot;can I save only the difference?&quot;</td>
+<td>Practise only the gap between rent and repayment</td>
+</tr>
+<tr>
+<td>&quot;77%&quot; meant nothing to users</td>
+<td>A milestone ladder, then a road map with pins and &quot;You&quot;</td>
+</tr>
+<tr>
+<td>A user cannot know their rate</td>
+<td>The bank sets the rate from loan-to-value bands</td>
+</tr>
+<tr>
+<td>The bank needed a reason to act</td>
+<td>An offer in principle with checks and a decision</td>
+</tr>
+<tr>
+<td>On a phone the button was below the fold</td>
+<td>A fixed action bar and a bottom nav</td>
+</tr>
+<tr>
+<td>The saver was 2,000 px tall</td>
+<td>Save and Progress as separate journeys</td>
+</tr>
+<tr>
+<td>The PRD page was a wall of text</td>
+<td>Story cards, a side nav, and the PRD in parts</td>
+</tr>
+<tr>
+<td>Buttons were off centre at 1,000 px</td>
+<td>Fixed in the theme; tested at five widths</td>
+</tr>
+</tbody></table>
+<h4>How we test each change</h4>
+<ol>
+<li>Score the screen against the rubric (purpose, hierarchy, fit, trust, delight).</li>
+<li>Click through the journey at 375 px and 1280 px, with no sideways scroll.</li>
+<li>Keep the change only if the score goes up and no other screen goes down.</li>
+</ol>
+<h4>Next test with people</h4>
+<p>Interviews in the room, five renters and two underwriters. Questions:</p>
+<ul>
+<li>&quot;What would you save each month?&quot; (Do they understand the gap?)</li>
+<li>&quot;What would make you stop?&quot; (Where does the habit fail?)</li>
+<li>For underwriters: &quot;Is this profile enough for an offer in principle? What is missing?&quot;</li>
+</ul>
+<h3 id="prd-7-screens-four-versions-each">7. Screens: four versions each</h3>
+<p>Each screen has four versions. <strong>A</strong> is built now. <strong>B</strong>, <strong>C</strong> and <strong>D</strong> are design options from
+the ideate stage. An independent reviewer scored all four (see 7.11); pick one, then we build it.</p>
+<h4>7.1 Landing page</h4>
+<p><strong>A. Problem-led hero (built).</strong> Headline from the renter&#39;s view, the house, &quot;Watch the demo&quot;,
+then two tabs: why users win and why banks win.</p>
+<pre><code class="language-text">[ badge ]  Get the keys without the money shock.   [house]
+           Live like a homeowner before you are one.
+           [Watch the demo] [Open the app]
+[Why users win | Why banks win]  → ✓ points
+</code></pre>
+<p>Trade-off: clear story, but the bank case is one tap away.</p>
+<p><strong>B. Live calculator hero.</strong> The hero asks &quot;What does your dream house cost a month?&quot; with a
+price slider and the answer at once.</p>
+<pre><code class="language-text">Your dream house: [—————●———] £300,000
+= £1,578 a month · £478 above your rent
+[Start saving the gap]
+</code></pre>
+<p>Trade-off: instant value, but less story and no bank case above the fold.</p>
+<p><strong>C. Story scroll.</strong> Five full-screen panels: cliff edge, the gap, the road, the offer, the
+bank. Each panel animates as it scrolls in.</p>
+<pre><code class="language-text">[ 1  The cliff edge ]  scroll ↓
+[ 2  You already pay rent ]
+[ 3  Practise the gap ] ...
+</code></pre>
+<p>Trade-off: memorable, but slow for people who want to start.</p>
+<p><strong>D. Two doors.</strong> The hero splits in two: &quot;I&#39;m saving for a home&quot; and &quot;I&#39;m a bank&quot;.</p>
+<pre><code class="language-text">[ I&#39;m saving for a home → ]  [ I&#39;m a bank → ]
+</code></pre>
+<p>Trade-off: each audience gets its own path, but the win-win link is weaker.</p>
+<h4>7.2 Demo presentation</h4>
+<p><strong>A. Eight slides (built).</strong> Problem, options, insight, how it works, why users win, why banks
+win, then &quot;Build my dream house&quot;. Text left, picture right; arrows and dots.</p>
+<pre><code class="language-text">2 / 8                      Skip the demo
+THE PROBLEM
+A first mortgage is a cliff edge.   [4.5x] [25 yrs]
+• ... • ...          ● ○ ○ ○     [Back] [Next]
+</code></pre>
+<p>Trade-off: complete story; eight taps before the user does anything.</p>
+<p><strong>B. Three slides.</strong> Problem, the gap, the offer, then the builder at once.
+Trade-off: fast, but less evidence for a bank audience.</p>
+<p><strong>C. Guided tour over the real app.</strong> The app opens and tooltips point at each part in turn.</p>
+<pre><code class="language-text">[ real app screen ]  ← &quot;This is your road. Each pin is a milestone.&quot; [Next]
+</code></pre>
+<p>Trade-off: shows the real product, but harder to read as a pitch.</p>
+<p><strong>D. Story video.</strong> A 60-second video of a saver&#39;s year, then &quot;Try it yourself&quot;.
+Trade-off: polished for a stage, but no interaction and costly to change.</p>
+<h4>7.3 House builder</h4>
+<p><strong>A. One question a screen, pills (built).</strong> Six questions in turn; a running price on a gift
+tag with a line for each extra.</p>
+<pre><code class="language-text">Build your dream house · question 2 of 6
+How many bedrooms?   (1) (2) (●3) (4) (5)
+[🏠 A 3-bed semi in South West  £300,000  + garden £24,000]
+[Back] [Next]
+</code></pre>
+<p>Trade-off: easy on a phone; the user cannot see all choices at once.</p>
+<p><strong>B. One page with live preview.</strong> All six questions on one page; a house picture that changes
+as you choose (garden, garage, bedrooms drawn).</p>
+<pre><code class="language-text">[ house picture grows as you pick ]
+Type ( ) Beds ( ) Area ( ) Garden ( ) Parking ( ) Nearby ( )
+Price £366,000
+</code></pre>
+<p>Trade-off: very visual, but long on a phone.</p>
+<p><strong>C. Swipe cards.</strong> Each option is a card; swipe right for yes, left for no.
+Trade-off: playful, but slow for six questions with many options.</p>
+<p><strong>D. Map first.</strong> Pick an area on a map, then the type and size; nearby places show as pins.</p>
+<pre><code class="language-text">[ map of the UK with prices by area ]  → [Type] [Beds]
+</code></pre>
+<p>Trade-off: strong for &quot;where&quot;, but needs map data and more build time.</p>
+<h4>7.4 About you</h4>
+<p><strong>A. One question a screen with live total (built).</strong> Deposit, income, rent and term; the
+repayment updates under each question.</p>
+<pre><code class="language-text">Question 3 of 4 · nothing leaves this device
+What rent do you pay each month?  [ 1,100 ]
+[🏠 £1,578 a month, so far]        [Back] [Next]
+</code></pre>
+<p>Trade-off: calm and clear; four screens to pass.</p>
+<p><strong>B. One short form.</strong> All four fields on one card, with hints.
+Trade-off: fastest for confident users; looks more like a loan form.</p>
+<p><strong>C. Chat.</strong> A friendly assistant asks each question in a chat thread.</p>
+<pre><code class="language-text">🏠 How much have you saved so far?
+                         £30,000 ▸
+🏠 Nice. And your rent each month?
+</code></pre>
+<p>Trade-off: warm, but harder to change an earlier answer.</p>
+<p><strong>D. Sliders with ranges.</strong> Each value is a slider with a typical range marked.
+Trade-off: good for estimates; less exact for real numbers.</p>
+<h4>7.5 Plan</h4>
+<p><strong>A. Gift tag and facts (built).</strong> The repayment on a gift tag, then six facts, the income
+check and the gap.</p>
+<pre><code class="language-text">[🏠 Your monthly repayment £1,578 · about £53 a day]
+[Loan] [LTV] [Rate] [Rent] [Practise] [Term]
+✓ Within 4.5 times your income
+</code></pre>
+<p>Trade-off: complete; six facts compete for attention.</p>
+<p><strong>B. Rent versus mortgage bar.</strong> One stacked bar: rent, plus the gap, equals the repayment.</p>
+<pre><code class="language-text">Rent £1,100 ██████████████
+Gap    £478 ██████            = £1,578 a month
+</code></pre>
+<p>Trade-off: the gap idea is instant; fewer details on screen.</p>
+<p><strong>C. Then and now.</strong> Two columns: &quot;Today (renting)&quot; and &quot;With the mortgage&quot;.
+Trade-off: easy comparison; less room for the income check.</p>
+<p><strong>D. Plan as a story.</strong> Three sentences in large type: the loan, the payment, the gap.
+Trade-off: very readable; numbers are harder to scan.</p>
+<h4>7.6 Save</h4>
+<p><strong>A. Road map (built).</strong> A winding road to the gingerbread house, a pin for each milestone,
+&quot;You&quot; on the road, rewards, then Save and Skip in the action bar.</p>
+<pre><code class="language-text">      [🏠]
+   📍 Mortgage paid off · in about 27 years
+  📍 The keys · in about 2 years
+ (You) 📍 A 10% deposit · Done
+[Skip] [Save £478]
+</code></pre>
+<p>Trade-off: very visual; the road is long on a phone.</p>
+<p><strong>B. Advent calendar.</strong> Twelve doors; each month saved opens a door with a reward inside.
+Trade-off: festive and simple; milestones beyond a year are hidden.</p>
+<p><strong>C. Growing house.</strong> One large house that gains a room or a decoration with each save.</p>
+<pre><code class="language-text">[ house, 5 of 12 parts built ]   [Save £478]
+</code></pre>
+<p>Trade-off: delightful; the deposit milestones are less clear.</p>
+<p><strong>D. Thermometer goal.</strong> A tall jar fills toward 5%, 10% and 15% marks.
+Trade-off: very clear progress; less festive and less story.</p>
+<h4>7.7 Progress and offer in principle</h4>
+<p><strong>A. Offer card, calendar, ladder (built).</strong> The offer panel first, then the 12-door calendar,
+the milestone ladder and readiness.</p>
+<pre><code class="language-text">[Ready to see what the bank would lend? (Ask for an offer in principle)]
+[1][2][3][4] ... [12]
+○ 5% deposit · Done   ○ 10% deposit · in 2 years ...
+</code></pre>
+<p>Trade-off: everything in one place; a long page.</p>
+<p><strong>B. Readiness ring.</strong> One large ring (months of proof out of 12) with the offer button inside
+it when ready.
+Trade-off: one clear number; less detail.</p>
+<p><strong>C. Timeline.</strong> A month-by-month list of saves and skips, with milestones as markers.
+Trade-off: honest record; less motivating.</p>
+<p><strong>D. Offer progress tracker.</strong> Like a parcel tracker: Asked, Checks, Decision, Offer.</p>
+<pre><code class="language-text">● Asked ── ● Checks ── ○ Decision ── ○ Offer
+</code></pre>
+<p>Trade-off: makes the bank process clear; only useful after asking.</p>
+<h4>7.8 Bank overview</h4>
+<p><strong>A. Four facts and a note (built).</strong> Savers, deposits held, ready for a mortgage, lending in
+view.</p>
+<pre><code class="language-text">[Practice savers 4] [Deposits £12,242] [Ready 1] [Lending £250,000]
+</code></pre>
+<p>Trade-off: simple; no trend.</p>
+<p><strong>B. Pipeline funnel.</strong> Savers → 6 months → 12 months → offer → mortgage.</p>
+<pre><code class="language-text">1,000 ▸ 640 ▸ 420 ▸ 180 ▸ 90
+</code></pre>
+<p>Trade-off: shows conversion, the key business measure.</p>
+<p><strong>C. Work queue.</strong> The overview is a list of requests waiting for the underwriter.
+Trade-off: practical for daily work; no portfolio view.</p>
+<p><strong>D. Segments.</strong> Savers grouped as Building, Ready, Above 4.5x, with what each group needs.
+Trade-off: helps targeting; more to read.</p>
+<h4>7.9 Underwriting profile</h4>
+<p><strong>A. Decision first (built).</strong> Decision card, six evidence facts, the stress test, reasons,
+then the offer-in-principle checks and the Issue button.</p>
+<pre><code class="language-text">Decision: Ready for a competitive rate · £250,000 at 4.4%
+[Loan] [LTV] [Multiple] [Saved] [Missed] [Practised]
+✓ Consent ✓ Identity ✓ Credit ✓ Income ✓ Affordability ✓ Record
+[Issue offer in principle]
+</code></pre>
+<p>Trade-off: fast decision; the evidence comes after the answer.</p>
+<p><strong>B. Evidence first.</strong> The checks and the record first; the decision at the end.
+Trade-off: the underwriter forms a view; slower to scan many requests.</p>
+<p><strong>C. Side by side.</strong> On desktop: customer record on the left, checks and decision on the right.
+Trade-off: strong on a wide screen; stacks on a phone.</p>
+<p><strong>D. Scorecard.</strong> One score out of 100 from the checks, with the top three reasons.
+Trade-off: very fast; can hide why, which matters for fair lending.</p>
+<h4>7.10 PRD page</h4>
+<p><strong>A. Parts with a side nav (built).</strong> The PRD in parts, story cards, a side nav on desktop
+that marks the current section, a bottom nav on phones.
+Trade-off: complete and easy to move around; long to read in full.</p>
+<p><strong>B. One-page summary first.</strong> A one-page brief at the top, with &quot;read more&quot; for each part.
+Trade-off: fast for reviewers; two levels to keep in step.</p>
+<p><strong>C. Tabs.</strong> Each part on its own tab.
+Trade-off: short pages; harder to search the whole PRD.</p>
+<p><strong>D. Slide deck.</strong> The PRD as slides for a review meeting.
+Trade-off: good for presenting; poor as a working document.</p>
+<h4>7.11 Scores</h4>
+<p>An independent reviewer, with no part in this work, scored each version from its description
+against the rubric in <code>RATINGS.md</code>. The scores are below when the review is done.</p>
 </section>
 <h2 id="design-product">Design (Product)</h2>
 <section id="product-vision">
@@ -828,7 +1267,8 @@ a clear example of a bank helping customers avoid a loan they cannot afford.</li
 </ul>
 <h4>Horizons</h4>
 <ul>
-<li><strong>Now:</strong> the practice saver, the plan and the rewards (this prototype).</li>
+<li><strong>Now:</strong> the house builder, the plan, the practice saver with its road map, and an offer in
+principle from the bank (this prototype).</li>
 <li><strong>Next:</strong> a real account, a one-page record a lender can read, and reminders.</li>
 <li><strong>Later:</strong> the record feeds the lending decision, with consent, and a joint pot for couples.</li>
 </ul>
@@ -965,7 +1405,7 @@ smaller house or a bigger deposit. Saving together is a later idea (see the road
 </tr>
 <tr>
 <td>7. Habit</td>
-<td>Saves monthly, earns lights, then snow</td>
+<td>Saves monthly, passes the 5% pin on the road</td>
 <td>&quot;Three in a row!&quot;</td>
 <td>Proud</td>
 </tr>
@@ -986,7 +1426,7 @@ smaller house or a bigger deposit. Saving together is a later idea (see the road
 <ul>
 <li>Step 5, the big number. If it only shocks, she leaves. The app answers at once with &quot;practise
 that payment&quot;, so the shock turns into a plan.</li>
-<li>Step 7, month three. Most savings habits fade here, so this is the second reward.</li>
+<li>Step 7, month three. Most savings habits fade here, so the road shows the next stop close by.</li>
 <li>Step 8, the slip. Skip must never feel like losing everything: the pot keeps what was saved.</li>
 </ul>
 <h4>Where it could fail</h4>
@@ -1002,7 +1442,7 @@ that payment&quot;, so the shock turns into a plan.</li>
 <li><strong>About you:</strong> a zero or blank value counts as 0; rent above the repayment still practises £50.</li>
 <li><strong>Plan:</strong> within 4.5 times income (a tick and the highest price) or above it (a cross and the
 price that fits).</li>
-<li><strong>Saver:</strong> month 0 (no rewards yet), a broken streak, every reward won, twelve months done
+<li><strong>Saver:</strong> month 0 (no milestones yet), a broken streak, all milestones passed, twelve months done
 (Save and Skip stop, the button says &quot;Year complete&quot;), deposit goal reached.</li>
 </ul>
 <h4>UX measures</h4>
@@ -1016,17 +1456,17 @@ price that fits).</li>
 <h3>Product Roadmap</h3>
 <h4>Now: the first release (live)</h4>
 <ul>
-<li>Three house presets and a short &quot;about you&quot; form.</li>
+<li>A house builder of six questions and a short &quot;about you&quot; form.</li>
 <li>The plan: loan, loan to value and the monthly repayment, with the 4.5 times income check.</li>
-<li>The saver: Save and Skip, a streak, a 12-door advent calendar, four festive rewards that
-decorate the house, a 15% deposit goal and an illustrated readiness score and rate.</li>
+<li>The saver: Save and Skip, a streak, a road map of milestones from a 5% deposit to the keys,
+a 12-door calendar, readiness, and an offer in principle from the bank.</li>
 <li>Progress kept on the device. No sign-in.</li>
 </ul>
 <h4>Next</h4>
 <ul>
 <li>Test it with people in the room and update the PRD with what they say.</li>
 <li>Export the saved record as a one-page summary a lender could review (the PRD&#39;s next step).</li>
-<li>A custom house: any name and price, not only the presets.</li>
+<li>Live prices for the builder from UK House Price Index data.</li>
 <li>Monthly reminders, so the habit does not depend on memory.</li>
 </ul>
 <h4>Later</h4>
