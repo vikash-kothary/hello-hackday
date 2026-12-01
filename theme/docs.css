@@ -1,0 +1,46 @@
+/* The docs page: PRD story cards, a clean sticky side nav on wide screens, and a bottom nav of
+   sections on phones. Loaded by theme.css. */
+#prd p:has(> strong:first-child), #prd p:has(> strong:first-child) + ul {
+  background: var(--surface); border-left: 4px solid var(--festive); }
+#prd p:has(> strong:first-child) {
+  margin: 1.5rem 0 0; padding: .8rem 1rem; border-radius: 0 var(--radius) 0 0; }
+#prd p:has(> strong:first-child) + ul {
+  margin: 0 0 1.5rem; padding: .2rem 1rem .8rem 2.2rem; border-radius: 0 0 var(--radius) 0; }
+
+.doc-layout .toc { display: none; }
+.doc-nav {
+  position: fixed; inset: auto 0 0 0; z-index: 10; display: flex; background: var(--surface);
+  border-top: 1px solid var(--line); padding-bottom: env(safe-area-inset-bottom);
+}
+.doc-nav a {
+  flex: 1; text-align: center; padding: .9rem 0; min-height: 48px; color: var(--text);
+  text-decoration: none; font-size: .9rem; font-weight: 600;
+}
+body:has(.doc-nav) { padding-bottom: 3.5rem; }
+
+@media (min-width: 960px) {
+  .doc-layout { display: grid; grid-template-columns: 15rem minmax(0, 1fr); gap: 3rem; }
+  .doc-layout .toc {
+    display: block; position: sticky; top: 1.5rem; align-self: start; margin: 0;
+    max-height: calc(100vh - 3rem); overflow-y: auto; background: none; border: 0; padding: 0;
+    font-size: .875rem;
+  }
+  .doc-layout .toc summary { display: none; }
+  .doc-layout .toc ul { list-style: none; margin: 0; padding: 0; }
+  .doc-layout .toc > ul > li { margin: 0 0 1.25rem; }
+  .doc-layout .toc > ul > li > a {
+    display: block; margin: 0 0 .35rem; font-size: .75rem; font-weight: 600;
+    letter-spacing: .06em; text-transform: uppercase; color: var(--muted);
+  }
+  .doc-layout .toc li li a {
+    display: block; padding: .3rem .75rem; color: var(--text); border-left: 2px solid var(--line);
+  }
+  .doc-layout .toc a { text-decoration: none; }
+  .doc-layout .toc a:hover { color: var(--accent); }
+  .doc-layout .toc a[aria-current="true"] {
+    color: var(--accent); border-left-color: var(--accent); font-weight: 600;
+  }
+  .doc-nav { display: none; }
+  body:has(.doc-nav) { padding-bottom: 0; }
+  .doc-body { max-width: 46rem; }
+}

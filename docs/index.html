@@ -18,43 +18,320 @@
 <main class="wrap">
 <h1 id="top">Gingerbread House</h1>
 <div class="doc-layout">
-<details class="toc" open><summary>Contents</summary><ul><li><a href="#prd">PRD</a></li><li><a href="#design-product">Design (Product)</a><ul><li><a href="#product-vision">Product Vision</a></li><li><a href="#competitor-analysis">Competitor Analysis</a></li><li><a href="#personas">Personas</a></li><li><a href="#user-journeys">User Journeys</a></li><li><a href="#product-roadmap">Product Roadmap</a></li></ul></li><li><a href="#design-architecture">Design (Architecture)</a><ul><li><a href="#data-architecture">Data Architecture</a></li><li><a href="#application-architecture">Application Architecture</a></li><li><a href="#technology-architecture">Technology Architecture</a></li><li><a href="#architectural-options">Architectural Options</a></li></ul></li></ul></details>
+<details class="toc" open><summary>Contents</summary><ul><li><a href="#prd">PRD</a><ul><li><a href="#prd-purpose">Purpose</a></li><li><a href="#prd-problem-statement">Problem statement</a></li><li><a href="#prd-goals">Goals</a></li><li><a href="#prd-non-goals-this-release">Non-goals (this release)</a></li><li><a href="#prd-how-to-read-this-prd">How to read this PRD</a></li><li><a href="#prd-1-business-case">1. Business case</a></li><li><a href="#prd-2-underwriting">2. Underwriting</a></li><li><a href="#prd-3-users-and-core-journeys">3. Users and core journeys</a></li><li><a href="#prd-4-requirements">4. Requirements</a></li><li><a href="#prd-5-measures-and-delivery">5. Measures and delivery</a></li></ul></li><li><a href="#design-product">Design (Product)</a><ul><li><a href="#product-vision">Product Vision</a></li><li><a href="#competitor-analysis">Competitor Analysis</a></li><li><a href="#personas">Personas</a></li><li><a href="#user-journeys">User Journeys</a></li><li><a href="#product-roadmap">Product Roadmap</a></li></ul></li><li><a href="#design-architecture">Design (Architecture)</a><ul><li><a href="#data-architecture">Data Architecture</a></li><li><a href="#application-architecture">Application Architecture</a></li><li><a href="#technology-architecture">Technology Architecture</a></li><li><a href="#architectural-options">Architectural Options</a></li></ul></li></ul></details>
 <div class="doc-body">
 <section id="prd">
 <h2>Product requirements (PRD)</h2>
 <p><img src="../gingerbread.svg" alt="A gingerbread house with all four rewards"></p>
-<p><strong>At a glance:</strong> 2 personas · 3 core journeys · 14 acceptance criteria · 0 outside tests yet.
-The text uses ASD-STE100 Simplified Technical English. The reader is a designer.</p>
-<h3>Overview</h3>
-<p>Priya is a renter. She is 29 years old. She is not a real person. She wants to buy a house. She
-does not know the monthly cost of a mortgage. A lender has no proof that she can pay.</p>
-<p>Gingerbread House shows the monthly repayment for the house that she builds. She already pays
-rent, so each month she puts the gap between her rent and the repayment into a pot. Her deposit
-increases and she reaches milestones. The bank, Customer First Bank, sees a record that proves
-she can pay, so it can offer a competitive rate with less risk.</p>
-<h3>Personas</h3>
+<p><strong>Version:</strong> 0.3 · <strong>Status:</strong> Draft for design review · <strong>Owner:</strong> Product team ·
+<strong>Updated:</strong> 2026-12-01. The reader is a designer. The text uses ASD-STE100 Simplified
+Technical English. Every figure is an example or comes from a public source.</p>
+<h3 id="prd-purpose">Purpose</h3>
+<p>Gingerbread House is a first-home saver for Customer First Bank. It proves one loop:</p>
+<p><strong>Build your dream house → see its monthly repayment → save the gap above your rent each month
+→ reach milestones → share the record → the bank gives an offer in principle.</strong></p>
+<p>The product has two customers. The renter uses it to make a mortgage feel normal before they
+have one. The bank uses it to meet buyers early and to lend with better evidence.</p>
+<h3 id="prd-problem-statement">Problem statement</h3>
+<ol>
+<li><strong>Buyers are older and need more money.</strong> In England, first-time buyers are 34 years old on
+average, and 37 in London. Their median deposit is £36,500
+(<a href="https://www.gov.uk/government/statistics/chapters-for-english-housing-survey-2025-to-2026-headline-findings-on-demographics-and-household-resilience/chapter-3-housing-history-and-future-housing">English Housing Survey 2025-26</a>).</li>
+<li><strong>Rent takes the money that a deposit needs.</strong> Average UK private rent is £1,406 a month and
+it increased by 3.8% in one year (<a href="https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/october2026">ONS, October 2026</a>).</li>
+<li><strong>The first mortgage is a cliff edge.</strong> A renter does not know the monthly cost of a house,
+or if they can pay it for 25 years. Calculators give one number, then stop.</li>
+<li><strong>Lenders have weak evidence for first-time buyers.</strong> Lenders must check verified income,
+committed spending and a stress test (FCA MCOB 11.6). A first-time buyer has no record of a
+mortgage payment, so the lender must use a forecast, not behaviour.</li>
+<li><strong>Banks pay to meet buyers late.</strong> About 87% of mortgage lending goes through brokers, and a
+lender pays about 0.35% to 0.4% of the loan to the broker (<a href="https://salarytax.uk/professions/mortgage-broker">IMLA forecast</a>).
+The bank usually meets the buyer only at the application.</li>
+</ol>
+<h3 id="prd-goals">Goals</h3>
 <ul>
-<li><strong>The user:</strong> a renter who wants a first home. The main persona is Priya.</li>
-<li><strong>The bank:</strong> an underwriter at Customer First Bank who decides the rate and the amount.</li>
+<li><input checked="" disabled="" type="checkbox"> A user can build a dream house and see its price, with what each choice adds.</li>
+<li><input checked="" disabled="" type="checkbox"> A user can see the loan, the loan to value, the repayment and the 4.5 times income check.</li>
+<li><input checked="" disabled="" type="checkbox"> A user can practise the gap between rent and repayment each month, with milestones.</li>
+<li><input checked="" disabled="" type="checkbox"> An underwriter can open a customer profile with evidence, a stress test and a decision.</li>
+<li><input checked="" disabled="" type="checkbox"> The bank sets the rate. A user can share their record and get an offer in principle.</li>
+<li><input disabled="" type="checkbox"> A user can export the record as a one-page summary for a lender.</li>
+<li><input disabled="" type="checkbox"> Interviews in the room test the main assumptions (see the business case).</li>
 </ul>
-<h3>Scope</h3>
+<h3 id="prd-non-goals-this-release">Non-goals (this release)</h3>
 <ul>
-<li>In scope: a house builder, an &quot;About you&quot; form, a plan, a saver with milestones and rewards,
-and a bank view with an underwriting profile for each customer.</li>
-<li>Out of scope: real money, bank connections, credit checks, sign-in, real rates and live
-property data. All figures are examples. The app keeps the progress on the device only.</li>
+<li>Real money, real accounts, sign-in or open banking connections.</li>
+<li>Live property data. Rightmove has no public read API; the UK House Price Index is open data
+and is the first source to use in a later release.</li>
+<li>A real credit check or a real lending decision. The app shows examples, not offers.</li>
 </ul>
-<h3>Design rules</h3>
+<h3 id="prd-how-to-read-this-prd">How to read this PRD</h3>
+<ol>
+<li><strong>Business case:</strong> the market, the value for the bank and the user, and a model.</li>
+<li><strong>Underwriting:</strong> how a UK lender decides today, the evidence this product adds, and the
+steps from the app&#39;s data to an offer in principle.</li>
+<li><strong>Users and journeys:</strong> two personas and five core journeys with acceptance criteria.</li>
+<li><strong>Requirements:</strong> functional and non-functional requirements with priorities.</li>
+<li><strong>Measures and delivery:</strong> success metrics, phases, open questions and the test log.</li>
+</ol>
+<h3 id="prd-1-business-case">1. Business case</h3>
+<h4>Why now</h4>
 <ul>
-<li>One decision on each screen. The main button is always in the bar at the bottom of a phone.</li>
-<li>The app must not look like a loan form. Each step shows a picture or a reward.</li>
-<li>Show money as £ with commas. Say &quot;example&quot; or &quot;illustration&quot;. Do not say &quot;offer&quot; or &quot;approved&quot;.</li>
-<li>Use WCAG 2.2 AA: text contrast 4.5:1, tap targets 44 px or more, labels on all fields.</li>
-<li>Context: a phone, one hand, a few minutes in the evening. Users feel hope and worry about money.</li>
+<li><strong>More first-time buyers want help.</strong> There were about 930,000 recent first-time buyers in
+England in 2025-26 (<a href="https://www.gov.uk/government/statistics/chapters-for-english-housing-survey-2025-to-2026-headline-findings-on-demographics-and-household-resilience/chapter-3-housing-history-and-future-housing">English Housing Survey</a>).
+Gross lending is forecast to increase by 11% to £320 billion in 2026 (IMLA forecast).</li>
+<li><strong>Lenders already accept behaviour as evidence.</strong> Skipton&#39;s Track Record mortgage uses 12
+months of rent paid as proof. More than half of its borrowers now pay less than their rent,
+and their average income is about £36,000 (<a href="https://theintermediary.co.uk/2026/05/more-than-half-of-track-record-borrowers-paying-less-than-rent-says-skipton/">The Intermediary, May 2026</a>).</li>
+<li><strong>Rules favour good evidence.</strong> The FCA Consumer Duty asks firms to show good outcomes. A
+customer who practises a payment before they borrow is a clear good outcome.</li>
 </ul>
-<h3>Core journeys: the user</h3>
-<p><strong>UJ-1. Know the cost of my dream house.</strong> As a user, I want to know how much my dream house
-costs to buy with a mortgage. Then I know what to save for.</p>
+<h4>The opportunity in one sentence</h4>
+<p>A savings product that brings first-time buyers to the bank years before they apply, with a
+year of proof that they can pay the exact repayment.</p>
+<h4>Value for the bank</h4>
+<table>
+<thead>
+<tr>
+<th>Lever</th>
+<th>How the product delivers it</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>New customers early</td>
+<td>A saver opens an account years before a mortgage</td>
+</tr>
+<tr>
+<td>Lower cost to acquire</td>
+<td>The mortgage is a next step in the app, not a broker sale</td>
+</tr>
+<tr>
+<td>Better risk evidence</td>
+<td>12 months of the real repayment, saved on time</td>
+</tr>
+<tr>
+<td>Retail deposits</td>
+<td>Every month saved is a deposit held by the bank</td>
+</tr>
+<tr>
+<td>Fair outcomes</td>
+<td>People test a payment before they commit to it</td>
+</tr>
+</tbody></table>
+<h4>Value for the user</h4>
+<ul>
+<li>The real price of the house they want, and the monthly cost of it.</li>
+<li>A practice payment of only the gap above rent, so it is possible while they rent.</li>
+<li>A deposit that increases, milestones to reach, and rewards that keep the habit.</li>
+<li>Proof for a lender, which can support a better rate than a first-time buyer usually gets.</li>
+</ul>
+<h4>Illustrative model (year one)</h4>
+<p>All values are assumptions to test, except where a source is named.</p>
+<table>
+<thead>
+<tr>
+<th>Input</th>
+<th>Value</th>
+<th>Basis</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Savers in year one</td>
+<td>30,000</td>
+<td>Assumption: about 10% of one year of first-time buyers</td>
+</tr>
+<tr>
+<td>Practice amount</td>
+<td>£478 a month</td>
+<td>The example cottage: £1,578 repayment, £1,100 rent</td>
+</tr>
+<tr>
+<td>Savers who complete 12 months</td>
+<td>60%</td>
+<td>Assumption</td>
+</tr>
+<tr>
+<td>Savers who take a mortgage here</td>
+<td>25%</td>
+<td>Assumption, within two years</td>
+</tr>
+<tr>
+<td>Average loan</td>
+<td>£270,000</td>
+<td>The example cottage</td>
+</tr>
+<tr>
+<td>Broker fee avoided</td>
+<td>0.37% of the loan</td>
+<td>Midpoint of 0.35% to 0.4%</td>
+</tr>
+</tbody></table>
+<table>
+<thead>
+<tr>
+<th>Output</th>
+<th>Example result</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Deposits held after 12 months</td>
+<td>About £100 million (18,000 savers × £5,736)</td>
+</tr>
+<tr>
+<td>Mortgages from savers</td>
+<td>7,500</td>
+</tr>
+<tr>
+<td>New lending</td>
+<td>About £2.0 billion</td>
+</tr>
+<tr>
+<td>Broker fees avoided</td>
+<td>About £7.5 million (£1,000 a mortgage)</td>
+</tr>
+</tbody></table>
+<h4>Costs</h4>
+<ul>
+<li>Build and run: the app is a static web app now; a real product needs an account, a savings
+ledger, open banking consent and an underwriting integration (see Measures and delivery).</li>
+<li>Marketing: the festive theme and the shareable house give low-cost reach. Cost per saver is
+an assumption to test.</li>
+<li>Rewards: decorations cost nothing. A prize draw (a later idea) has a cost and rules.</li>
+</ul>
+<h4>Risks and how we reduce them</h4>
+<table>
+<thead>
+<tr>
+<th>Risk</th>
+<th>How we reduce it</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Savers stop at month three</td>
+<td>Rewards at 1, 3, 6 and 12 months; the streak; reminders later</td>
+</tr>
+<tr>
+<td>A saver cannot pay the full repayment</td>
+<td>The stress test shows the cost at +3% before an offer</td>
+</tr>
+<tr>
+<td>Savers take the mortgage elsewhere</td>
+<td>The underwriting profile gives a rate with less risk</td>
+</tr>
+<tr>
+<td>The example rate looks like an offer</td>
+<td>Every rate says &quot;an illustration, not an offer&quot;</td>
+</tr>
+<tr>
+<td>Practice money is not income proof</td>
+<td>Shown as extra evidence, not a replacement</td>
+</tr>
+</tbody></table>
+<h3 id="prd-2-underwriting">2. Underwriting</h3>
+<h4>How a UK lender decides today</h4>
+<ol>
+<li><strong>Application.</strong> The buyer applies, usually through a broker, with income, spending, the
+deposit and the property.</li>
+<li><strong>Verified income.</strong> The lender checks payslips, accounts or bank statements.</li>
+<li><strong>Committed spending.</strong> The lender adds credit commitments and household costs.</li>
+<li><strong>Stress test.</strong> The lender checks that the buyer can still pay if rates increase. The rule
+asks for at least five years ahead and at least one percentage point more (FCA MCOB 11.6).
+Lenders set their own stress rates, often about 6.25% to 8.5% (secondary guides).</li>
+<li><strong>Income multiple.</strong> Lenders usually lend up to about 4.5 times income. A market-wide limit
+keeps loans at 4.5 times or more to about 15% of each lender&#39;s new lending (Bank of England).</li>
+<li><strong>Credit file and valuation.</strong> The lender checks the credit file and values the property.</li>
+<li><strong>Offer.</strong> The lender gives a rate and an amount, or declines.</li>
+</ol>
+<h4>Where the evidence is weak for a first-time buyer</h4>
+<ul>
+<li>Income and spending show the past, but not the new, larger payment.</li>
+<li>The stress test is a forecast. No record shows that the buyer can pay that amount.</li>
+<li>Rent is the closest record, but rent is usually less than the new repayment.</li>
+</ul>
+<h4>What Gingerbread House adds</h4>
+<table>
+<thead>
+<tr>
+<th>Underwriting check</th>
+<th>Evidence from the saver</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Can they pay the repayment?</td>
+<td>Rent plus the gap, saved every month for 12 months</td>
+</tr>
+<tr>
+<td>Are they consistent?</td>
+<td>Months saved, months missed and the current streak</td>
+</tr>
+<tr>
+<td>Is the loan in limits?</td>
+<td>Loan to income shown against the 4.5 times limit</td>
+</tr>
+<tr>
+<td>Can they pay if rates rise?</td>
+<td>Repayment at the rate plus 3%, against what they practise</td>
+</tr>
+<tr>
+<td>Do they have a deposit?</td>
+<td>Deposit plus the pot, against 5%, 10% and 15% milestones</td>
+</tr>
+</tbody></table>
+<h4>The decision the profile shows</h4>
+<ul>
+<li><strong>Ready for a competitive rate:</strong> 12 months saved, one month missed at most, and the loan is
+4.5 times income or less. The profile shows an example rate and amount.</li>
+<li><strong>Keep building:</strong> fewer than 12 months saved, or more than one month missed.</li>
+<li><strong>Above 4.5 times income:</strong> the loan is outside the usual limit. The profile shows the
+highest price that fits.</li>
+</ul>
+<p>The bank sets the real rules. These rules are examples for the prototype.</p>
+<h4>From the app&#39;s data to an offer in principle</h4>
+<p>An offer in principle (also called an agreement or decision in principle) says how much the bank
+would lend, at what rate, before a full application. The user does not choose the rate: the bank
+sets it from the loan to value and the practice record.</p>
+<ol>
+<li><strong>The user asks.</strong> In the app, the user pushes &quot;Ask for an offer in principle&quot;.</li>
+<li><strong>The user gives consent.</strong> The app shows what it shares: the house, the deposit, the income,
+the rent and the practice record. The user agrees, then the app sends it to the bank.</li>
+<li><strong>Identity and address.</strong> The bank checks who the user is (know your customer and
+anti-money-laundering checks).</li>
+<li><strong>Soft credit search.</strong> The bank looks at the credit file. A soft search leaves no mark.</li>
+<li><strong>Income.</strong> The bank verifies income from payslips, or from bank data with consent.</li>
+<li><strong>Affordability.</strong> The bank takes income less committed spending, applies its stress test and
+checks the loan against 4.5 times income.</li>
+<li><strong>Practice record.</strong> The underwriter reviews months saved, months missed and the streak.</li>
+<li><strong>Rate and amount.</strong> The bank sets the rate from its loan-to-value bands, and can improve it
+for a full year of proof. It sets the amount within the income limit.</li>
+<li><strong>The offer in principle.</strong> The bank sends the amount, the rate, an end date (often 30 to 90
+days) and the conditions: a full application, a valuation and a full credit check.</li>
+<li><strong>The user sees it.</strong> The offer shows in the app, with &quot;not a final mortgage offer&quot;.</li>
+</ol>
+<p>In the prototype, steps 3 to 6 show as example checks; the data stays on the device.</p>
+<h4>Precedent</h4>
+<p>Lenders already lend on behaviour. Skipton&#39;s Track Record mortgage asks for 12 months of rent
+paid in a row, accepts a deposit under 5%, and allows a monthly payment up to 150% of rent
+(<a href="https://www.skipton.co.uk/mortgages/first-time-buyers">Skipton</a>; <a href="https://theintermediary.co.uk/2026/05/more-than-half-of-track-record-borrowers-paying-less-than-rent-says-skipton/">The Intermediary</a>).
+Gingerbread House goes one step further: the saver practises the exact new repayment.</p>
+<h4>Sources</h4>
+<ul>
+<li>Stress tests and the income limit: <a href="https://www.ukcalc.uk/mortgage-stress-test/">ukcalc</a>,
+<a href="https://financetool.co.uk/guides/mortgage-stress-test-uk-2026-27">financetool</a>. Check the
+FCA Handbook and the Bank of England before use.</li>
+<li>Average product rate 4.4% and stress rates: <a href="https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026">Bank of England, November 2026</a>.</li>
+</ul>
+<h3 id="prd-3-users-and-core-journeys">3. Users and core journeys</h3>
+<h4>Personas</h4>
+<ul>
+<li><strong>The user:</strong> a renter who wants a first home. The main persona is Priya, 29 (not real).
+Jobs: know the cost, make the payment normal, build a deposit, get an offer.</li>
+<li><strong>The bank:</strong> an underwriter at Customer First Bank. Jobs: lend with proof, set a fair rate,
+meet buyers early.</li>
+</ul>
+<p>Each persona has three core journeys or fewer: three for the user, two for the bank.</p>
+<h4>UJ-1. Know the cost of my dream house</h4>
+<p>As a user, I want to know how much my dream house costs to buy with a mortgage. Then I know
+what to save for.</p>
 <ul>
 <li>AC-1.1 Given the builder, when I select the type, bedrooms, area, garden, parking and what is
 nearby, then the price changes and each choice shows what it adds.</li>
@@ -65,8 +342,9 @@ to value and the monthly repayment.</li>
 <li>AC-1.4 Given the plan, then it tells me if the loan is less than 4.5 times my income, and it
 shows the highest price that fits.</li>
 </ul>
-<p><strong>UJ-2. See milestones as I practise.</strong> As a user, I want a game view of how the practice
-payment takes me to milestones. Then I continue to save.</p>
+<h4>UJ-2. See milestones as I practise</h4>
+<p>As a user, I want a game view of how the practice payment takes me to milestones. Then I
+continue to save.</p>
 <ul>
 <li>AC-2.1 Given the saver, when I push Save, then one month is added and the pot increases by the
 gap. When I push Skip, the streak goes to zero and the pot does not change.</li>
@@ -76,33 +354,377 @@ deposit, a 15% deposit, a year of proof, the keys and the mortgage paid off.</li
 <li>AC-2.4 Given months in sequence, then rewards decorate my house at 1, 3, 6 and 12 months.</li>
 <li>AC-2.5 Given a reload on the same device, then the app opens at the same step.</li>
 </ul>
-<h3>Core journeys: the bank</h3>
-<p><strong>BJ-1. Underwrite with proof.</strong> As an underwriter, I want a customer profile that shows the
-evidence that the customer can pay. Then I can give a competitive rate and amount with less risk.</p>
+<h4>UJ-3. Get an offer in principle</h4>
+<p>As a user, I want to share my record with the bank and get an offer in principle. Then I know
+what the bank would lend me, and at what rate.</p>
+<ul>
+<li>AC-4.1 Given the plan, then the rate is the bank&#39;s example rate for my loan to value. I do not
+enter a rate.</li>
+<li>AC-4.2 Given the Progress screen, when I push &quot;Ask for an offer in principle&quot;, then the app
+shows what it shares and asks for my consent before it sends.</li>
+<li>AC-4.3 Given a sent request, then the app shows &quot;With the bank&quot; until the bank replies, then
+the amount, the rate, the end date and &quot;not a final mortgage offer&quot;.</li>
+</ul>
+<h4>BJ-1. Underwrite with proof</h4>
+<p>As an underwriter, I want a customer profile that shows the evidence that the customer can pay.
+Then I can give a competitive rate and amount with less risk.</p>
 <ul>
 <li>AC-3.1 Given the bank view, when I select a customer, then their underwriting profile opens.</li>
 <li>AC-3.2 Given the profile, then it shows the loan, the loan to value, the income multiple, the
 months saved, the months missed and the monthly amount practised.</li>
 <li>AC-3.3 Given the profile, then it shows a stress test: the repayment if the rate is 3% higher.</li>
-<li>AC-3.4 Given the profile, then it shows a decision with its reasons: &quot;Ready for a competitive
-rate&quot;, &quot;Keep building&quot; or &quot;Above 4.5 times income&quot;, and an example rate and amount.</li>
+<li>AC-3.4 Given the profile, then it shows a decision with its reasons, and an example rate and
+amount when the customer is ready.</li>
 <li>AC-3.5 Given the header, then I can change between the user view and the bank view.</li>
 </ul>
-<h3>Definition of done</h3>
+<h4>BJ-2. Issue an offer in principle</h4>
+<p>As an underwriter, I want to work through the checks for a request and issue an offer in
+principle. Then a good saver gets a competitive offer quickly.</p>
+<ul>
+<li>AC-5.1 Given a request, then it shows first in the customer list, marked &quot;Request&quot;.</li>
+<li>AC-5.2 Given the request&#39;s profile, then it shows each check in order: consent, identity, soft
+credit search, income, affordability and the practice record.</li>
+<li>AC-5.3 Given all checks pass, when I push &quot;Issue offer in principle&quot;, then the user sees the
+offer in their view.</li>
+</ul>
+<h4>Main user flow</h4>
+<pre><code class="language-text">Landing → Demo (8 slides) → Build house (6 questions) → About you (4 questions)
+        → Plan → Save (road map) ⇄ Progress (milestones, ask for an offer) ⇄ Details
+Bank:   Overview → Customers → Profile (checks, evidence, stress test) → Issue offer
+</code></pre>
+<h3 id="prd-4-requirements">4. Requirements</h3>
+<p>Priority uses MoSCoW: Must, Should, Could. &quot;Done&quot; means it is in the prototype now.</p>
+<h4>4.1 House builder</h4>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Requirement</th>
+<th>Priority</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>BLD-01</td>
+<td>One question a screen: type, beds, area, garden, parking, nearby</td>
+<td>Must</td>
+<td>Done</td>
+</tr>
+<tr>
+<td>BLD-02</td>
+<td>Show a running price and a line for each choice that changes it</td>
+<td>Must</td>
+<td>Done</td>
+</tr>
+<tr>
+<td>BLD-03</td>
+<td>Label the price as a rough example from regional averages</td>
+<td>Must</td>
+<td>Done</td>
+</tr>
+<tr>
+<td>BLD-04</td>
+<td>Use UK House Price Index data for each area and type</td>
+<td>Should</td>
+<td>Next</td>
+</tr>
+<tr>
+<td>BLD-05</td>
+<td>Let the user enter a real listing&#39;s price</td>
+<td>Could</td>
+<td>Later</td>
+</tr>
+</tbody></table>
+<h4>4.2 Plan</h4>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Requirement</th>
+<th>Priority</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>PLN-01</td>
+<td>Ask deposit, income, rent and term, one on each screen</td>
+<td>Must</td>
+<td>Done</td>
+</tr>
+<tr>
+<td>PLN-05</td>
+<td>Use the bank&#39;s example rate for the loan to value band</td>
+<td>Must</td>
+<td>Done</td>
+</tr>
+<tr>
+<td>PLN-02</td>
+<td>Show loan, loan to value, repayment and the cost each day</td>
+<td>Must</td>
+<td>Done</td>
+</tr>
+<tr>
+<td>PLN-03</td>
+<td>Show the gap between rent and repayment, at least £50</td>
+<td>Must</td>
+<td>Done</td>
+</tr>
+<tr>
+<td>PLN-04</td>
+<td>Show the 4.5 times income check and the highest price that fits</td>
+<td>Must</td>
+<td>Done</td>
+</tr>
+</tbody></table>
+<h4>4.3 Saver and milestones</h4>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Requirement</th>
+<th>Priority</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>SAV-01</td>
+<td>Save and Skip for each month, up to 12, with a streak</td>
+<td>Must</td>
+<td>Done</td>
+</tr>
+<tr>
+<td>SAV-02</td>
+<td>A milestone ladder: 5%, 10%, 15%, a year, the keys, paid off</td>
+<td>Must</td>
+<td>Done</td>
+</tr>
+<tr>
+<td>SAV-03</td>
+<td>Rewards that decorate the house at 1, 3, 6 and 12 months</td>
+<td>Must</td>
+<td>Done</td>
+</tr>
+<tr>
+<td>SAV-04</td>
+<td>Keep progress on the device after a reload</td>
+<td>Must</td>
+<td>Done</td>
+</tr>
+<tr>
+<td>SAV-07</td>
+<td>The Save screen shows the milestones as a road with pins</td>
+<td>Must</td>
+<td>Done</td>
+</tr>
+<tr>
+<td>SAV-05</td>
+<td>Monthly reminders</td>
+<td>Should</td>
+<td>Next</td>
+</tr>
+<tr>
+<td>SAV-06</td>
+<td>Flexible amounts for a variable income</td>
+<td>Could</td>
+<td>Later</td>
+</tr>
+</tbody></table>
+<h4>4.4 Bank and underwriting</h4>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Requirement</th>
+<th>Priority</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>UW-01</td>
+<td>A switch between the user view and the bank view</td>
+<td>Must</td>
+<td>Done</td>
+</tr>
+<tr>
+<td>UW-02</td>
+<td>A book of savers: deposits held, ready count, lending in view</td>
+<td>Must</td>
+<td>Done</td>
+</tr>
+<tr>
+<td>UW-03</td>
+<td>A profile: evidence, stress test at +3%, decision and reasons</td>
+<td>Must</td>
+<td>Done</td>
+</tr>
+<tr>
+<td>UW-04</td>
+<td>Export the profile as a one-page summary</td>
+<td>Should</td>
+<td>Next</td>
+</tr>
+<tr>
+<td>OIP-01</td>
+<td>The user asks for an offer in principle and gives consent</td>
+<td>Must</td>
+<td>Done</td>
+</tr>
+<tr>
+<td>OIP-02</td>
+<td>The request shows first in the bank&#39;s list, with its checks</td>
+<td>Must</td>
+<td>Done</td>
+</tr>
+<tr>
+<td>OIP-03</td>
+<td>The underwriter issues the offer; the user sees it</td>
+<td>Must</td>
+<td>Done</td>
+</tr>
+<tr>
+<td>OIP-04</td>
+<td>Real identity, credit and income checks</td>
+<td>Should</td>
+<td>Later</td>
+</tr>
+<tr>
+<td>UW-05</td>
+<td>Real savings data with open banking consent</td>
+<td>Should</td>
+<td>Later</td>
+</tr>
+</tbody></table>
+<h4>4.5 Demo and site</h4>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Requirement</th>
+<th>Priority</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>DEM-01</td>
+<td>A demo of eight slides, from the landing page&#39;s main button</td>
+<td>Must</td>
+<td>Done</td>
+</tr>
+<tr>
+<td>DEM-02</td>
+<td>The last slide starts onboarding; then the app is free to use</td>
+<td>Must</td>
+<td>Done</td>
+</tr>
+<tr>
+<td>DEM-03</td>
+<td>The landing page, the PRD and the app are one push from each other</td>
+<td>Must</td>
+<td>Done</td>
+</tr>
+</tbody></table>
+<h4>4.6 Non-functional requirements</h4>
+<table>
+<thead>
+<tr>
+<th>Category</th>
+<th>Requirement</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Layout</td>
+<td>Works at 375 px and at 1280 px, with no sideways scroll</td>
+</tr>
+<tr>
+<td>Navigation</td>
+<td>A bottom nav on phone and desktop, and a fixed main button on a phone</td>
+</tr>
+<tr>
+<td>Accessibility</td>
+<td>WCAG 2.2 AA: contrast 4.5:1, tap targets 44 px, labels on fields</td>
+</tr>
+<tr>
+<td>Content</td>
+<td>Money as £ with commas. &quot;Example&quot; or &quot;illustration&quot;; never &quot;offer&quot; or &quot;approved&quot;</td>
+</tr>
+<tr>
+<td>Privacy</td>
+<td>No data leaves the device. No sign-in. No real customer data</td>
+</tr>
+<tr>
+<td>Hosting</td>
+<td>One static GitHub Pages site, at no cost</td>
+</tr>
+<tr>
+<td>Quality</td>
+<td>Every screen and slide scores 90% or more in <code>RATINGS.md</code></td>
+</tr>
+</tbody></table>
+<h3 id="prd-5-measures-and-delivery">5. Measures and delivery</h3>
+<h4>Success metrics</h4>
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>Target</th>
+<th>How we measure it</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Time from landing to a plan</td>
+<td>Under 3 minutes</td>
+<td>Timed test in the room</td>
+</tr>
+<tr>
+<td>Users who understand the gap idea</td>
+<td>8 in 10</td>
+<td>Ask &quot;what do you save each month?&quot;</td>
+</tr>
+<tr>
+<td>Savers still saving at month three</td>
+<td>70%</td>
+<td>Pilot data (assumption)</td>
+</tr>
+<tr>
+<td>Savers who complete 12 months</td>
+<td>60%</td>
+<td>Pilot data (assumption)</td>
+</tr>
+<tr>
+<td>Underwriters who trust the profile</td>
+<td>4 in 5</td>
+<td>Interview with credit-risk staff</td>
+</tr>
+<tr>
+<td>Savers who take a mortgage here</td>
+<td>25% in two years</td>
+<td>Pilot data (assumption)</td>
+</tr>
+</tbody></table>
+<h4>Phased delivery</h4>
+<ul>
+<li><strong>Phase 1 (now, prototype):</strong> demo, builder, plan, saver, milestones, bank view and the
+underwriting profile, with example data on the device.</li>
+<li><strong>Phase 2 (pilot):</strong> a real savings account for the pot, monthly reminders, UK House Price
+Index data in the builder, and the one-page export for a lender.</li>
+<li><strong>Phase 3 (scale):</strong> open banking consent to confirm rent and income, the profile in the
+bank&#39;s underwriting system, and a broker view for savers who use a broker.</li>
+</ul>
+<h4>Definition of done</h4>
 <ul>
 <li>All acceptance criteria pass at 375 px and on a wide screen, with no sideways scroll.</li>
-<li>No screen rating in <code>RATINGS.md</code> decreases. The site is static, with no login and no cost.</li>
+<li>No screen rating in <code>RATINGS.md</code> decreases, and each screen scores 90% or more.</li>
 </ul>
-<h3>Open questions</h3>
+<h4>Open questions</h4>
 <ul>
-<li>Q1. Does a lender accept one year of practice payments as evidence? (Interviews come first.)</li>
-<li>Q2. Can the builder use live price data? Rightmove has no public read API; the UK House Price
-Index is open data and is the first source to try.</li>
+<li>Q1. Does a lender accept one year of practice payments as evidence? Ask credit-risk staff.</li>
+<li>Q2. What conversion to a mortgage is realistic? The model assumes 25%.</li>
 <li>Q3. Do people with a variable income need flexible amounts?</li>
+<li>Q4. Can the bank use the saved record under the Consumer Duty and data rules?</li>
 </ul>
-<h3>Next improvement</h3>
+<h4>Next improvement</h4>
 <p>Export the underwriting profile as a one-page summary for a lender.</p>
-<h3>Test log</h3>
+<h4>Test log</h4>
 <p>No outside test yet. Simulated customer feedback is in <code>REVIEWS.md</code>.</p>
 </section>
 <h2 id="design-product">Design (Product)</h2>
@@ -626,6 +1248,21 @@ static export is no longer enough and the hosting choice must be reopened.</p>
 </div>
 </div>
 <nav class="doc-nav" aria-label="Sections"><a href="#prd">PRD</a><a href="#design-product">Product</a><a href="#design-architecture">Architecture</a><a href="#top">Top</a></nav>
+<script>
+(() => {
+  const links = [...document.querySelectorAll(".toc li li a")];
+  const targets = links.map((a) => document.getElementById(a.hash.slice(1))).filter(Boolean);
+  const mark = () => {
+    const current = targets.filter((t) => t.getBoundingClientRect().top < 120).pop();
+    for (const a of links) {
+      if (a.hash === "#" + current?.id) a.setAttribute("aria-current", "true");
+      else a.removeAttribute("aria-current");
+    }
+  };
+  addEventListener("scroll", mark, { passive: true });
+  mark();
+})();
+</script>
 <p class="actions">
 <a class="btn" href="../app/index.html">Open the app</a>
 </p>
