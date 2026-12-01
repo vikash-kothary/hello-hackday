@@ -18,7 +18,7 @@
 <main class="wrap">
 <h1 id="top">Gingerbread House</h1>
 <div class="doc-layout">
-<details class="toc" open><summary>Contents</summary><ul><li><a href="#prd">PRD</a><ul><li><a href="#prd-purpose">Purpose</a></li><li><a href="#prd-problem-statement">Problem statement</a></li><li><a href="#prd-goals">Goals</a></li><li><a href="#prd-non-goals-this-release">Non-goals (this release)</a></li><li><a href="#prd-how-to-read-this-prd">How to read this PRD</a></li><li><a href="#prd-1-business-case">1. Business case</a></li><li><a href="#prd-1-1-model-scorecard-and-next-steps">1.1 Model, scorecard and next steps</a></li><li><a href="#prd-2-underwriting">2. Underwriting</a></li><li><a href="#prd-2-1-systems-and-data">2.1 Systems and data</a></li><li><a href="#prd-3-users-and-core-journeys">3. Users and core journeys</a></li><li><a href="#prd-4-requirements">4. Requirements</a></li><li><a href="#prd-5-measures-and-delivery">5. Measures and delivery</a></li><li><a href="#prd-6-design-review-and-process">6. Design review and process</a></li><li><a href="#prd-6-4-what-we-learned-and-what-changed">6.4 What we learned, and what changed</a></li><li><a href="#prd-7-screens-four-versions-each">7. Screens: four versions each</a></li><li><a href="#prd-7-12-independent-scores">7.12 Independent scores</a></li></ul></li><li><a href="#design-product">Design (Product)</a><ul><li><a href="#product-vision">Product Vision</a></li><li><a href="#competitor-analysis">Competitor Analysis</a></li><li><a href="#personas">Personas</a></li><li><a href="#user-journeys">User Journeys</a></li><li><a href="#product-roadmap">Product Roadmap</a></li></ul></li><li><a href="#design-architecture">Design (Architecture)</a><ul><li><a href="#data-architecture">Data Architecture</a></li><li><a href="#application-architecture">Application Architecture</a></li><li><a href="#technology-architecture">Technology Architecture</a></li><li><a href="#architectural-options">Architectural Options</a></li></ul></li></ul></details>
+<details class="toc" id="contents" open><summary>Contents</summary><ul><li><a href="#prd">PRD</a><ul><li><a href="#prd-purpose">Purpose</a></li><li><a href="#prd-problem-statement">Problem statement</a></li><li><a href="#prd-goals">Goals</a></li><li><a href="#prd-non-goals-this-release">Non-goals (this release)</a></li><li><a href="#prd-how-to-read-this-prd">How to read this PRD</a></li><li><a href="#prd-1-business-case">1. Business case</a></li><li><a href="#prd-1-1-model-scorecard-and-next-steps">1.1 Model, scorecard and next steps</a></li><li><a href="#prd-2-underwriting">2. Underwriting</a></li><li><a href="#prd-2-1-systems-and-data">2.1 Systems and data</a></li><li><a href="#prd-3-users-and-core-journeys">3. Users and core journeys</a></li><li><a href="#prd-4-requirements">4. Requirements</a></li><li><a href="#prd-5-measures-and-delivery">5. Measures and delivery</a></li><li><a href="#prd-6-design-review-and-process">6. Design review and process</a></li><li><a href="#prd-6-4-what-we-learned-and-what-changed">6.4 What we learned, and what changed</a></li><li><a href="#prd-7-screens-four-versions-each">7. Screens: four versions each</a></li><li><a href="#prd-7-12-independent-scores">7.12 Independent scores</a></li></ul></li><li><a href="#design-product">Design (Product)</a><ul><li><a href="#product-vision">Product Vision</a></li><li><a href="#competitor-analysis">Competitor Analysis</a></li><li><a href="#personas">Personas</a></li><li><a href="#user-journeys">User Journeys</a></li><li><a href="#product-roadmap">Product Roadmap</a></li></ul></li><li><a href="#design-architecture">Design (Architecture)</a><ul><li><a href="#data-architecture">Data Architecture</a></li><li><a href="#application-architecture">Application Architecture</a></li><li><a href="#technology-architecture">Technology Architecture</a></li><li><a href="#architectural-options">Architectural Options</a></li></ul></li></ul></details>
 <div class="doc-body">
 <section id="prd">
 <h2>Product requirements (PRD)</h2>
@@ -108,24 +108,24 @@ year of proof that they can pay the exact repayment.</p>
 </tr>
 </thead>
 <tbody><tr>
-<td>New customers early</td>
-<td>A saver opens an account years before a mortgage</td>
+<td data-label="Lever">New customers early</td>
+<td data-label="How the product delivers it">A saver opens an account years before a mortgage</td>
 </tr>
 <tr>
-<td>Lower cost to acquire</td>
-<td>The mortgage is a next step in the app, not a broker sale</td>
+<td data-label="Lever">Lower cost to acquire</td>
+<td data-label="How the product delivers it">The mortgage is a next step in the app, not a broker sale</td>
 </tr>
 <tr>
-<td>Better risk evidence</td>
-<td>12 months of the real repayment, saved on time</td>
+<td data-label="Lever">Better risk evidence</td>
+<td data-label="How the product delivers it">12 months of the real repayment, saved on time</td>
 </tr>
 <tr>
-<td>Retail deposits</td>
-<td>Every month saved is a deposit held by the bank</td>
+<td data-label="Lever">Retail deposits</td>
+<td data-label="How the product delivers it">Every month saved is a deposit held by the bank</td>
 </tr>
 <tr>
-<td>Fair outcomes</td>
-<td>People test a payment before they commit to it</td>
+<td data-label="Lever">Fair outcomes</td>
+<td data-label="How the product delivers it">People test a payment before they commit to it</td>
 </tr>
 </tbody></table>
 <h4>Value for the user</h4>
@@ -155,34 +155,34 @@ University of London). That was one study, with a small group.</li>
 </tr>
 </thead>
 <tbody><tr>
-<td>Savers in year one</td>
-<td>30,000</td>
-<td>Assumption: about 10% of one year of first-time buyers</td>
+<td data-label="Input">Savers in year one</td>
+<td data-label="Value">30,000</td>
+<td data-label="Basis">Assumption: about 10% of one year of first-time buyers</td>
 </tr>
 <tr>
-<td>Practice amount</td>
-<td>£478 a month</td>
-<td>The example cottage: £1,578 repayment, £1,100 rent</td>
+<td data-label="Input">Practice amount</td>
+<td data-label="Value">£478 a month</td>
+<td data-label="Basis">The example cottage: £1,578 repayment, £1,100 rent</td>
 </tr>
 <tr>
-<td>Savers who complete 12 months</td>
-<td>60%</td>
-<td>Assumption</td>
+<td data-label="Input">Savers who complete 12 months</td>
+<td data-label="Value">60%</td>
+<td data-label="Basis">Assumption</td>
 </tr>
 <tr>
-<td>Savers who take a mortgage here</td>
-<td>25%</td>
-<td>Assumption, within two years</td>
+<td data-label="Input">Savers who take a mortgage here</td>
+<td data-label="Value">25%</td>
+<td data-label="Basis">Assumption, within two years</td>
 </tr>
 <tr>
-<td>Average loan</td>
-<td>£270,000</td>
-<td>The example cottage</td>
+<td data-label="Input">Average loan</td>
+<td data-label="Value">£270,000</td>
+<td data-label="Basis">The example cottage</td>
 </tr>
 <tr>
-<td>Broker fee avoided</td>
-<td>0.37% of the loan</td>
-<td>Midpoint of 0.35% to 0.4%</td>
+<td data-label="Input">Broker fee avoided</td>
+<td data-label="Value">0.37% of the loan</td>
+<td data-label="Basis">Midpoint of 0.35% to 0.4%</td>
 </tr>
 </tbody></table>
 <table>
@@ -193,20 +193,20 @@ University of London). That was one study, with a small group.</li>
 </tr>
 </thead>
 <tbody><tr>
-<td>Deposits held after 12 months</td>
-<td>About £100 million (18,000 savers × £5,736)</td>
+<td data-label="Output">Deposits held after 12 months</td>
+<td data-label="Example result">About £100 million (18,000 savers × £5,736)</td>
 </tr>
 <tr>
-<td>Mortgages from savers</td>
-<td>7,500</td>
+<td data-label="Output">Mortgages from savers</td>
+<td data-label="Example result">7,500</td>
 </tr>
 <tr>
-<td>New lending</td>
-<td>About £2.0 billion</td>
+<td data-label="Output">New lending</td>
+<td data-label="Example result">About £2.0 billion</td>
 </tr>
 <tr>
-<td>Broker fees avoided</td>
-<td>About £7.5 million (£1,000 a mortgage)</td>
+<td data-label="Output">Broker fees avoided</td>
+<td data-label="Example result">About £7.5 million (£1,000 a mortgage)</td>
 </tr>
 </tbody></table>
 <h4>Costs</h4>
@@ -226,24 +226,24 @@ an assumption to test.</li>
 </tr>
 </thead>
 <tbody><tr>
-<td>Savers stop at month three</td>
-<td>Milestones on the road; the streak; reminders later</td>
+<td data-label="Risk">Savers stop at month three</td>
+<td data-label="How we reduce it">Milestones on the road; the streak; reminders later</td>
 </tr>
 <tr>
-<td>A saver cannot pay the full repayment</td>
-<td>The stress test shows the cost at +3% before an offer</td>
+<td data-label="Risk">A saver cannot pay the full repayment</td>
+<td data-label="How we reduce it">The stress test shows the cost at +3% before an offer</td>
 </tr>
 <tr>
-<td>Savers take the mortgage elsewhere</td>
-<td>The underwriting profile gives a rate with less risk</td>
+<td data-label="Risk">Savers take the mortgage elsewhere</td>
+<td data-label="How we reduce it">The underwriting profile gives a rate with less risk</td>
 </tr>
 <tr>
-<td>The example rate looks like an offer</td>
-<td>Every rate says &quot;an illustration, not an offer&quot;</td>
+<td data-label="Risk">The example rate looks like an offer</td>
+<td data-label="How we reduce it">Every rate says &quot;an illustration, not an offer&quot;</td>
 </tr>
 <tr>
-<td>Practice money is not income proof</td>
-<td>Shown as extra evidence, not a replacement</td>
+<td data-label="Risk">Practice money is not income proof</td>
+<td data-label="How we reduce it">Shown as extra evidence, not a replacement</td>
 </tr>
 </tbody></table>
 <h4>Scorecard to agree with Finance</h4>
@@ -289,24 +289,24 @@ keeps loans at 4.5 times or more to about 15% of each lender&#39;s new lending (
 </tr>
 </thead>
 <tbody><tr>
-<td>Can they pay the repayment?</td>
-<td>Rent plus the gap, saved every month for 12 months</td>
+<td data-label="Underwriting check">Can they pay the repayment?</td>
+<td data-label="Evidence from the saver">Rent plus the gap, saved every month for 12 months</td>
 </tr>
 <tr>
-<td>Are they consistent?</td>
-<td>Months saved, months missed and the current streak</td>
+<td data-label="Underwriting check">Are they consistent?</td>
+<td data-label="Evidence from the saver">Months saved, months missed and the current streak</td>
 </tr>
 <tr>
-<td>Is the loan in limits?</td>
-<td>Loan to income shown against the 4.5 times limit</td>
+<td data-label="Underwriting check">Is the loan in limits?</td>
+<td data-label="Evidence from the saver">Loan to income shown against the 4.5 times limit</td>
 </tr>
 <tr>
-<td>Can they pay if rates rise?</td>
-<td>Repayment at the rate plus 3%, against what they practise</td>
+<td data-label="Underwriting check">Can they pay if rates rise?</td>
+<td data-label="Evidence from the saver">Repayment at the rate plus 3%, against what they practise</td>
 </tr>
 <tr>
-<td>Do they have a deposit?</td>
-<td>Deposit plus the pot, against 5%, 10% and 15% milestones</td>
+<td data-label="Underwriting check">Do they have a deposit?</td>
+<td data-label="Evidence from the saver">Deposit plus the pot, against 5%, 10% and 15% milestones</td>
 </tr>
 </tbody></table>
 <h4>The decision the profile shows</h4>
@@ -365,44 +365,44 @@ user gives; most comes from the bank&#39;s own systems, with consent.</p>
 </tr>
 </thead>
 <tbody><tr>
-<td>House and price</td>
-<td>User (the builder)</td>
-<td>The loan and the loan to value</td>
+<td data-label="Data">House and price</td>
+<td data-label="Source system">User (the builder)</td>
+<td data-label="How it is used">The loan and the loan to value</td>
 </tr>
 <tr>
-<td>Deposit</td>
-<td>Lifetime ISA</td>
-<td>Balance and government bonus, towards 5%, 10%, 15%</td>
+<td data-label="Data">Deposit</td>
+<td data-label="Source system">Lifetime ISA</td>
+<td data-label="How it is used">Balance and government bonus, towards 5%, 10%, 15%</td>
 </tr>
 <tr>
-<td>Income</td>
-<td>User, then current account</td>
-<td>Checked against three months of salary credits</td>
+<td data-label="Data">Income</td>
+<td data-label="Source system">User, then current account</td>
+<td data-label="How it is used">Checked against three months of salary credits</td>
 </tr>
 <tr>
-<td>Rent</td>
-<td>Current account</td>
-<td>Three rent payments in three months</td>
+<td data-label="Data">Rent</td>
+<td data-label="Source system">Current account</td>
+<td data-label="How it is used">Three rent payments in three months</td>
 </tr>
 <tr>
-<td>Committed spending</td>
-<td>Current account</td>
-<td>Bills and credit payments in three months</td>
+<td data-label="Data">Committed spending</td>
+<td data-label="Source system">Current account</td>
+<td data-label="How it is used">Bills and credit payments in three months</td>
 </tr>
 <tr>
-<td>Practice record</td>
-<td>Savings platform</td>
-<td>The pot: one transfer of the gap each month</td>
+<td data-label="Data">Practice record</td>
+<td data-label="Source system">Savings platform</td>
+<td data-label="How it is used">The pot: one transfer of the gap each month</td>
 </tr>
 <tr>
-<td>Credit file</td>
-<td>Credit reference agency</td>
-<td>A soft search, with no mark on the file</td>
+<td data-label="Data">Credit file</td>
+<td data-label="Source system">Credit reference agency</td>
+<td data-label="How it is used">A soft search, with no mark on the file</td>
 </tr>
 <tr>
-<td>Rate</td>
-<td>Mortgage pricing</td>
-<td>The rate for the loan-to-value band</td>
+<td data-label="Data">Rate</td>
+<td data-label="Source system">Mortgage pricing</td>
+<td data-label="How it is used">The rate for the loan-to-value band</td>
 </tr>
 </tbody></table>
 <p>If the user banks elsewhere, open banking gives the same three months, with consent.</p>
@@ -417,70 +417,70 @@ user gives; most comes from the bank&#39;s own systems, with consent.</p>
 </tr>
 </thead>
 <tbody><tr>
-<td>1</td>
-<td>Gingerbread House app</td>
-<td>Digital</td>
-<td>Builder answers and consent</td>
+<td data-label="#">1</td>
+<td data-label="System">Gingerbread House app</td>
+<td data-label="Team">Digital</td>
+<td data-label="What it gives">Builder answers and consent</td>
 </tr>
 <tr>
-<td>2</td>
-<td>Savings platform</td>
-<td>Savings</td>
-<td>The practice pot and its deposits</td>
+<td data-label="#">2</td>
+<td data-label="System">Savings platform</td>
+<td data-label="Team">Savings</td>
+<td data-label="What it gives">The practice pot and its deposits</td>
 </tr>
 <tr>
-<td>3</td>
-<td>Current accounts</td>
-<td>Retail banking</td>
-<td>Three months of salary, rent and bills</td>
+<td data-label="#">3</td>
+<td data-label="System">Current accounts</td>
+<td data-label="Team">Retail banking</td>
+<td data-label="What it gives">Three months of salary, rent and bills</td>
 </tr>
 <tr>
-<td>4</td>
-<td>Open banking</td>
-<td>Retail banking</td>
-<td>The same data from another bank</td>
+<td data-label="#">4</td>
+<td data-label="System">Open banking</td>
+<td data-label="Team">Retail banking</td>
+<td data-label="What it gives">The same data from another bank</td>
 </tr>
 <tr>
-<td>5</td>
-<td>Lifetime ISA</td>
-<td>Savings and ISAs</td>
-<td>Deposit balance and bonus</td>
+<td data-label="#">5</td>
+<td data-label="System">Lifetime ISA</td>
+<td data-label="Team">Savings and ISAs</td>
+<td data-label="What it gives">Deposit balance and bonus</td>
 </tr>
 <tr>
-<td>6</td>
-<td>Customer data and KYC</td>
-<td>Financial crime</td>
-<td>Identity and address</td>
+<td data-label="#">6</td>
+<td data-label="System">Customer data and KYC</td>
+<td data-label="Team">Financial crime</td>
+<td data-label="What it gives">Identity and address</td>
 </tr>
 <tr>
-<td>7</td>
-<td>Credit reference agency</td>
-<td>Credit risk</td>
-<td>A soft credit search</td>
+<td data-label="#">7</td>
+<td data-label="System">Credit reference agency</td>
+<td data-label="Team">Credit risk</td>
+<td data-label="What it gives">A soft credit search</td>
 </tr>
 <tr>
-<td>8</td>
-<td>Affordability engine</td>
-<td>Credit risk</td>
-<td>Income, spending, stress test, income limit</td>
+<td data-label="#">8</td>
+<td data-label="System">Affordability engine</td>
+<td data-label="Team">Credit risk</td>
+<td data-label="What it gives">Income, spending, stress test, income limit</td>
 </tr>
 <tr>
-<td>9</td>
-<td>Mortgage pricing</td>
-<td>Mortgages product</td>
-<td>Rates by loan-to-value band</td>
+<td data-label="#">9</td>
+<td data-label="System">Mortgage pricing</td>
+<td data-label="Team">Mortgages product</td>
+<td data-label="What it gives">Rates by loan-to-value band</td>
 </tr>
 <tr>
-<td>10</td>
-<td>Mortgage origination</td>
-<td>Mortgages</td>
-<td>The offer in principle, then the application</td>
+<td data-label="#">10</td>
+<td data-label="System">Mortgage origination</td>
+<td data-label="Team">Mortgages</td>
+<td data-label="What it gives">The offer in principle, then the application</td>
 </tr>
 <tr>
-<td>11</td>
-<td>Consent records</td>
-<td>Data protection</td>
-<td>What was shared, and when</td>
+<td data-label="#">11</td>
+<td data-label="System">Consent records</td>
+<td data-label="Team">Data protection</td>
+<td data-label="What it gives">What was shared, and when</td>
 </tr>
 </tbody></table>
 <h4>Who must agree</h4>
@@ -580,34 +580,34 @@ Bank:   Overview → Customers → Profile (checks, evidence, stress test) → I
 </tr>
 </thead>
 <tbody><tr>
-<td>BLD-01</td>
-<td>One question a screen: type, beds, area, garden, parking, nearby</td>
-<td>Must</td>
-<td>Done</td>
+<td data-label="ID">BLD-01</td>
+<td data-label="Requirement">One question a screen: type, beds, area, garden, parking, nearby</td>
+<td data-label="Priority">Must</td>
+<td data-label="Status">Done</td>
 </tr>
 <tr>
-<td>BLD-02</td>
-<td>Show a running price and a line for each choice that changes it</td>
-<td>Must</td>
-<td>Done</td>
+<td data-label="ID">BLD-02</td>
+<td data-label="Requirement">Show a running price and a line for each choice that changes it</td>
+<td data-label="Priority">Must</td>
+<td data-label="Status">Done</td>
 </tr>
 <tr>
-<td>BLD-03</td>
-<td>Label the price as a rough example from regional averages</td>
-<td>Must</td>
-<td>Done</td>
+<td data-label="ID">BLD-03</td>
+<td data-label="Requirement">Label the price as a rough example from regional averages</td>
+<td data-label="Priority">Must</td>
+<td data-label="Status">Done</td>
 </tr>
 <tr>
-<td>BLD-04</td>
-<td>Use UK House Price Index data for each area and type</td>
-<td>Should</td>
-<td>Next</td>
+<td data-label="ID">BLD-04</td>
+<td data-label="Requirement">Use UK House Price Index data for each area and type</td>
+<td data-label="Priority">Should</td>
+<td data-label="Status">Next</td>
 </tr>
 <tr>
-<td>BLD-05</td>
-<td>Let the user enter a real listing&#39;s price</td>
-<td>Could</td>
-<td>Later</td>
+<td data-label="ID">BLD-05</td>
+<td data-label="Requirement">Let the user enter a real listing&#39;s price</td>
+<td data-label="Priority">Could</td>
+<td data-label="Status">Later</td>
 </tr>
 </tbody></table>
 <h4>4.2 Plan</h4>
@@ -621,34 +621,34 @@ Bank:   Overview → Customers → Profile (checks, evidence, stress test) → I
 </tr>
 </thead>
 <tbody><tr>
-<td>PLN-01</td>
-<td>Ask deposit, income, rent and term, one on each screen</td>
-<td>Must</td>
-<td>Done</td>
+<td data-label="ID">PLN-01</td>
+<td data-label="Requirement">Ask deposit, income, rent and term, one on each screen</td>
+<td data-label="Priority">Must</td>
+<td data-label="Status">Done</td>
 </tr>
 <tr>
-<td>PLN-05</td>
-<td>Use the bank&#39;s example rate for the loan to value band</td>
-<td>Must</td>
-<td>Done</td>
+<td data-label="ID">PLN-05</td>
+<td data-label="Requirement">Use the bank&#39;s example rate for the loan to value band</td>
+<td data-label="Priority">Must</td>
+<td data-label="Status">Done</td>
 </tr>
 <tr>
-<td>PLN-02</td>
-<td>Show loan, loan to value, repayment and the cost each day</td>
-<td>Must</td>
-<td>Done</td>
+<td data-label="ID">PLN-02</td>
+<td data-label="Requirement">Show loan, loan to value, repayment and the cost each day</td>
+<td data-label="Priority">Must</td>
+<td data-label="Status">Done</td>
 </tr>
 <tr>
-<td>PLN-03</td>
-<td>Show the gap between rent and repayment, at least £50</td>
-<td>Must</td>
-<td>Done</td>
+<td data-label="ID">PLN-03</td>
+<td data-label="Requirement">Show the gap between rent and repayment, at least £50</td>
+<td data-label="Priority">Must</td>
+<td data-label="Status">Done</td>
 </tr>
 <tr>
-<td>PLN-04</td>
-<td>Show the 4.5 times income check and the highest price that fits</td>
-<td>Must</td>
-<td>Done</td>
+<td data-label="ID">PLN-04</td>
+<td data-label="Requirement">Show the 4.5 times income check and the highest price that fits</td>
+<td data-label="Priority">Must</td>
+<td data-label="Status">Done</td>
 </tr>
 </tbody></table>
 <h4>4.3 Saver and milestones</h4>
@@ -662,46 +662,46 @@ Bank:   Overview → Customers → Profile (checks, evidence, stress test) → I
 </tr>
 </thead>
 <tbody><tr>
-<td>SAV-01</td>
-<td>Save and Skip for each month, up to 12, with a streak</td>
-<td>Must</td>
-<td>Done</td>
+<td data-label="ID">SAV-01</td>
+<td data-label="Requirement">Save and Skip for each month, up to 12, with a streak</td>
+<td data-label="Priority">Must</td>
+<td data-label="Status">Done</td>
 </tr>
 <tr>
-<td>SAV-02</td>
-<td>A milestone ladder: 5%, 10%, 15%, a year, the keys, paid off</td>
-<td>Must</td>
-<td>Done</td>
+<td data-label="ID">SAV-02</td>
+<td data-label="Requirement">A milestone ladder: 5%, 10%, 15%, a year, the keys, paid off</td>
+<td data-label="Priority">Must</td>
+<td data-label="Status">Done</td>
 </tr>
 <tr>
-<td>SAV-03</td>
-<td>The next stop under the road: the milestone and the months it needs</td>
-<td>Must</td>
-<td>Done</td>
+<td data-label="ID">SAV-03</td>
+<td data-label="Requirement">The next stop under the road: the milestone and the months it needs</td>
+<td data-label="Priority">Must</td>
+<td data-label="Status">Done</td>
 </tr>
 <tr>
-<td>SAV-04</td>
-<td>Keep progress on the device after a reload</td>
-<td>Must</td>
-<td>Done</td>
+<td data-label="ID">SAV-04</td>
+<td data-label="Requirement">Keep progress on the device after a reload</td>
+<td data-label="Priority">Must</td>
+<td data-label="Status">Done</td>
 </tr>
 <tr>
-<td>SAV-07</td>
-<td>The Save screen shows the milestones as a road with pins</td>
-<td>Must</td>
-<td>Done</td>
+<td data-label="ID">SAV-07</td>
+<td data-label="Requirement">The Save screen shows the milestones as a road with pins</td>
+<td data-label="Priority">Must</td>
+<td data-label="Status">Done</td>
 </tr>
 <tr>
-<td>SAV-05</td>
-<td>Monthly reminders</td>
-<td>Should</td>
-<td>Next</td>
+<td data-label="ID">SAV-05</td>
+<td data-label="Requirement">Monthly reminders</td>
+<td data-label="Priority">Should</td>
+<td data-label="Status">Next</td>
 </tr>
 <tr>
-<td>SAV-06</td>
-<td>Flexible amounts for a variable income</td>
-<td>Could</td>
-<td>Later</td>
+<td data-label="ID">SAV-06</td>
+<td data-label="Requirement">Flexible amounts for a variable income</td>
+<td data-label="Priority">Could</td>
+<td data-label="Status">Later</td>
 </tr>
 </tbody></table>
 <h4>4.4 Bank and underwriting</h4>
@@ -715,76 +715,76 @@ Bank:   Overview → Customers → Profile (checks, evidence, stress test) → I
 </tr>
 </thead>
 <tbody><tr>
-<td>UW-01</td>
-<td>A switch between the user view and the bank view</td>
-<td>Must</td>
-<td>Done</td>
+<td data-label="ID">UW-01</td>
+<td data-label="Requirement">A switch between the user view and the bank view</td>
+<td data-label="Priority">Must</td>
+<td data-label="Status">Done</td>
 </tr>
 <tr>
-<td>UW-02</td>
-<td>A book of savers: deposits held, ready count, lending in view</td>
-<td>Must</td>
-<td>Done</td>
+<td data-label="ID">UW-02</td>
+<td data-label="Requirement">A book of savers: deposits held, ready count, lending in view</td>
+<td data-label="Priority">Must</td>
+<td data-label="Status">Done</td>
 </tr>
 <tr>
-<td>UW-03</td>
-<td>A profile: evidence, stress test at +3%, decision and reasons</td>
-<td>Must</td>
-<td>Done</td>
+<td data-label="ID">UW-03</td>
+<td data-label="Requirement">A profile: evidence, stress test at +3%, decision and reasons</td>
+<td data-label="Priority">Must</td>
+<td data-label="Status">Done</td>
 </tr>
 <tr>
-<td>UW-04</td>
-<td>Export the profile as a one-page summary</td>
-<td>Should</td>
-<td>Next</td>
+<td data-label="ID">UW-04</td>
+<td data-label="Requirement">Export the profile as a one-page summary</td>
+<td data-label="Priority">Should</td>
+<td data-label="Status">Next</td>
 </tr>
 <tr>
-<td>OIP-01</td>
-<td>The user asks for an offer in principle and gives consent</td>
-<td>Must</td>
-<td>Done</td>
+<td data-label="ID">OIP-01</td>
+<td data-label="Requirement">The user asks for an offer in principle and gives consent</td>
+<td data-label="Priority">Must</td>
+<td data-label="Status">Done</td>
 </tr>
 <tr>
-<td>OIP-02</td>
-<td>The request shows first in the bank&#39;s list, with its checks</td>
-<td>Must</td>
-<td>Done</td>
+<td data-label="ID">OIP-02</td>
+<td data-label="Requirement">The request shows first in the bank&#39;s list, with its checks</td>
+<td data-label="Priority">Must</td>
+<td data-label="Status">Done</td>
 </tr>
 <tr>
-<td>OIP-03</td>
-<td>The underwriter issues the offer; the user sees it</td>
-<td>Must</td>
-<td>Done</td>
+<td data-label="ID">OIP-03</td>
+<td data-label="Requirement">The underwriter issues the offer; the user sees it</td>
+<td data-label="Priority">Must</td>
+<td data-label="Status">Done</td>
 </tr>
 <tr>
-<td>OIP-04</td>
-<td>Real identity, credit and income checks</td>
-<td>Should</td>
-<td>Later</td>
+<td data-label="ID">OIP-04</td>
+<td data-label="Requirement">Real identity, credit and income checks</td>
+<td data-label="Priority">Should</td>
+<td data-label="Status">Later</td>
 </tr>
 <tr>
-<td>UW-06</td>
-<td>Each value shows its source system; three months of transactions</td>
-<td>Must</td>
-<td>Done</td>
+<td data-label="ID">UW-06</td>
+<td data-label="Requirement">Each value shows its source system; three months of transactions</td>
+<td data-label="Priority">Must</td>
+<td data-label="Status">Done</td>
 </tr>
 <tr>
-<td>UW-07</td>
-<td>A map of the systems and teams in the journey</td>
-<td>Must</td>
-<td>Done</td>
+<td data-label="ID">UW-07</td>
+<td data-label="Requirement">A map of the systems and teams in the journey</td>
+<td data-label="Priority">Must</td>
+<td data-label="Status">Done</td>
 </tr>
 <tr>
-<td>UW-08</td>
-<td>One dashboard page: figures, all customers, the selected profile</td>
-<td>Must</td>
-<td>Done</td>
+<td data-label="ID">UW-08</td>
+<td data-label="Requirement">One dashboard page: figures, all customers, the selected profile</td>
+<td data-label="Priority">Must</td>
+<td data-label="Status">Done</td>
 </tr>
 <tr>
-<td>UW-05</td>
-<td>Real savings data with open banking consent</td>
-<td>Should</td>
-<td>Later</td>
+<td data-label="ID">UW-05</td>
+<td data-label="Requirement">Real savings data with open banking consent</td>
+<td data-label="Priority">Should</td>
+<td data-label="Status">Later</td>
 </tr>
 </tbody></table>
 <h4>4.5 Demo and site</h4>
@@ -798,22 +798,22 @@ Bank:   Overview → Customers → Profile (checks, evidence, stress test) → I
 </tr>
 </thead>
 <tbody><tr>
-<td>DEM-01</td>
-<td>A demo of eight slides, from the landing page&#39;s main button</td>
-<td>Must</td>
-<td>Done</td>
+<td data-label="ID">DEM-01</td>
+<td data-label="Requirement">A demo of eight slides, from the landing page&#39;s main button</td>
+<td data-label="Priority">Must</td>
+<td data-label="Status">Done</td>
 </tr>
 <tr>
-<td>DEM-02</td>
-<td>The last slide starts onboarding; then the app is free to use</td>
-<td>Must</td>
-<td>Done</td>
+<td data-label="ID">DEM-02</td>
+<td data-label="Requirement">The last slide starts onboarding; then the app is free to use</td>
+<td data-label="Priority">Must</td>
+<td data-label="Status">Done</td>
 </tr>
 <tr>
-<td>DEM-03</td>
-<td>The landing page, the PRD and the app are one push from each other</td>
-<td>Must</td>
-<td>Done</td>
+<td data-label="ID">DEM-03</td>
+<td data-label="Requirement">The landing page, the PRD and the app are one push from each other</td>
+<td data-label="Priority">Must</td>
+<td data-label="Status">Done</td>
 </tr>
 </tbody></table>
 <h4>4.6 Non-functional requirements</h4>
@@ -825,32 +825,32 @@ Bank:   Overview → Customers → Profile (checks, evidence, stress test) → I
 </tr>
 </thead>
 <tbody><tr>
-<td>Layout</td>
-<td>Works at 375 px and at 1280 px, with no sideways scroll</td>
+<td data-label="Category">Layout</td>
+<td data-label="Requirement">Works at 375 px and at 1280 px, with no sideways scroll</td>
 </tr>
 <tr>
-<td>Navigation</td>
-<td>A bottom nav on phone and desktop, and a fixed main button on a phone</td>
+<td data-label="Category">Navigation</td>
+<td data-label="Requirement">A bottom nav on phone and desktop, and a fixed main button on a phone</td>
 </tr>
 <tr>
-<td>Accessibility</td>
-<td>WCAG 2.2 AA: contrast 4.5:1, tap targets 44 px, labels on fields</td>
+<td data-label="Category">Accessibility</td>
+<td data-label="Requirement">WCAG 2.2 AA: contrast 4.5:1, tap targets 44 px, labels on fields</td>
 </tr>
 <tr>
-<td>Content</td>
-<td>Money as £ with commas. &quot;Example&quot; or &quot;illustration&quot;; never &quot;offer&quot; or &quot;approved&quot;</td>
+<td data-label="Category">Content</td>
+<td data-label="Requirement">Money as £ with commas. &quot;Example&quot; or &quot;illustration&quot;; never &quot;offer&quot; or &quot;approved&quot;</td>
 </tr>
 <tr>
-<td>Privacy</td>
-<td>No data leaves the device. No sign-in. No real customer data</td>
+<td data-label="Category">Privacy</td>
+<td data-label="Requirement">No data leaves the device. No sign-in. No real customer data</td>
 </tr>
 <tr>
-<td>Hosting</td>
-<td>One static GitHub Pages site, at no cost</td>
+<td data-label="Category">Hosting</td>
+<td data-label="Requirement">One static GitHub Pages site, at no cost</td>
 </tr>
 <tr>
-<td>Quality</td>
-<td>Every screen and slide scores 90% or more in <code>RATINGS.md</code></td>
+<td data-label="Category">Quality</td>
+<td data-label="Requirement">Every screen and slide scores 90% or more in <code>RATINGS.md</code></td>
 </tr>
 </tbody></table>
 <h3 id="prd-5-measures-and-delivery">5. Measures and delivery</h3>
@@ -864,34 +864,34 @@ Bank:   Overview → Customers → Profile (checks, evidence, stress test) → I
 </tr>
 </thead>
 <tbody><tr>
-<td>Time from landing to a plan</td>
-<td>Under 3 minutes</td>
-<td>Timed test in the room</td>
+<td data-label="Metric">Time from landing to a plan</td>
+<td data-label="Target">Under 3 minutes</td>
+<td data-label="How we measure it">Timed test in the room</td>
 </tr>
 <tr>
-<td>Users who understand the gap idea</td>
-<td>8 in 10</td>
-<td>Ask &quot;what do you save each month?&quot;</td>
+<td data-label="Metric">Users who understand the gap idea</td>
+<td data-label="Target">8 in 10</td>
+<td data-label="How we measure it">Ask &quot;what do you save each month?&quot;</td>
 </tr>
 <tr>
-<td>Savers still saving at month three</td>
-<td>70%</td>
-<td>Pilot data (assumption)</td>
+<td data-label="Metric">Savers still saving at month three</td>
+<td data-label="Target">70%</td>
+<td data-label="How we measure it">Pilot data (assumption)</td>
 </tr>
 <tr>
-<td>Savers who complete 12 months</td>
-<td>60%</td>
-<td>Pilot data (assumption)</td>
+<td data-label="Metric">Savers who complete 12 months</td>
+<td data-label="Target">60%</td>
+<td data-label="How we measure it">Pilot data (assumption)</td>
 </tr>
 <tr>
-<td>Underwriters who trust the profile</td>
-<td>4 in 5</td>
-<td>Interview with credit-risk staff</td>
+<td data-label="Metric">Underwriters who trust the profile</td>
+<td data-label="Target">4 in 5</td>
+<td data-label="How we measure it">Interview with credit-risk staff</td>
 </tr>
 <tr>
-<td>Savers who take a mortgage here</td>
-<td>25% in two years</td>
-<td>Pilot data (assumption)</td>
+<td data-label="Metric">Savers who take a mortgage here</td>
+<td data-label="Target">25% in two years</td>
+<td data-label="How we measure it">Pilot data (assumption)</td>
 </tr>
 </tbody></table>
 <h4>Phased delivery</h4>
@@ -932,79 +932,79 @@ complete it is.</p>
 </tr>
 </thead>
 <tbody><tr>
-<td>Problem and context of use</td>
-<td>Problem statement; 6.3</td>
-<td>Complete</td>
+<td data-label="What a designer expects">Problem and context of use</td>
+<td data-label="Where it is">Problem statement; 6.3</td>
+<td data-label="Status">Complete</td>
 </tr>
 <tr>
-<td>Users and personas</td>
-<td>3; Personas topic</td>
-<td>Complete</td>
+<td data-label="What a designer expects">Users and personas</td>
+<td data-label="Where it is">3; Personas topic</td>
+<td data-label="Status">Complete</td>
 </tr>
 <tr>
-<td>Research evidence</td>
-<td>1a; 2; Competitor Analysis</td>
-<td>Desk research only</td>
+<td data-label="What a designer expects">Research evidence</td>
+<td data-label="Where it is">1a; 2; Competitor Analysis</td>
+<td data-label="Status">Desk research only</td>
 </tr>
 <tr>
-<td>Jobs and journeys</td>
-<td>3; User Journeys topic</td>
-<td>Complete</td>
+<td data-label="What a designer expects">Jobs and journeys</td>
+<td data-label="Where it is">3; User Journeys topic</td>
+<td data-label="Status">Complete</td>
 </tr>
 <tr>
-<td>Scope and non-goals</td>
-<td>Goals; Non-goals</td>
-<td>Complete</td>
+<td data-label="What a designer expects">Scope and non-goals</td>
+<td data-label="Where it is">Goals; Non-goals</td>
+<td data-label="Status">Complete</td>
 </tr>
 <tr>
-<td>Screen inventory, states</td>
-<td>7 (four versions each)</td>
-<td>Complete</td>
+<td data-label="What a designer expects">Screen inventory, states</td>
+<td data-label="Where it is">7 (four versions each)</td>
+<td data-label="Status">Complete</td>
 </tr>
 <tr>
-<td>Navigation and interaction</td>
-<td>3 (flow); 4.6</td>
-<td>Complete</td>
+<td data-label="What a designer expects">Navigation and interaction</td>
+<td data-label="Where it is">3 (flow); 4.6</td>
+<td data-label="Status">Complete</td>
 </tr>
 <tr>
-<td>Content and tone</td>
-<td>4.6; 6.3</td>
-<td>Complete</td>
+<td data-label="What a designer expects">Content and tone</td>
+<td data-label="Where it is">4.6; 6.3</td>
+<td data-label="Status">Complete</td>
 </tr>
 <tr>
-<td>Accessibility</td>
-<td>4.6 (WCAG 2.2 AA)</td>
-<td>Rules set; not audited</td>
+<td data-label="What a designer expects">Accessibility</td>
+<td data-label="Where it is">4.6 (WCAG 2.2 AA)</td>
+<td data-label="Status">Rules set; not audited</td>
 </tr>
 <tr>
-<td>Visual direction</td>
-<td>6.3</td>
-<td>Complete</td>
+<td data-label="What a designer expects">Visual direction</td>
+<td data-label="Where it is">6.3</td>
+<td data-label="Status">Complete</td>
 </tr>
 <tr>
-<td>Requirements and criteria</td>
-<td>3; 4</td>
-<td>Complete</td>
+<td data-label="What a designer expects">Requirements and criteria</td>
+<td data-label="Where it is">3; 4</td>
+<td data-label="Status">Complete</td>
 </tr>
 <tr>
-<td>Success measures</td>
-<td>1.1; 5</td>
-<td>Targets are assumptions</td>
+<td data-label="What a designer expects">Success measures</td>
+<td data-label="Where it is">1.1; 5</td>
+<td data-label="Status">Targets are assumptions</td>
 </tr>
 <tr>
-<td>Constraints</td>
-<td>Non-goals; 4.6</td>
-<td>Complete</td>
+<td data-label="What a designer expects">Constraints</td>
+<td data-label="Where it is">Non-goals; 4.6</td>
+<td data-label="Status">Complete</td>
 </tr>
 <tr>
-<td>Risks and open questions</td>
-<td>1.1; 5</td>
-<td>Complete</td>
+<td data-label="What a designer expects">Risks and open questions</td>
+<td data-label="Where it is">1.1; 5</td>
+<td data-label="Status">Complete</td>
 </tr>
 <tr>
-<td>Decision log</td>
-<td><code>docs/src/DECISIONS.md</code></td>
-<td>Complete</td>
+<td data-label="What a designer expects">Decision log</td>
+<td data-label="Where it is"><code>docs/src/DECISIONS.md</code></td>
+<td data-label="Status">Complete</td>
 </tr>
 </tbody></table>
 <p>The two weakest areas are research and accessibility. Research is desk research and simulated
@@ -1020,49 +1020,49 @@ screen reader yet.</p>
 </tr>
 </thead>
 <tbody><tr>
-<td>Empathise</td>
-<td>Desk research on buyers, rent, underwriting</td>
-<td>1a; 2; sources</td>
+<td data-label="Stage">Empathise</td>
+<td data-label="What we did">Desk research on buyers, rent, underwriting</td>
+<td data-label="Evidence">1a; 2; sources</td>
 </tr>
 <tr>
-<td>Empathise</td>
-<td>Six alternatives compared</td>
-<td>Competitor Analysis</td>
+<td data-label="Stage">Empathise</td>
+<td data-label="What we did">Six alternatives compared</td>
+<td data-label="Evidence">Competitor Analysis</td>
 </tr>
 <tr>
-<td>Empathise</td>
-<td>Five simulated customers used the app</td>
-<td><code>REVIEWS.md</code></td>
+<td data-label="Stage">Empathise</td>
+<td data-label="What we did">Five simulated customers used the app</td>
+<td data-label="Evidence"><code>REVIEWS.md</code></td>
 </tr>
 <tr>
-<td>Define</td>
-<td>Two personas, a point of view, three questions</td>
-<td>6.2 below</td>
+<td data-label="Stage">Define</td>
+<td data-label="What we did">Two personas, a point of view, three questions</td>
+<td data-label="Evidence">6.2 below</td>
 </tr>
 <tr>
-<td>Ideate</td>
-<td>Seven competitor features; four versions of each screen</td>
-<td>Competitor Analysis; 7</td>
+<td data-label="Stage">Ideate</td>
+<td data-label="What we did">Seven competitor features; four versions of each screen</td>
+<td data-label="Evidence">Competitor Analysis; 7</td>
 </tr>
 <tr>
-<td>Prototype</td>
-<td>A working app at 375 px and desktop</td>
-<td>The app; 4</td>
+<td data-label="Stage">Prototype</td>
+<td data-label="What we did">A working app at 375 px and desktop</td>
+<td data-label="Evidence">The app; 4</td>
 </tr>
 <tr>
-<td>Test</td>
-<td>Five scored rounds against a rubric</td>
-<td><code>RATINGS.md</code></td>
+<td data-label="Stage">Test</td>
+<td data-label="What we did">Five scored rounds against a rubric</td>
+<td data-label="Evidence"><code>RATINGS.md</code></td>
 </tr>
 <tr>
-<td>Test</td>
-<td>Each journey clicked through on phone and desktop</td>
-<td>Test log</td>
+<td data-label="Stage">Test</td>
+<td data-label="What we did">Each journey clicked through on phone and desktop</td>
+<td data-label="Evidence">Test log</td>
 </tr>
 <tr>
-<td>Test</td>
-<td>Interviews in the room</td>
-<td>Not done yet</td>
+<td data-label="Stage">Test</td>
+<td data-label="What we did">Interviews in the room</td>
+<td data-label="Evidence">Not done yet</td>
 </tr>
 </tbody></table>
 <p><strong>Point of view.</strong> Priya needs a way to make a mortgage payment feel normal before she borrows,
@@ -1093,44 +1093,44 @@ says &quot;not a final mortgage offer&quot;.</li>
 </tr>
 </thead>
 <tbody><tr>
-<td>The first screens felt like a loan form</td>
-<td>A gingerbread house; one question a screen</td>
+<td data-label="We learned">The first screens felt like a loan form</td>
+<td data-label="So we changed">A gingerbread house; one question a screen</td>
 </tr>
 <tr>
-<td>Three preset houses did not match dreams</td>
-<td>A house builder with six questions</td>
+<td data-label="We learned">Three preset houses did not match dreams</td>
+<td data-label="So we changed">A house builder with six questions</td>
 </tr>
 <tr>
-<td>Users asked &quot;can I save only the difference?&quot;</td>
-<td>Practise only the gap between rent and repayment</td>
+<td data-label="We learned">Users asked &quot;can I save only the difference?&quot;</td>
+<td data-label="So we changed">Practise only the gap between rent and repayment</td>
 </tr>
 <tr>
-<td>&quot;77%&quot; meant nothing to users</td>
-<td>A milestone ladder, then a road map with pins and &quot;You&quot;</td>
+<td data-label="We learned">&quot;77%&quot; meant nothing to users</td>
+<td data-label="So we changed">A milestone ladder, then a road map with pins and &quot;You&quot;</td>
 </tr>
 <tr>
-<td>A user cannot know their rate</td>
-<td>The bank sets the rate from loan-to-value bands</td>
+<td data-label="We learned">A user cannot know their rate</td>
+<td data-label="So we changed">The bank sets the rate from loan-to-value bands</td>
 </tr>
 <tr>
-<td>The bank needed a reason to act</td>
-<td>An offer in principle with checks and a decision</td>
+<td data-label="We learned">The bank needed a reason to act</td>
+<td data-label="So we changed">An offer in principle with checks and a decision</td>
 </tr>
 <tr>
-<td>On a phone the button was below the fold</td>
-<td>A fixed action bar and a bottom nav</td>
+<td data-label="We learned">On a phone the button was below the fold</td>
+<td data-label="So we changed">A fixed action bar and a bottom nav</td>
 </tr>
 <tr>
-<td>The saver was 2,000 px tall</td>
-<td>Save and Progress as separate journeys</td>
+<td data-label="We learned">The saver was 2,000 px tall</td>
+<td data-label="So we changed">Save and Progress as separate journeys</td>
 </tr>
 <tr>
-<td>The PRD page was a wall of text</td>
-<td>Story cards, a side nav, and the PRD in parts</td>
+<td data-label="We learned">The PRD page was a wall of text</td>
+<td data-label="So we changed">Story cards, a side nav, and the PRD in parts</td>
 </tr>
 <tr>
-<td>Buttons were off centre at 1,000 px</td>
-<td>Fixed in the theme; tested at five widths</td>
+<td data-label="We learned">Buttons were off centre at 1,000 px</td>
+<td data-label="So we changed">Fixed in the theme; tested at five widths</td>
 </tr>
 </tbody></table>
 <h4>How we test each change</h4>
@@ -1343,94 +1343,94 @@ each version from its description, and did not favour the built one. You pick; w
 </tr>
 </thead>
 <tbody><tr>
-<td>7.1 Landing</td>
-<td><strong>18</strong></td>
-<td>17</td>
-<td>16</td>
-<td>16</td>
-<td>A (built)</td>
-<td>Show the £478 gap, labelled &quot;example&quot;</td>
+<td data-label="Screen">7.1 Landing</td>
+<td data-label="A"><strong>18</strong></td>
+<td data-label="B">17</td>
+<td data-label="C">16</td>
+<td data-label="D">16</td>
+<td data-label="Reviewer&#39;s pick">A (built)</td>
+<td data-label="Improvement it suggests">Show the £478 gap, labelled &quot;example&quot;</td>
 </tr>
 <tr>
-<td>7.2 Demo</td>
-<td><strong>18</strong></td>
-<td>17</td>
-<td>15</td>
-<td>17</td>
-<td>A (built)</td>
-<td>Five slides, one win-win slide</td>
+<td data-label="Screen">7.2 Demo</td>
+<td data-label="A"><strong>18</strong></td>
+<td data-label="B">17</td>
+<td data-label="C">15</td>
+<td data-label="D">17</td>
+<td data-label="Reviewer&#39;s pick">A (built)</td>
+<td data-label="Improvement it suggests">Five slides, one win-win slide</td>
 </tr>
 <tr>
-<td>7.3 Builder</td>
-<td><strong>20</strong></td>
-<td>18</td>
-<td>16</td>
-<td>14</td>
-<td>A (built)</td>
-<td>A small house that gains each choice</td>
+<td data-label="Screen">7.3 Builder</td>
+<td data-label="A"><strong>20</strong></td>
+<td data-label="B">18</td>
+<td data-label="C">16</td>
+<td data-label="D">14</td>
+<td data-label="Reviewer&#39;s pick">A (built)</td>
+<td data-label="Improvement it suggests">A small house that gains each choice</td>
 </tr>
 <tr>
-<td>7.4 About you</td>
-<td><strong>21</strong></td>
-<td>18</td>
-<td>18</td>
-<td>16</td>
-<td>A (built)</td>
-<td>The gap and 4.5x check on rent, income</td>
+<td data-label="Screen">7.4 About you</td>
+<td data-label="A"><strong>21</strong></td>
+<td data-label="B">18</td>
+<td data-label="C">18</td>
+<td data-label="D">16</td>
+<td data-label="Reviewer&#39;s pick">A (built)</td>
+<td data-label="Improvement it suggests">The gap and 4.5x check on rent, income</td>
 </tr>
 <tr>
-<td>7.5 Plan</td>
-<td>17</td>
-<td><strong>19</strong></td>
-<td>16</td>
-<td>18</td>
-<td>B: rent + gap bar</td>
-<td>One line for rate and income check</td>
+<td data-label="Screen">7.5 Plan</td>
+<td data-label="A">17</td>
+<td data-label="B"><strong>19</strong></td>
+<td data-label="C">16</td>
+<td data-label="D">18</td>
+<td data-label="Reviewer&#39;s pick">B: rent + gap bar</td>
+<td data-label="Improvement it suggests">One line for rate and income check</td>
 </tr>
 <tr>
-<td>7.6 Save</td>
-<td>19</td>
-<td>20</td>
-<td><strong>21</strong></td>
-<td>20</td>
-<td>C: growing house</td>
-<td>A 5% / 10% / 15% bar under the house</td>
+<td data-label="Screen">7.6 Save</td>
+<td data-label="A">19</td>
+<td data-label="B">20</td>
+<td data-label="C"><strong>21</strong></td>
+<td data-label="D">20</td>
+<td data-label="Reviewer&#39;s pick">C: growing house</td>
+<td data-label="Improvement it suggests">A 5% / 10% / 15% bar under the house</td>
 </tr>
 <tr>
-<td>7.7 Progress</td>
-<td>18</td>
-<td><strong>20</strong></td>
-<td>17</td>
-<td>18</td>
-<td>B: readiness ring</td>
-<td>Deposit milestones under the ring</td>
+<td data-label="Screen">7.7 Progress</td>
+<td data-label="A">18</td>
+<td data-label="B"><strong>20</strong></td>
+<td data-label="C">17</td>
+<td data-label="D">18</td>
+<td data-label="Reviewer&#39;s pick">B: readiness ring</td>
+<td data-label="Improvement it suggests">Deposit milestones under the ring</td>
 </tr>
 <tr>
-<td>7.8 Bank overview</td>
-<td>15</td>
-<td>15</td>
-<td><strong>19</strong></td>
-<td>17</td>
-<td>C: work queue</td>
-<td>Segment counts in one line above it</td>
+<td data-label="Screen">7.8 Bank overview</td>
+<td data-label="A">15</td>
+<td data-label="B">15</td>
+<td data-label="C"><strong>19</strong></td>
+<td data-label="D">17</td>
+<td data-label="Reviewer&#39;s pick">C: work queue</td>
+<td data-label="Improvement it suggests">Segment counts in one line above it</td>
 </tr>
 <tr>
-<td>7.9 Underwriting</td>
-<td>19</td>
-<td>18</td>
-<td><strong>19</strong></td>
-<td>18</td>
-<td>C: side by side</td>
-<td>Each reason next to its evidence</td>
+<td data-label="Screen">7.9 Underwriting</td>
+<td data-label="A">19</td>
+<td data-label="B">18</td>
+<td data-label="C"><strong>19</strong></td>
+<td data-label="D">18</td>
+<td data-label="Reviewer&#39;s pick">C: side by side</td>
+<td data-label="Improvement it suggests">Each reason next to its evidence</td>
 </tr>
 <tr>
-<td>7.10 PRD page</td>
-<td>19</td>
-<td><strong>20</strong></td>
-<td>15</td>
-<td>15</td>
-<td>B: summary first</td>
-<td>Summary lines from each part&#39;s start</td>
+<td data-label="Screen">7.10 PRD page</td>
+<td data-label="A">19</td>
+<td data-label="B"><strong>20</strong></td>
+<td data-label="C">15</td>
+<td data-label="D">15</td>
+<td data-label="Reviewer&#39;s pick">B: summary first</td>
+<td data-label="Improvement it suggests">Summary lines from each part&#39;s start</td>
 </tr>
 </tbody></table>
 <h4>What the scores say</h4>
@@ -1477,24 +1477,24 @@ it cannot easily get today.</p>
 </tr>
 </thead>
 <tbody><tr>
-<td>Problem</td>
-<td>Unknown monthly cost; no proof</td>
-<td>Buyers are costly to win and hard to judge</td>
+<td data-label="">Problem</td>
+<td data-label="The renter">Unknown monthly cost; no proof</td>
+<td data-label="The bank">Buyers are costly to win and hard to judge</td>
 </tr>
 <tr>
-<td>What it gives</td>
-<td>The payment as a habit, a deposit</td>
-<td>Savers who become mortgage customers</td>
+<td data-label="">What it gives</td>
+<td data-label="The renter">The payment as a habit, a deposit</td>
+<td data-label="The bank">Savers who become mortgage customers</td>
 </tr>
 <tr>
-<td>How it feels</td>
-<td>No big change on moving day</td>
-<td>Customers who already trust the bank</td>
+<td data-label="">How it feels</td>
+<td data-label="The renter">No big change on moving day</td>
+<td data-label="The bank">Customers who already trust the bank</td>
 </tr>
 <tr>
-<td>Proof</td>
-<td>A record they can show a lender</td>
-<td>Real repayment behaviour, not a one-off form</td>
+<td data-label="">Proof</td>
+<td data-label="The renter">A record they can show a lender</td>
+<td data-label="The bank">Real repayment behaviour, not a one-off form</td>
 </tr>
 </tbody></table>
 <h4>Why a bank adopts it</h4>
@@ -1521,28 +1521,28 @@ a clear example of a bank helping customers avoid a loan they cannot afford.</li
 </tr>
 </thead>
 <tbody><tr>
-<td>Product and mortgage leads</td>
-<td>Savers who convert to mortgages, and how many</td>
+<td data-label="Who in the bank">Product and mortgage leads</td>
+<td data-label="What they need to see">Savers who convert to mortgages, and how many</td>
 </tr>
 <tr>
-<td>Credit risk</td>
-<td>That a saved record predicts repayment well enough to use</td>
+<td data-label="Who in the bank">Credit risk</td>
+<td data-label="What they need to see">That a saved record predicts repayment well enough to use</td>
 </tr>
 <tr>
-<td>Finance</td>
-<td>Cost to run against deposits held and cheaper acquisition</td>
+<td data-label="Who in the bank">Finance</td>
+<td data-label="What they need to see">Cost to run against deposits held and cheaper acquisition</td>
 </tr>
 <tr>
-<td>Marketing</td>
-<td>A festive, shareable story that brings in first-time buyers</td>
+<td data-label="Who in the bank">Marketing</td>
+<td data-label="What they need to see">A festive, shareable story that brings in first-time buyers</td>
 </tr>
 <tr>
-<td>Compliance</td>
-<td>Clear &quot;illustration, not an offer&quot; wording and fair treatment</td>
+<td data-label="Who in the bank">Compliance</td>
+<td data-label="What they need to see">Clear &quot;illustration, not an offer&quot; wording and fair treatment</td>
 </tr>
 <tr>
-<td>Data and privacy</td>
-<td>Consent for using saving behaviour in a lending decision</td>
+<td data-label="Who in the bank">Data and privacy</td>
+<td data-label="What they need to see">Consent for using saving behaviour in a lending decision</td>
 </tr>
 </tbody></table>
 <h4>Success after a year</h4>
@@ -1654,58 +1654,58 @@ smaller house or a bigger deposit. Saving together is a later idea (see the road
 </tr>
 </thead>
 <tbody><tr>
-<td>1. Need</td>
-<td>Scrolls house listings on her phone</td>
-<td>&quot;Could I ever afford one?&quot;</td>
-<td>Hopeful, doubtful</td>
+<td data-label="Step">1. Need</td>
+<td data-label="Does">Scrolls house listings on her phone</td>
+<td data-label="Thinks">&quot;Could I ever afford one?&quot;</td>
+<td data-label="Feels">Hopeful, doubtful</td>
 </tr>
 <tr>
-<td>2. Start</td>
-<td>Opens the app, taps Find my house</td>
-<td>&quot;This looks quick and friendly&quot;</td>
-<td>Curious</td>
+<td data-label="Step">2. Start</td>
+<td data-label="Does">Opens the app, taps Find my house</td>
+<td data-label="Thinks">&quot;This looks quick and friendly&quot;</td>
+<td data-label="Feels">Curious</td>
 </tr>
 <tr>
-<td>3. House</td>
-<td>Picks the little cottage, £300,000</td>
-<td>&quot;That is the one I would want&quot;</td>
-<td>Excited</td>
+<td data-label="Step">3. House</td>
+<td data-label="Does">Picks the little cottage, £300,000</td>
+<td data-label="Thinks">&quot;That is the one I would want&quot;</td>
+<td data-label="Feels">Excited</td>
 </tr>
 <tr>
-<td>4. About her</td>
-<td>Enters deposit, income, rent, rate</td>
-<td>&quot;Nothing real is stored, fine&quot;</td>
-<td>Cautious</td>
+<td data-label="Step">4. About her</td>
+<td data-label="Does">Enters deposit, income, rent, rate</td>
+<td data-label="Thinks">&quot;Nothing real is stored, fine&quot;</td>
+<td data-label="Feels">Cautious</td>
 </tr>
 <tr>
-<td>5. Plan</td>
-<td>Sees £1,578 a month, 90% loan to value</td>
-<td>&quot;Only £478 more than rent&quot;</td>
-<td>Relieved</td>
+<td data-label="Step">5. Plan</td>
+<td data-label="Does">Sees £1,578 a month, 90% loan to value</td>
+<td data-label="Thinks">&quot;Only £478 more than rent&quot;</td>
+<td data-label="Feels">Relieved</td>
 </tr>
 <tr>
-<td>6. Saver</td>
-<td>Starts the saver, saves month one</td>
-<td>&quot;I can at least try&quot;</td>
-<td>Determined</td>
+<td data-label="Step">6. Saver</td>
+<td data-label="Does">Starts the saver, saves month one</td>
+<td data-label="Thinks">&quot;I can at least try&quot;</td>
+<td data-label="Feels">Determined</td>
 </tr>
 <tr>
-<td>7. Habit</td>
-<td>Saves monthly, passes the 5% pin on the road</td>
-<td>&quot;Three in a row!&quot;</td>
-<td>Proud</td>
+<td data-label="Step">7. Habit</td>
+<td data-label="Does">Saves monthly, passes the 5% pin on the road</td>
+<td data-label="Thinks">&quot;Three in a row!&quot;</td>
+<td data-label="Feels">Proud</td>
 </tr>
 <tr>
-<td>8. Slip</td>
-<td>Skips a month, the streak resets</td>
-<td>&quot;The money is still there&quot;</td>
-<td>Annoyed, then OK</td>
+<td data-label="Step">8. Slip</td>
+<td data-label="Does">Skips a month, the streak resets</td>
+<td data-label="Thinks">&quot;The money is still there&quot;</td>
+<td data-label="Feels">Annoyed, then OK</td>
 </tr>
 <tr>
-<td>9. Outcome</td>
-<td>Sees readiness and the deposit goal</td>
-<td>&quot;I could talk to a lender&quot;</td>
-<td>Confident</td>
+<td data-label="Step">9. Outcome</td>
+<td data-label="Does">Sees readiness and the deposit goal</td>
+<td data-label="Thinks">&quot;I could talk to a lender&quot;</td>
+<td data-label="Feels">Confident</td>
 </tr>
 </tbody></table>
 <h4>Moments that matter</h4>
@@ -1787,24 +1787,24 @@ Reward (fixed list of four) ── earned when the best streak reaches its month
 </tr>
 </thead>
 <tbody><tr>
-<td>State</td>
-<td>step, house, pot, amount</td>
-<td>One per device</td>
+<td data-label="Entity">State</td>
+<td data-label="Fields">step, house, pot, amount</td>
+<td data-label="Notes">One per device</td>
 </tr>
 <tr>
-<td>House</td>
-<td>name, price, deposit, income, years, rate</td>
-<td>Entered or picked by the saver</td>
+<td data-label="Entity">House</td>
+<td data-label="Fields">name, price, deposit, income, years, rate</td>
+<td data-label="Notes">Entered or picked by the saver</td>
 </tr>
 <tr>
-<td>Pot</td>
-<td>months (saved or missed, in order), saved (£)</td>
-<td>Created by Start my saver</td>
+<td data-label="Entity">Pot</td>
+<td data-label="Fields">months (saved or missed, in order), saved (£)</td>
+<td data-label="Notes">Created by Start my saver</td>
 </tr>
 <tr>
-<td>Reward</td>
-<td>months, name, note</td>
-<td>Fixed in the code, not stored</td>
+<td data-label="Entity">Reward</td>
+<td data-label="Fields">months, name, note</td>
+<td data-label="Notes">Fixed in the code, not stored</td>
 </tr>
 </tbody></table>
 <p>Plan, readiness and the deposit goal are worked out from these each time, never stored.</p>
@@ -1831,39 +1831,39 @@ an address or account details. All demo content is fictional.</p>
 </tr>
 </thead>
 <tbody><tr>
-<td>Layout</td>
-<td><code>next/app/layout.tsx</code></td>
-<td>Header with links to Home and the PRD, and the footer</td>
+<td data-label="Block">Layout</td>
+<td data-label="File"><code>next/app/layout.tsx</code></td>
+<td data-label="What it does">Header with links to Home and the PRD, and the footer</td>
 </tr>
 <tr>
-<td>Page</td>
-<td><code>next/app/page.tsx</code></td>
-<td>Picks the screen for the current step: intro, steps or saver</td>
+<td data-label="Block">Page</td>
+<td data-label="File"><code>next/app/page.tsx</code></td>
+<td data-label="What it does">Picks the screen for the current step: intro, steps or saver</td>
 </tr>
 <tr>
-<td>Steps</td>
-<td><code>next/components/Steps.tsx</code></td>
-<td>The house, about you and plan screens</td>
+<td data-label="Block">Steps</td>
+<td data-label="File"><code>next/components/Steps.tsx</code></td>
+<td data-label="What it does">The house, about you and plan screens</td>
 </tr>
 <tr>
-<td>Saver</td>
-<td><code>next/components/Saver.tsx</code></td>
-<td>Save and Skip, advent calendar, goal, rewards, readiness</td>
+<td data-label="Block">Saver</td>
+<td data-label="File"><code>next/components/Saver.tsx</code></td>
+<td data-label="What it does">Save and Skip, advent calendar, goal, rewards, readiness</td>
 </tr>
 <tr>
-<td>House picture</td>
-<td><code>next/components/HousePicture.tsx</code></td>
-<td>The SVG house that gains decorations</td>
+<td data-label="Block">House picture</td>
+<td data-label="File"><code>next/components/HousePicture.tsx</code></td>
+<td data-label="What it does">The SVG house that gains decorations</td>
 </tr>
 <tr>
-<td>Logic</td>
-<td><code>next/lib/saver.ts</code></td>
-<td>Mortgage maths, the pot, streaks, rewards, readiness, goal</td>
+<td data-label="Block">Logic</td>
+<td data-label="File"><code>next/lib/saver.ts</code></td>
+<td data-label="What it does">Mortgage maths, the pot, streaks, rewards, readiness, goal</td>
 </tr>
 <tr>
-<td>Store</td>
-<td><code>next/lib/store.ts</code></td>
-<td>Holds the state, saves it on the device, formats money</td>
+<td data-label="Block">Store</td>
+<td data-label="File"><code>next/lib/store.ts</code></td>
+<td data-label="What it does">Holds the state, saves it on the device, formats money</td>
 </tr>
 </tbody></table>
 <p>Only the logic knows the rules. The screens show its results and call it on each tap.</p>
@@ -1892,39 +1892,39 @@ an address or account details. All demo content is fictional.</p>
 </tr>
 </thead>
 <tbody><tr>
-<td>Next.js 16 with React 19</td>
-<td>Components per screen; static export, so no server is needed</td>
-<td>Free</td>
+<td data-label="Choice">Next.js 16 with React 19</td>
+<td data-label="Reason">Components per screen; static export, so no server is needed</td>
+<td data-label="Cost">Free</td>
 </tr>
 <tr>
-<td>TypeScript</td>
-<td>Catches mistakes in the mortgage maths and the state</td>
-<td>Free</td>
+<td data-label="Choice">TypeScript</td>
+<td data-label="Reason">Catches mistakes in the mortgage maths and the state</td>
+<td data-label="Cost">Free</td>
 </tr>
 <tr>
-<td>Webpack (Next&#39;s older bundler)</td>
-<td>Its code still loads once inlined into one file</td>
-<td>Free</td>
+<td data-label="Choice">Webpack (Next&#39;s older bundler)</td>
+<td data-label="Reason">Its code still loads once inlined into one file</td>
+<td data-label="Cost">Free</td>
 </tr>
 <tr>
-<td>Shared hackday theme (CSS)</td>
-<td>One festive look across landing page, PRD and app</td>
-<td>Free</td>
+<td data-label="Choice">Shared hackday theme (CSS)</td>
+<td data-label="Reason">One festive look across landing page, PRD and app</td>
+<td data-label="Cost">Free</td>
 </tr>
 <tr>
-<td>Browser local storage</td>
-<td>Keeps progress on the device with no account or server</td>
-<td>Free</td>
+<td data-label="Choice">Browser local storage</td>
+<td data-label="Reason">Keeps progress on the device with no account or server</td>
+<td data-label="Cost">Free</td>
 </tr>
 <tr>
-<td>GitHub Pages</td>
-<td>Free static hosting from a public repository, publishable today</td>
-<td>Free</td>
+<td data-label="Choice">GitHub Pages</td>
+<td data-label="Reason">Free static hosting from a public repository, publishable today</td>
+<td data-label="Cost">Free</td>
 </tr>
 <tr>
-<td>Node test runner</td>
-<td>Tests the logic with no extra test framework</td>
-<td>Free</td>
+<td data-label="Choice">Node test runner</td>
+<td data-label="Reason">Tests the logic with no extra test framework</td>
+<td data-label="Cost">Free</td>
 </tr>
 </tbody></table>
 <h4>What runs where</h4>
@@ -1973,7 +1973,7 @@ static export is no longer enough and the hosting choice must be reopened.</p>
 </section>
 </div>
 </div>
-<nav class="doc-nav" aria-label="Sections"><a href="#prd">PRD</a><a href="#design-product">Product</a><a href="#design-architecture">Architecture</a><a href="#top">Top</a></nav>
+<nav class="doc-nav" aria-label="Sections"><a href="#contents">Contents</a><a href="#prd">PRD</a><a href="#design-product">Product</a><a href="#design-architecture">Architecture</a><a href="#top">Top</a></nav>
 <script>
 (() => {
   const links = [...document.querySelectorAll(".toc li li a")];

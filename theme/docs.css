@@ -7,14 +7,52 @@
 #prd p:has(> strong:first-child) + ul {
   margin: 0 0 1.5rem; padding: .2rem 1rem .8rem 2.2rem; border-radius: 0 0 var(--radius) 0; }
 
+/* On a phone the contents list opens as a sheet from the bottom nav's Contents link. */
 .doc-layout .toc { display: none; }
+.doc-layout .toc:target {
+  display: block; position: fixed; inset: 3.5rem 0 3.5rem 0; z-index: 20; margin: 0;
+  overflow-y: auto; border-radius: 0; padding: 1rem 1.25rem; background: var(--bg);
+}
+.doc-layout .toc:target summary { font-weight: 700; margin-bottom: .5rem; }
+/* The contents list: group labels and plain links, the current section marked. */
+.doc-layout .toc ul { list-style: none; margin: 0; padding: 0; }
+.doc-layout .toc > ul > li { margin: 0 0 1.25rem; }
+.doc-layout .toc > ul > li > a {
+  display: block; margin: 0 0 .35rem; font-size: .75rem; font-weight: 600;
+  letter-spacing: .06em; text-transform: uppercase; color: var(--muted);
+}
+.doc-layout .toc li li a {
+  display: block; padding: .45rem .75rem; color: var(--text); border-left: 2px solid var(--line);
+}
+.doc-layout .toc a { text-decoration: none; }
+.doc-layout .toc a:hover { color: var(--accent); }
+.doc-layout .toc a[aria-current="true"] {
+  color: var(--accent); border-left-color: var(--accent); font-weight: 600;
+}
+.doc-nav { padding-inline: .25rem; }
+.doc-nav a { white-space: nowrap; min-width: 0; }
+/* On a phone each table row is a small card: every value is labelled with its column. */
+.doc-body table, .doc-body tbody, .doc-body tr, .doc-body td { display: block; }
+.doc-body thead { display: none; }
+.doc-body tr {
+  background: var(--surface); border: 1px solid var(--line); border-radius: .7rem;
+  padding: .5rem .8rem; margin: 0 0 .6rem;
+}
+.doc-body td { border: 0; padding: .15rem 0; font-size: .95rem; }
+.doc-body td[data-label]::before {
+  content: attr(data-label); display: block; font-size: .75rem; color: var(--muted);
+  text-transform: uppercase; letter-spacing: .04em; margin-top: .25rem;
+}
+.doc-body td:first-child { font-weight: 600; font-size: 1rem; }
+.doc-body td:first-child::before { display: none; }
+.doc-body pre { font-size: .8rem; }
 .doc-nav {
   position: fixed; inset: auto 0 0 0; z-index: 10; display: flex; background: var(--surface);
   border-top: 1px solid var(--line); padding-bottom: env(safe-area-inset-bottom);
 }
 .doc-nav a {
   flex: 1; text-align: center; padding: .9rem 0; min-height: 48px; color: var(--text);
-  text-decoration: none; font-size: .9rem; font-weight: 600;
+  text-decoration: none; font-size: .8rem; font-weight: 600;
 }
 body:has(.doc-nav) { padding-bottom: 3.5rem; }
 
@@ -25,21 +63,16 @@ body:has(.doc-nav) { padding-bottom: 3.5rem; }
     max-height: calc(100vh - 3rem); overflow-y: auto; background: none; border: 0; padding: 0;
     font-size: .875rem;
   }
+  .doc-layout .toc:target {
+    position: sticky; inset: auto; z-index: auto; padding: 0; background: none;
+  }
   .doc-layout .toc summary { display: none; }
-  .doc-layout .toc ul { list-style: none; margin: 0; padding: 0; }
-  .doc-layout .toc > ul > li { margin: 0 0 1.25rem; }
-  .doc-layout .toc > ul > li > a {
-    display: block; margin: 0 0 .35rem; font-size: .75rem; font-weight: 600;
-    letter-spacing: .06em; text-transform: uppercase; color: var(--muted);
-  }
-  .doc-layout .toc li li a {
-    display: block; padding: .3rem .75rem; color: var(--text); border-left: 2px solid var(--line);
-  }
-  .doc-layout .toc a { text-decoration: none; }
-  .doc-layout .toc a:hover { color: var(--accent); }
-  .doc-layout .toc a[aria-current="true"] {
-    color: var(--accent); border-left-color: var(--accent); font-weight: 600;
-  }
+  .doc-body table { display: table; } .doc-body thead { display: table-header-group; }
+  .doc-body tbody { display: table-row-group; }
+  .doc-body tr { display: table-row; background: none; border: 0; padding: 0; }
+  .doc-body td { display: table-cell; border-bottom: 1px solid var(--line); padding: .4rem .6rem; }
+  .doc-body td[data-label]::before { content: none; }
+  .doc-body td:first-child { font-weight: 400; }
   .doc-nav { display: none; }
   body:has(.doc-nav) { padding-bottom: 0; }
   .doc-body { max-width: 46rem; }
