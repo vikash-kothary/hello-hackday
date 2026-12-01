@@ -12,6 +12,7 @@
 .hero-band h1 span { display: block; color: var(--accent); }
 .hero-band .lead { max-width: 36rem; margin: 0 auto 1.75rem; }
 .hero-band .actions, .closing .actions { justify-content: center; text-align: center; }
+.hero-band p, .closing p { margin-inline: auto; }
 .tab { display: flex; flex-direction: column; justify-content: flex-start; }
 .win-title { text-align: center; margin: 2.5rem 0 0; font-size: 1.5rem; }
 .tabs { display: flex; border-bottom: 1px solid var(--line); margin-top: 1rem; }
