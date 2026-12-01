@@ -18,7 +18,7 @@
 <main class="wrap">
 <h1 id="top">Gingerbread House</h1>
 <div class="doc-layout">
-<details class="toc" open><summary>Contents</summary><ul><li><a href="#prd">PRD</a><ul><li><a href="#prd-purpose">Purpose</a></li><li><a href="#prd-problem-statement">Problem statement</a></li><li><a href="#prd-goals">Goals</a></li><li><a href="#prd-non-goals-this-release">Non-goals (this release)</a></li><li><a href="#prd-how-to-read-this-prd">How to read this PRD</a></li><li><a href="#prd-1-business-case">1. Business case</a></li><li><a href="#prd-1-1-model-scorecard-and-next-steps">1.1 Model, scorecard and next steps</a></li><li><a href="#prd-2-underwriting">2. Underwriting</a></li><li><a href="#prd-3-users-and-core-journeys">3. Users and core journeys</a></li><li><a href="#prd-4-requirements">4. Requirements</a></li><li><a href="#prd-5-measures-and-delivery">5. Measures and delivery</a></li><li><a href="#prd-6-design-review-and-process">6. Design review and process</a></li><li><a href="#prd-6-4-what-we-learned-and-what-changed">6.4 What we learned, and what changed</a></li><li><a href="#prd-7-screens-four-versions-each">7. Screens: four versions each</a></li></ul></li><li><a href="#design-product">Design (Product)</a><ul><li><a href="#product-vision">Product Vision</a></li><li><a href="#competitor-analysis">Competitor Analysis</a></li><li><a href="#personas">Personas</a></li><li><a href="#user-journeys">User Journeys</a></li><li><a href="#product-roadmap">Product Roadmap</a></li></ul></li><li><a href="#design-architecture">Design (Architecture)</a><ul><li><a href="#data-architecture">Data Architecture</a></li><li><a href="#application-architecture">Application Architecture</a></li><li><a href="#technology-architecture">Technology Architecture</a></li><li><a href="#architectural-options">Architectural Options</a></li></ul></li></ul></details>
+<details class="toc" open><summary>Contents</summary><ul><li><a href="#prd">PRD</a><ul><li><a href="#prd-purpose">Purpose</a></li><li><a href="#prd-problem-statement">Problem statement</a></li><li><a href="#prd-goals">Goals</a></li><li><a href="#prd-non-goals-this-release">Non-goals (this release)</a></li><li><a href="#prd-how-to-read-this-prd">How to read this PRD</a></li><li><a href="#prd-1-business-case">1. Business case</a></li><li><a href="#prd-1-1-model-scorecard-and-next-steps">1.1 Model, scorecard and next steps</a></li><li><a href="#prd-2-underwriting">2. Underwriting</a></li><li><a href="#prd-2-1-systems-and-data">2.1 Systems and data</a></li><li><a href="#prd-3-users-and-core-journeys">3. Users and core journeys</a></li><li><a href="#prd-4-requirements">4. Requirements</a></li><li><a href="#prd-5-measures-and-delivery">5. Measures and delivery</a></li><li><a href="#prd-6-design-review-and-process">6. Design review and process</a></li><li><a href="#prd-6-4-what-we-learned-and-what-changed">6.4 What we learned, and what changed</a></li><li><a href="#prd-7-screens-four-versions-each">7. Screens: four versions each</a></li><li><a href="#prd-7-12-independent-scores">7.12 Independent scores</a></li></ul></li><li><a href="#design-product">Design (Product)</a><ul><li><a href="#product-vision">Product Vision</a></li><li><a href="#competitor-analysis">Competitor Analysis</a></li><li><a href="#personas">Personas</a></li><li><a href="#user-journeys">User Journeys</a></li><li><a href="#product-roadmap">Product Roadmap</a></li></ul></li><li><a href="#design-architecture">Design (Architecture)</a><ul><li><a href="#data-architecture">Data Architecture</a></li><li><a href="#application-architecture">Application Architecture</a></li><li><a href="#technology-architecture">Technology Architecture</a></li><li><a href="#architectural-options">Architectural Options</a></li></ul></li></ul></details>
 <div class="doc-body">
 <section id="prd">
 <h2>Product requirements (PRD)</h2>
@@ -68,11 +68,14 @@ and is the first source to use in a later release.</li>
 <h3 id="prd-how-to-read-this-prd">How to read this PRD</h3>
 <ol>
 <li><strong>Business case:</strong> the market, the value for the bank and the user, and a model.</li>
-<li><strong>Underwriting:</strong> how a UK lender decides today, the evidence this product adds, and the
-steps from the app&#39;s data to an offer in principle.</li>
+<li><strong>Underwriting:</strong> how a UK lender decides today, the evidence this product adds, the steps
+to an offer in principle, and the systems and data behind it.</li>
 <li><strong>Users and journeys:</strong> two personas and five core journeys with acceptance criteria.</li>
 <li><strong>Requirements:</strong> functional and non-functional requirements with priorities.</li>
 <li><strong>Measures and delivery:</strong> success metrics, phases, open questions and the test log.</li>
+<li><strong>Design review and process:</strong> a designer&#39;s review of this PRD, the design thinking record,
+and what changed and why.</li>
+<li><strong>Screens:</strong> four versions of every screen, with independent scores.</li>
 </ol>
 <h3 id="prd-1-business-case">1. Business case</h3>
 <h4>Recommendation</h4>
@@ -349,6 +352,147 @@ Gingerbread House goes one step further: the saver practises the exact new repay
 FCA Handbook and the Bank of England before use.</li>
 <li>Average product rate 4.4% and stress rates: <a href="https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026">Bank of England, November 2026</a>.</li>
 </ul>
+<h3 id="prd-2-1-systems-and-data">2.1 Systems and data</h3>
+<p>The bank view shows where each value comes from, so an underwriter can trust it. Some data the
+user gives; most comes from the bank&#39;s own systems, with consent.</p>
+<h4>Data and its source</h4>
+<table>
+<thead>
+<tr>
+<th>Data</th>
+<th>Source system</th>
+<th>How it is used</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>House and price</td>
+<td>User (the builder)</td>
+<td>The loan and the loan to value</td>
+</tr>
+<tr>
+<td>Deposit</td>
+<td>Lifetime ISA</td>
+<td>Balance and government bonus, towards 5%, 10%, 15%</td>
+</tr>
+<tr>
+<td>Income</td>
+<td>User, then current account</td>
+<td>Checked against three months of salary credits</td>
+</tr>
+<tr>
+<td>Rent</td>
+<td>Current account</td>
+<td>Three rent payments in three months</td>
+</tr>
+<tr>
+<td>Committed spending</td>
+<td>Current account</td>
+<td>Bills and credit payments in three months</td>
+</tr>
+<tr>
+<td>Practice record</td>
+<td>Savings platform</td>
+<td>The pot: one transfer of the gap each month</td>
+</tr>
+<tr>
+<td>Credit file</td>
+<td>Credit reference agency</td>
+<td>A soft search, with no mark on the file</td>
+</tr>
+<tr>
+<td>Rate</td>
+<td>Mortgage pricing</td>
+<td>The rate for the loan-to-value band</td>
+</tr>
+</tbody></table>
+<p>If the user banks elsewhere, open banking gives the same three months, with consent.</p>
+<h4>Systems and teams in the journey</h4>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>System</th>
+<th>Team</th>
+<th>What it gives</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td>Gingerbread House app</td>
+<td>Digital</td>
+<td>Builder answers and consent</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Savings platform</td>
+<td>Savings</td>
+<td>The practice pot and its deposits</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Current accounts</td>
+<td>Retail banking</td>
+<td>Three months of salary, rent and bills</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Open banking</td>
+<td>Retail banking</td>
+<td>The same data from another bank</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Lifetime ISA</td>
+<td>Savings and ISAs</td>
+<td>Deposit balance and bonus</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Customer data and KYC</td>
+<td>Financial crime</td>
+<td>Identity and address</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Credit reference agency</td>
+<td>Credit risk</td>
+<td>A soft credit search</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Affordability engine</td>
+<td>Credit risk</td>
+<td>Income, spending, stress test, income limit</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Mortgage pricing</td>
+<td>Mortgages product</td>
+<td>Rates by loan-to-value band</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Mortgage origination</td>
+<td>Mortgages</td>
+<td>The offer in principle, then the application</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Consent records</td>
+<td>Data protection</td>
+<td>What was shared, and when</td>
+</tr>
+</tbody></table>
+<h4>Who must agree</h4>
+<ul>
+<li><strong>Savings and Mortgages</strong> own the product and the hand-off from pot to offer.</li>
+<li><strong>Credit risk</strong> decides if a practice record counts as evidence, and how much.</li>
+<li><strong>Data protection and Compliance</strong> approve the consent wording and the Consumer Duty case.</li>
+<li><strong>Financial crime</strong> owns identity checks before any offer.</li>
+</ul>
+<h4>In the prototype</h4>
+<p>Every system is simulated on the device with example data. The bank dashboard shows each
+value with a source tag, the three months of example transactions, and this system map.</p>
 <h3 id="prd-3-users-and-core-journeys">3. Users and core journeys</h3>
 <h4>Personas</h4>
 <ul>
@@ -617,6 +761,24 @@ Bank:   Overview → Customers → Profile (checks, evidence, stress test) → I
 <td>Real identity, credit and income checks</td>
 <td>Should</td>
 <td>Later</td>
+</tr>
+<tr>
+<td>UW-06</td>
+<td>Each value shows its source system; three months of transactions</td>
+<td>Must</td>
+<td>Done</td>
+</tr>
+<tr>
+<td>UW-07</td>
+<td>A map of the systems and teams in the journey</td>
+<td>Must</td>
+<td>Done</td>
+</tr>
+<tr>
+<td>UW-08</td>
+<td>One dashboard page: figures, all customers, the selected profile</td>
+<td>Must</td>
+<td>Done</td>
 </tr>
 <tr>
 <td>UW-05</td>
@@ -1090,7 +1252,7 @@ Trade-off: easy comparison; less room for the income check.</p>
 Trade-off: very readable; numbers are harder to scan.</p>
 <h4>7.6 Save</h4>
 <p><strong>A. Road map (built).</strong> A winding road to the gingerbread house, a pin for each milestone,
-&quot;You&quot; on the road, rewards, then Save and Skip in the action bar.</p>
+&quot;You&quot; on the road, the next stop, then Save and Skip in the action bar.</p>
 <pre><code class="language-text">      [🏠]
    📍 Mortgage paid off · in about 27 years
   📍 The keys · in about 2 years
@@ -1163,8 +1325,132 @@ Trade-off: short pages; harder to search the whole PRD.</p>
 <p><strong>D. Slide deck.</strong> The PRD as slides for a review meeting.
 Trade-off: good for presenting; poor as a working document.</p>
 <h4>7.11 Scores</h4>
-<p>An independent reviewer, with no part in this work, scored each version from its description
-against the rubric in <code>RATINGS.md</code>. The scores are below when the review is done.</p>
+<p>An independent reviewer (a separate LLM with none of the working context) scored each version
+from its description against the rubric in <code>RATINGS.md</code>. The full tables are in 7.12.</p>
+<h3 id="prd-7-12-independent-scores">7.12 Independent scores</h3>
+<p>Scores out of 25 (purpose, hierarchy, fit, trust, delight; 1 to 5 each). The reviewer judged
+each version from its description, and did not favour the built one. You pick; we build it.</p>
+<table>
+<thead>
+<tr>
+<th>Screen</th>
+<th>A</th>
+<th>B</th>
+<th>C</th>
+<th>D</th>
+<th>Reviewer&#39;s pick</th>
+<th>Improvement it suggests</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>7.1 Landing</td>
+<td><strong>18</strong></td>
+<td>17</td>
+<td>16</td>
+<td>16</td>
+<td>A (built)</td>
+<td>Show the £478 gap, labelled &quot;example&quot;</td>
+</tr>
+<tr>
+<td>7.2 Demo</td>
+<td><strong>18</strong></td>
+<td>17</td>
+<td>15</td>
+<td>17</td>
+<td>A (built)</td>
+<td>Five slides, one win-win slide</td>
+</tr>
+<tr>
+<td>7.3 Builder</td>
+<td><strong>20</strong></td>
+<td>18</td>
+<td>16</td>
+<td>14</td>
+<td>A (built)</td>
+<td>A small house that gains each choice</td>
+</tr>
+<tr>
+<td>7.4 About you</td>
+<td><strong>21</strong></td>
+<td>18</td>
+<td>18</td>
+<td>16</td>
+<td>A (built)</td>
+<td>The gap and 4.5x check on rent, income</td>
+</tr>
+<tr>
+<td>7.5 Plan</td>
+<td>17</td>
+<td><strong>19</strong></td>
+<td>16</td>
+<td>18</td>
+<td>B: rent + gap bar</td>
+<td>One line for rate and income check</td>
+</tr>
+<tr>
+<td>7.6 Save</td>
+<td>19</td>
+<td>20</td>
+<td><strong>21</strong></td>
+<td>20</td>
+<td>C: growing house</td>
+<td>A 5% / 10% / 15% bar under the house</td>
+</tr>
+<tr>
+<td>7.7 Progress</td>
+<td>18</td>
+<td><strong>20</strong></td>
+<td>17</td>
+<td>18</td>
+<td>B: readiness ring</td>
+<td>Deposit milestones under the ring</td>
+</tr>
+<tr>
+<td>7.8 Bank overview</td>
+<td>15</td>
+<td>15</td>
+<td><strong>19</strong></td>
+<td>17</td>
+<td>C: work queue</td>
+<td>Segment counts in one line above it</td>
+</tr>
+<tr>
+<td>7.9 Underwriting</td>
+<td>19</td>
+<td>18</td>
+<td><strong>19</strong></td>
+<td>18</td>
+<td>C: side by side</td>
+<td>Each reason next to its evidence</td>
+</tr>
+<tr>
+<td>7.10 PRD page</td>
+<td>19</td>
+<td><strong>20</strong></td>
+<td>15</td>
+<td>15</td>
+<td>B: summary first</td>
+<td>Summary lines from each part&#39;s start</td>
+</tr>
+</tbody></table>
+<h4>What the scores say</h4>
+<ul>
+<li><strong>Trust</strong> is the most common weak score. Figures such as £300,000, £1,578 and 4.4% rarely
+carry an &quot;example&quot; label on the screen itself. One shared &quot;Example, not an offer&quot; chip on every
+figure would raise several screens at once.</li>
+<li><strong>Hierarchy</strong> is weak where a screen stacks equal tiles (Plan, Progress, Bank overview). The
+winning versions have one focal point and one action.</li>
+<li><strong>Fit</strong> is weak for ideas that need room: tooltips, sliders, maps and tabs at 375 px.</li>
+<li><strong>Delight</strong> is weak on the bank screens; that matters less there than trust and speed.</li>
+</ul>
+<h4>Notes</h4>
+<ul>
+<li>Some options work together rather than compete: the parcel tracker (7.7 D) is Progress after
+asking; the segments (7.8 D) fit above the work queue (7.8 C).</li>
+<li>The reviewer scored Save A before its reward chips were removed. The road map stays in place
+until you pick.</li>
+<li>Totals below 23 (90%) mean every screen still has room to improve after the pick.</li>
+</ul>
 </section>
 <h2 id="design-product">Design (Product)</h2>
 <section id="product-vision">
