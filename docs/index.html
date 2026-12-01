@@ -16,8 +16,10 @@
 </nav>
 </div></header>
 <main class="wrap">
-<h1>Gingerbread House</h1>
+<h1 id="top">Gingerbread House</h1>
+<div class="doc-layout">
 <details class="toc" open><summary>Contents</summary><ul><li><a href="#prd">PRD</a></li><li><a href="#design-product">Design (Product)</a><ul><li><a href="#product-vision">Product Vision</a></li><li><a href="#competitor-analysis">Competitor Analysis</a></li><li><a href="#personas">Personas</a></li><li><a href="#user-journeys">User Journeys</a></li><li><a href="#product-roadmap">Product Roadmap</a></li></ul></li><li><a href="#design-architecture">Design (Architecture)</a><ul><li><a href="#data-architecture">Data Architecture</a></li><li><a href="#application-architecture">Application Architecture</a></li><li><a href="#technology-architecture">Technology Architecture</a></li><li><a href="#architectural-options">Architectural Options</a></li></ul></li></ul></details>
+<div class="doc-body">
 <section id="prd">
 <h2>Product requirements (PRD)</h2>
 <p><img src="../gingerbread.svg" alt="A gingerbread house with all four rewards"></p>
@@ -91,11 +93,11 @@ with a tree. Each reward shows on my house.</li>
 </ul>
 <p><strong>US-6. Know my deposit date.</strong> As a saver, I want to know when I reach my deposit goal.</p>
 <ul>
-<li>AC-6.1 Given the Calendar tab, then it shows a 15% deposit goal and the months to reach it.</li>
+<li>AC-6.1 Given the Progress screen, then it shows a 15% deposit goal and the months to reach it.</li>
 </ul>
 <p><strong>US-7. Know when I am ready.</strong> As a saver, I want to see my readiness for a better rate.</p>
 <ul>
-<li>AC-7.1 Given months in the pot, then the Ready tab shows the months out of 12 and an example
+<li>AC-7.1 Given months in the pot, then the Progress screen shows the months out of 12 and an example
 rate, labelled &quot;an illustration, not an offer&quot;.</li>
 <li>AC-7.2 Given a reload on the same device, then the saver opens at the same step.</li>
 <li>AC-7.3 Given the landing page, the PRD or the app, then the other two are one push away.</li>
@@ -634,6 +636,9 @@ Option B. The deploy is still one HTML file, so hosting did not change.</p>
 <p>If a later release needs a backend (a real lender export, reminders or saving together), the
 static export is no longer enough and the hosting choice must be reopened.</p>
 </section>
+</div>
+</div>
+<nav class="doc-nav" aria-label="Sections"><a href="#prd">PRD</a><a href="#design-product">Product</a><a href="#design-architecture">Architecture</a><a href="#top">Top</a></nav>
 <p class="actions">
 <a class="btn" href="../app/index.html">Open the app</a>
 </p>
