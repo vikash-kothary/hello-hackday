@@ -18,7 +18,7 @@
 <main class="wrap">
 <h1 id="top">Gingerbread House</h1>
 <div class="doc-layout">
-<details class="toc" id="contents" open><summary>Contents</summary><ul><li><a href="#prd">PRD</a><ul><li><a href="#prd-purpose">Purpose</a></li><li><a href="#prd-problem-statement">Problem statement</a></li><li><a href="#prd-goals">Goals</a></li><li><a href="#prd-non-goals-this-release">Non-goals (this release)</a></li><li><a href="#prd-how-to-read-this-prd">How to read this PRD</a></li><li><a href="#prd-1-business-case">1. Business case</a></li><li><a href="#prd-1-1-model-scorecard-and-next-steps">1.1 Model, scorecard and next steps</a></li><li><a href="#prd-2-underwriting">2. Underwriting</a></li><li><a href="#prd-2-1-systems-and-data">2.1 Systems and data</a></li><li><a href="#prd-3-users-and-core-journeys">3. Users and core journeys</a></li><li><a href="#prd-4-requirements">4. Requirements</a></li><li><a href="#prd-5-measures-and-delivery">5. Measures and delivery</a></li><li><a href="#prd-6-design-review-and-process">6. Design review and process</a></li><li><a href="#prd-6-4-what-we-learned-and-what-changed">6.4 What we learned, and what changed</a></li><li><a href="#prd-7-screens-four-versions-each">7. Screens: four versions each</a></li><li><a href="#prd-7-12-independent-scores">7.12 Independent scores</a></li></ul></li><li><a href="#design-product">Design (Product)</a><ul><li><a href="#product-vision">Product Vision</a></li><li><a href="#competitor-analysis">Competitor Analysis</a></li><li><a href="#personas">Personas</a></li><li><a href="#user-journeys">User Journeys</a></li><li><a href="#product-roadmap">Product Roadmap</a></li></ul></li><li><a href="#design-architecture">Design (Architecture)</a><ul><li><a href="#data-architecture">Data Architecture</a></li><li><a href="#application-architecture">Application Architecture</a></li><li><a href="#technology-architecture">Technology Architecture</a></li><li><a href="#architectural-options">Architectural Options</a></li></ul></li></ul></details>
+<details class="toc" id="contents" open><summary>Contents</summary><ul><li><a href="#prd">PRD</a><ul><li><a href="#prd-purpose">Purpose</a></li><li><a href="#prd-problem-statement">Problem statement</a></li><li><a href="#prd-goals">Goals</a></li><li><a href="#prd-non-goals-this-release">Non-goals (this release)</a></li><li><a href="#prd-how-to-read-this-prd">How to read this PRD</a></li><li><a href="#prd-1-business-case">1. Business case</a></li><li><a href="#prd-1-1-model-scorecard-and-next-steps">1.1 Model, scorecard and next steps</a></li><li><a href="#prd-2-underwriting">2. Underwriting</a></li><li><a href="#prd-2-1-systems-and-data">2.1 Systems and data</a></li><li><a href="#prd-3-users-and-core-journeys">3. Users and core journeys</a></li><li><a href="#prd-3-1-bank-journeys">3.1 Bank journeys</a></li><li><a href="#prd-4-requirements">4. Requirements</a></li><li><a href="#prd-5-measures-and-delivery">5. Measures and delivery</a></li><li><a href="#prd-6-design-review-and-process">6. Design review and process</a></li><li><a href="#prd-6-4-what-we-learned-and-what-changed">6.4 What we learned, and what changed</a></li><li><a href="#prd-7-screens-four-versions-each">7. Screens: four versions each</a></li><li><a href="#prd-7-12-independent-scores">7.12 Independent scores</a></li></ul></li><li><a href="#design-product">Design (Product)</a><ul><li><a href="#product-vision">Product Vision</a></li><li><a href="#competitor-analysis">Competitor Analysis</a></li><li><a href="#personas">Personas</a></li><li><a href="#user-journeys">User Journeys</a></li><li><a href="#product-roadmap">Product Roadmap</a></li></ul></li><li><a href="#design-architecture">Design (Architecture)</a><ul><li><a href="#data-architecture">Data Architecture</a></li><li><a href="#application-architecture">Application Architecture</a></li><li><a href="#technology-architecture">Technology Architecture</a></li><li><a href="#architectural-options">Architectural Options</a></li></ul></li></ul></details>
 <div class="doc-body">
 <section id="prd">
 <h2>Product requirements (PRD)</h2>
@@ -70,7 +70,8 @@ and is the first source to use in a later release.</li>
 <li><strong>Business case:</strong> the market, the value for the bank and the user, and a model.</li>
 <li><strong>Underwriting:</strong> how a UK lender decides today, the evidence this product adds, the steps
 to an offer in principle, and the systems and data behind it.</li>
-<li><strong>Users and journeys:</strong> two personas and five core journeys with acceptance criteria.</li>
+<li><strong>Users and journeys:</strong> two personas and six core journeys (three each) with acceptance
+criteria.</li>
 <li><strong>Requirements:</strong> functional and non-functional requirements with priorities.</li>
 <li><strong>Measures and delivery:</strong> success metrics, phases, open questions and the test log.</li>
 <li><strong>Design review and process:</strong> a designer&#39;s review of this PRD, the design thinking record,
@@ -340,6 +341,14 @@ days) and the conditions: a full application, a valuation and a full credit chec
 <li><strong>The user sees it.</strong> The offer shows in the app, with &quot;not a final mortgage offer&quot;.</li>
 </ol>
 <p>In the prototype, steps 3 to 6 show as example checks; the data stays on the device.</p>
+<h4>Red flags, and the ideal candidate</h4>
+<p>Underwriters read three to six months of bank statements and look for patterns, not one
+payment. The common red flags are gambling, payday loans, regular overdraft use, buy now pay
+later, returned direct debits and late fees (<a href="https://www.clearscore.com/learn/mortgages/bank-statements-for-mortgage">ClearScore</a>; <a href="https://www.moneysupermarket.com/mortgages/guides/top-reasons-for-being-declined-a-mortgage/">Moneysupermarket</a>).</p>
+<p>Lenders usually lend up to 4 to 4.5 times income. Some lend up to 6 times to the strongest
+first-time buyers: one lender asks for employed income of at least £30,000 single or £50,000
+joint and a 5% deposit (<a href="https://www.which.co.uk/news/article/first-time-buyer-mortgage-boost-you-can-now-borrow-up-to-6-times-your-salary-amCzh1c1XEk2">Which?</a>; <a href="https://moneytothemasses.com/news/nationwide-extends-6-times-income-lending-who-can-qualify-for-a-bigger-mortgage-and-how">MoneyToTheMasses</a>). Gingerbread House
+coaches the saver towards that profile, so the bank&#39;s decision is simple to make.</p>
 <h4>Precedent</h4>
 <p>Lenders already lend on behaviour. Skipton&#39;s Track Record mortgage asks for 12 months of rent
 paid in a row, accepts a deposit under 5%, and allows a monthly payment up to 150% of rent
@@ -501,7 +510,7 @@ Jobs: know the cost, make the payment normal, build a deposit, get an offer.</li
 <li><strong>The bank:</strong> an underwriter at Customer First Bank. Jobs: lend with proof, set a fair rate,
 meet buyers early.</li>
 </ul>
-<p>Each persona has three core journeys or fewer: three for the user, two for the bank.</p>
+<p>Each persona has three core journeys or fewer: three for the user, three for the bank.</p>
 <h4>UJ-1. Know the cost of my dream house</h4>
 <p>As a user, I want to know how much my dream house costs to buy with a mortgage. Then I know
 what to save for.</p>
@@ -528,23 +537,38 @@ deposit, a 15% deposit, a year of proof, the keys and the mortgage paid off.</li
 and the next stop with the months it needs.</li>
 <li>AC-2.5 Given a saver who returns on the same device, then the app opens on Save, the core
 journey, with the progress kept.</li>
+<li>AC-2.6 Given house prices in my area move, then Save shows a message from the bank with the
+new price, repayment and gap, and a new rate band if the price moves the loan to value.</li>
+<li>AC-2.7 Given a message with an offer from the bank (save more after a rate rise, a regular
+saver, a Lifetime ISA, a switching bonus or reward perks), when I accept it, then my plan
+changes: the monthly amount, the pot, or how soon I reach each deposit milestone.</li>
+<li>AC-2.8 Given the Pay faster segment, when I pick an overpayment, then it shows how much sooner
+the mortgage is paid off, the interest saved, and if it is inside the 10% a year allowance.</li>
 </ul>
-<h4>UJ-3. Get an offer in principle</h4>
-<p>As a user, I want to share my record with the bank and get an offer in principle. Then I know
-what the bank would lend me, and at what rate.</p>
+<h4>UJ-3. Become the ideal candidate, and get an offer</h4>
+<p>As a user, I want coaching to become the ideal candidate, then to share my record and get an
+offer in principle. Then I know what the bank would lend me, and at what rate.</p>
 <ul>
-<li>AC-4.1 Given the plan, then the rate is the bank&#39;s example rate for my loan to value. I do not
+<li>AC-4.1 Given Coach, then it shows my lending tier (Standard 4.5x, Strong 5.5x, Ideal up to
+6x income) and what I need for the next one.</li>
+<li>AC-4.2 Given three months of statements, then Coach lists each red flag (gambling, payday
+loans, overdraft use, buy now pay later, returned direct debits) with how to clear it.</li>
+<li>AC-4.3 Given my consent, then Coach shows my credit score (example, 0 to 1,000) and band, by
+a soft search, with each factor and how to improve it.</li>
+<li>AC-4.4 Given the plan, then the rate is the bank&#39;s example rate for my loan to value. I do not
 enter a rate.</li>
-<li>AC-4.2 Given the Progress screen, when I push &quot;Ask for an offer in principle&quot;, then the app
+<li>AC-4.5 Given the Progress screen, when I push &quot;Ask for an offer in principle&quot;, then the app
 shows what it shares and asks for my consent before it sends.</li>
-<li>AC-4.3 Given a sent request, then the app shows &quot;With the bank&quot; until the bank replies, then
+<li>AC-4.6 Given a sent request, then the app shows &quot;With the bank&quot; until the bank replies, then
 the amount, the rate, the end date and &quot;not a final mortgage offer&quot;.</li>
 </ul>
+<h3 id="prd-3-1-bank-journeys">3.1 Bank journeys</h3>
 <h4>BJ-1. Underwrite with proof</h4>
 <p>As an underwriter, I want a customer profile that shows the evidence that the customer can pay.
 Then I can give a competitive rate and amount with less risk.</p>
 <ul>
-<li>AC-3.1 Given the bank view, when I select a customer, then their underwriting profile opens.</li>
+<li>AC-3.1 Given the bank view, when I select a customer, then one view opens: on desktop the
+profile and accounts, the signals from each account with the decision, and the actions.</li>
 <li>AC-3.2 Given the profile, then it shows the loan, the loan to value, the income multiple, the
 months saved, the months missed and the monthly amount practised.</li>
 <li>AC-3.3 Given the profile, then it shows a stress test: the repayment if the rate is 3% higher.</li>
@@ -562,10 +586,22 @@ credit search, income, affordability and the practice record.</li>
 <li>AC-5.3 Given all checks pass, when I push &quot;Issue offer in principle&quot;, then the user sees the
 offer in their view.</li>
 </ul>
+<h4>BJ-3. Push the next best action</h4>
+<p>As the bank, I want to see the signals across a customer&#39;s accounts and push the next best
+action to them. Then the customer saves more and arrives ready, and the bank sells products
+that help them.</p>
+<ul>
+<li>AC-6.1 Given a customer, then the bank sees each signal with its source: income and rent from
+the current account, the saving habit, the credit score, red flags and affordability.</li>
+<li>AC-6.2 Given the signals, then the bank sees next best actions, each with its team: save more
+after a rate rise, a regular saver, a Lifetime ISA, a switching bonus or reward perks paid
+into the pot, clearing red flags, and saving as a couple.</li>
+<li>AC-6.3 Given an action, when the bank pushes &quot;Send&quot;, then the user sees it as a message.</li>
+</ul>
 <h4>Main user flow</h4>
 <pre><code class="language-text">Landing → Demo (8 slides) → Build house (6 questions) → About you (4 questions)
-        → Plan → Save (road map, first on return) ⇄ Progress (offer) ⇄ Plan ⇄ Details
-Bank:   Overview → Customers → Profile (checks, evidence, stress test) → Issue offer
+        → Plan → Save (road map, messages) ⇄ Progress ⇄ Coach ⇄ Plan ⇄ Details
+Bank:   Customers → one view: profile, accounts, signals, decision, actions → Issue offer
 </code></pre>
 <h3 id="prd-4-requirements">4. Requirements</h3>
 <p>Priority uses MoSCoW: Must, Should, Could. &quot;Done&quot; means it is in the prototype now.</p>
@@ -704,6 +740,59 @@ Bank:   Overview → Customers → Profile (checks, evidence, stress test) → I
 <td data-label="Status">Later</td>
 </tr>
 </tbody></table>
+<h4>4.3b Coach, credit and messages</h4>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Requirement</th>
+<th>Priority</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody><tr>
+<td data-label="ID">COA-01</td>
+<td data-label="Requirement">Lending tiers: Standard 4.5x, Strong 5.5x, Ideal up to 6x income</td>
+<td data-label="Priority">Must</td>
+<td data-label="Status">Done</td>
+</tr>
+<tr>
+<td data-label="ID">COA-02</td>
+<td data-label="Requirement">Red flags from three months of statements, each with how to clear it</td>
+<td data-label="Priority">Must</td>
+<td data-label="Status">Done</td>
+</tr>
+<tr>
+<td data-label="ID">COA-03</td>
+<td data-label="Requirement">The tier sets the bank&#39;s affordability limit and offer amount</td>
+<td data-label="Priority">Must</td>
+<td data-label="Status">Done</td>
+</tr>
+<tr>
+<td data-label="ID">CRD-01</td>
+<td data-label="Requirement">Credit score by soft search, with each factor and how to improve it</td>
+<td data-label="Priority">Must</td>
+<td data-label="Status">Done</td>
+</tr>
+<tr>
+<td data-label="ID">UPD-01</td>
+<td data-label="Requirement">A message when local prices move, with the new repayment and rate band</td>
+<td data-label="Priority">Must</td>
+<td data-label="Status">Done</td>
+</tr>
+<tr>
+<td data-label="ID">PAY-01</td>
+<td data-label="Requirement">Pay faster: months and interest saved, inside the 10% allowance</td>
+<td data-label="Priority">Must</td>
+<td data-label="Status">Done</td>
+</tr>
+<tr>
+<td data-label="ID">MSG-01</td>
+<td data-label="Requirement">Accepting a bank message changes the plan (amount, pot, milestones)</td>
+<td data-label="Priority">Must</td>
+<td data-label="Status">Done</td>
+</tr>
+</tbody></table>
 <h4>4.4 Bank and underwriting</h4>
 <table>
 <thead>
@@ -781,6 +870,30 @@ Bank:   Overview → Customers → Profile (checks, evidence, stress test) → I
 <td data-label="Status">Done</td>
 </tr>
 <tr>
+<td data-label="ID">NBA-01</td>
+<td data-label="Requirement">One view: profile, accounts, signals with sources, decision, actions</td>
+<td data-label="Priority">Must</td>
+<td data-label="Status">Done</td>
+</tr>
+<tr>
+<td data-label="ID">NBA-02</td>
+<td data-label="Requirement">Next best actions: save more after a rate rise, a regular saver, a LISA</td>
+<td data-label="Priority">Must</td>
+<td data-label="Status">Done</td>
+</tr>
+<tr>
+<td data-label="ID">NBA-03</td>
+<td data-label="Requirement">Offers into the pot: a switching bonus and reward perks</td>
+<td data-label="Priority">Must</td>
+<td data-label="Status">Done</td>
+</tr>
+<tr>
+<td data-label="ID">NBA-04</td>
+<td data-label="Requirement">Send an action; the user sees it as a message</td>
+<td data-label="Priority">Must</td>
+<td data-label="Status">Done</td>
+</tr>
+<tr>
 <td data-label="ID">UW-05</td>
 <td data-label="Requirement">Real savings data with open banking consent</td>
 <td data-label="Priority">Should</td>
@@ -831,6 +944,10 @@ Bank:   Overview → Customers → Profile (checks, evidence, stress test) → I
 <tr>
 <td data-label="Category">Navigation</td>
 <td data-label="Requirement">A bottom nav on phone and desktop, and a fixed main button on a phone</td>
+</tr>
+<tr>
+<td data-label="Category">Phone screens</td>
+<td data-label="Requirement">Every screen fits 375 by 812 px with no page scroll; segments split content</td>
 </tr>
 <tr>
 <td data-label="Category">Accessibility</td>
