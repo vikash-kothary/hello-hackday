@@ -1,0 +1,645 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gingerbread House</title>
+<link rel="stylesheet" href="../theme/theme.css">
+</head>
+<body>
+<header class="site-header"><div class="wrap bar">
+<a class="brand" href="../index.html">Gingerbread <span>House</span></a>
+<nav aria-label="Product">
+<a href="../index.html">Home</a>
+<span aria-current="page">PRD</span>
+<a href="../app/index.html">App</a>
+</nav>
+</div></header>
+<main class="wrap">
+<h1>Gingerbread House</h1>
+<details class="toc" open><summary>Contents</summary><ul><li><a href="#prd">PRD</a></li><li><a href="#design-product">Design (Product)</a><ul><li><a href="#product-vision">Product Vision</a></li><li><a href="#competitor-analysis">Competitor Analysis</a></li><li><a href="#personas">Personas</a></li><li><a href="#user-journeys">User Journeys</a></li><li><a href="#product-roadmap">Product Roadmap</a></li></ul></li><li><a href="#design-architecture">Design (Architecture)</a><ul><li><a href="#data-architecture">Data Architecture</a></li><li><a href="#application-architecture">Application Architecture</a></li><li><a href="#technology-architecture">Technology Architecture</a></li><li><a href="#architectural-options">Architectural Options</a></li></ul></li></ul></details>
+<section id="prd">
+<h2>Product requirements (PRD)</h2>
+<p><img src="../gingerbread.svg" alt="A gingerbread house with all four rewards"></p>
+<p><strong>At a glance:</strong> 1 main persona · 7 user stories · 15 acceptance criteria · 0 outside tests
+yet. The text uses ASD-STE100 Simplified Technical English. The reader is a designer.</p>
+<h3>Overview</h3>
+<p>Priya is a renter. She is 29 years old. She is not a real person. She wants to buy a small
+house. She does not know the monthly cost of a mortgage. A lender has no proof that she can pay.</p>
+<p>Gingerbread House shows the monthly repayment for a house that she selects. She already pays
+rent, so each month she puts the gap between her rent and the repayment into a pot. Her deposit
+increases and her house gets decorations. After one year, she has a record that a lender can
+examine. The bank in the app is Customer First Bank.</p>
+<h3>Scope</h3>
+<ul>
+<li>In scope: three houses, an &quot;About you&quot; form and a plan with the loan, the loan to value, the
+repayment, the rent gap and the 4.5 times income check with the highest price.</li>
+<li>In scope: a saver with Save, Skip, a streak, rewards, a calendar, a deposit date and readiness.</li>
+<li>Out of scope: real money, bank connections, credit checks, sign-in and real rates.</li>
+<li>All figures are examples. The app keeps the progress on the device only.</li>
+</ul>
+<h3>Design rules</h3>
+<ul>
+<li>One decision on each screen. The main button is always in the bar at the bottom of a phone.</li>
+<li>The app must not look like a loan form. Each step shows a picture or a reward.</li>
+<li>Show money as £ with commas. Say &quot;example&quot; or &quot;illustration&quot;. Do not say &quot;offer&quot; or &quot;approved&quot;.</li>
+<li>Use WCAG 2.2 AA: text contrast 4.5:1, tap targets 44 px or more, labels on all fields.</li>
+<li>Context: a phone, one hand, a few minutes in the evening. Users feel hope and worry about money.</li>
+</ul>
+<h3>Assumptions to test</h3>
+<ul>
+<li>A1. A monthly practice payment makes a house purchase feel possible.</li>
+<li>A2. Small, regular rewards make people save for longer than a usual savings account.</li>
+<li>A3. A record of monthly payments is good evidence for a lower rate. Only a lender can decide.</li>
+<li>A4. People enter their data if the form takes less than two minutes.</li>
+</ul>
+<h3>User stories and acceptance criteria</h3>
+<p><strong>US-1. Select a house.</strong> As a renter, I want to select a house like my dream house. Then the
+numbers are about my house.</p>
+<ul>
+<li>AC-1.1 Given the app, when I push Find my house, then three houses show, each with a picture,
+a price and an example deposit. The little cottage is selected first.</li>
+</ul>
+<p><strong>US-2. Give my data.</strong> As a renter, I want to enter my deposit, income, rent, term and rate.
+Then the plan is correct for me.</p>
+<ul>
+<li>AC-2.1 Given the form, when I change a value, then the repayment below the form changes.</li>
+<li>AC-2.2 Given each field, then a hint tells its purpose and a usual value.</li>
+</ul>
+<p><strong>US-3. See the monthly cost.</strong> As a renter, I want to see my monthly repayment. Then I know the
+real cost.</p>
+<ul>
+<li>AC-3.1 Given a £300,000 house, a £30,000 deposit, 25 years and 5%, when the plan shows, then
+the loan is £270,000, the loan to value is 90% and the repayment is £1,578 each month.</li>
+<li>AC-3.2 Given a plan, then it tells me if the loan is less than 4.5 times my income, and it
+shows the highest price that fits.</li>
+</ul>
+<p><strong>US-4. Practise the gap.</strong> As a renter, I want to save only the gap between my rent and the
+repayment. Then the practice is possible while I pay rent.</p>
+<ul>
+<li>AC-4.1 Given rent of £1,100 and a repayment of £1,578, then the gap is £478 (£50 at least).</li>
+<li>AC-4.2 Given the saver, when I push Save, then one month is added, the pot increases by the
+gap and the streak increases by one.</li>
+<li>AC-4.3 Given a streak, when I push Skip, then the streak goes to zero. The pot does not change.</li>
+<li>AC-4.4 Given twelve months, then Save and Skip stop.</li>
+</ul>
+<p><strong>US-5. Get rewards.</strong> As a saver, I want rewards. Then I continue to save.</p>
+<ul>
+<li>AC-5.1 Given 1, 3, 6 and 12 months in sequence, then I get lights, snow, a wreath, and a star
+with a tree. Each reward shows on my house.</li>
+<li>AC-5.2 Given the saver, then it shows the next reward and the months that it needs.</li>
+</ul>
+<p><strong>US-6. Know my deposit date.</strong> As a saver, I want to know when I reach my deposit goal.</p>
+<ul>
+<li>AC-6.1 Given the Calendar tab, then it shows a 15% deposit goal and the months to reach it.</li>
+</ul>
+<p><strong>US-7. Know when I am ready.</strong> As a saver, I want to see my readiness for a better rate.</p>
+<ul>
+<li>AC-7.1 Given months in the pot, then the Ready tab shows the months out of 12 and an example
+rate, labelled &quot;an illustration, not an offer&quot;.</li>
+<li>AC-7.2 Given a reload on the same device, then the saver opens at the same step.</li>
+<li>AC-7.3 Given the landing page, the PRD or the app, then the other two are one push away.</li>
+</ul>
+<h3>Definition of done</h3>
+<ul>
+<li>All acceptance criteria pass at 375 px and on a wide screen, with no sideways scroll.</li>
+<li>No screen rating in <code>RATINGS.md</code> decreases. The site is static, with no login and no cost.</li>
+</ul>
+<h3>Open questions</h3>
+<ul>
+<li>Q1. Does a lender accept one year of practice payments as evidence? (Tests A3.)</li>
+<li>Q2. Are three houses sufficient, or do people want to enter a price? (Tests A4.)</li>
+<li>Q3. Do people with a variable income need flexible amounts? Interviews come first.</li>
+</ul>
+<h3>Next improvement</h3>
+<p>Export the record as a one-page summary for a lender.</p>
+<h3>Test log</h3>
+<p>No outside test yet. Simulated customer feedback is in <code>REVIEWS.md</code>.</p>
+</section>
+<h2 id="design-product">Design (Product)</h2>
+<section id="product-vision">
+<h3>Product Vision</h3>
+<h4>The pitch</h4>
+<p>Gingerbread House is a new savings product for a bank. It helps renters practise their future
+mortgage payment, and it gives the bank first-time buyers who arrive with a deposit and a year
+of proof that they can pay.</p>
+<h4>For the person: the mortgage is not a big change</h4>
+<p>Today a first mortgage is a cliff edge: one day you rent, the next you owe a large sum every
+month and hope you can keep up. Gingerbread House takes the cliff away. You build the habit of
+paying the mortgage before you have one: rent plus the gap, every month, for a year or more. By
+the time you get the keys, the payment is already part of normal life. The mortgage feels like
+the next step in something you already do, not a leap into the unknown.</p>
+<h4>Two customers, one product</h4>
+<p>The renter uses the app. The bank buys it, runs it and earns from it. Each side gets something
+it cannot easily get today.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>The renter</th>
+<th>The bank</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Problem</td>
+<td>Unknown monthly cost; no proof</td>
+<td>Buyers are costly to win and hard to judge</td>
+</tr>
+<tr>
+<td>What it gives</td>
+<td>The payment as a habit, a deposit</td>
+<td>Savers who become mortgage customers</td>
+</tr>
+<tr>
+<td>How it feels</td>
+<td>No big change on moving day</td>
+<td>Customers who already trust the bank</td>
+</tr>
+<tr>
+<td>Proof</td>
+<td>A record they can show a lender</td>
+<td>Real repayment behaviour, not a one-off form</td>
+</tr>
+</tbody></table>
+<h4>Why a bank adopts it</h4>
+<ol>
+<li><strong>A new product, not a new feature.</strong> A goal-based &quot;practice repayment&quot; saver is a reason to
+open an account years before a mortgage. The bank meets buyers at the start of the journey,
+not at the comparison site.</li>
+<li><strong>Data that lowers the cost of lending.</strong> Twelve months of saving the exact repayment is
+direct evidence of affordability. It can shorten underwriting, reduce risk in the lending
+decision and support a better rate for good savers.</li>
+<li><strong>Cheaper customer acquisition.</strong> The saver already has the deposit and the relationship.
+The mortgage is the next step in an app they use every month, not a fresh sale.</li>
+<li><strong>Deposits on the balance sheet.</strong> Every month saved is a retail deposit held by the bank
+until the purchase.</li>
+<li><strong>Fair outcomes the bank can show.</strong> People test a payment before they commit to it. That is
+a clear example of a bank helping customers avoid a loan they cannot afford.</li>
+</ol>
+<h4>What it takes to say yes (buy-in)</h4>
+<table>
+<thead>
+<tr>
+<th>Who in the bank</th>
+<th>What they need to see</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Product and mortgage leads</td>
+<td>Savers who convert to mortgages, and how many</td>
+</tr>
+<tr>
+<td>Credit risk</td>
+<td>That a saved record predicts repayment well enough to use</td>
+</tr>
+<tr>
+<td>Finance</td>
+<td>Cost to run against deposits held and cheaper acquisition</td>
+</tr>
+<tr>
+<td>Marketing</td>
+<td>A festive, shareable story that brings in first-time buyers</td>
+</tr>
+<tr>
+<td>Compliance</td>
+<td>Clear &quot;illustration, not an offer&quot; wording and fair treatment</td>
+</tr>
+<tr>
+<td>Data and privacy</td>
+<td>Consent for using saving behaviour in a lending decision</td>
+</tr>
+</tbody></table>
+<h4>Success after a year</h4>
+<ul>
+<li>For the renter: most savers are still saving at month three, and buying feels possible.</li>
+<li>For the bank: a share of savers apply for a mortgage, and their record is used in the decision.</li>
+<li>For both: savers who complete twelve months are offered a better rate than they expected.</li>
+</ul>
+<h4>Horizons</h4>
+<ul>
+<li><strong>Now:</strong> the practice saver, the plan and the rewards (this prototype).</li>
+<li><strong>Next:</strong> a real account, a one-page record a lender can read, and reminders.</li>
+<li><strong>Later:</strong> the record feeds the lending decision, with consent, and a joint pot for couples.</li>
+</ul>
+<h4>Assumptions</h4>
+<p>Every figure is an example. The bank-side claims (conversion, lower risk, lower cost) are the
+riskiest assumptions and the first to test, with mortgage and credit-risk colleagues as well as
+renters.</p>
+</section>
+<section id="competitor-analysis">
+<h3>Competitor Analysis</h3>
+<p>Public information only, from each provider&#39;s own site or press coverage (December 2026).
+Rates and rules change often, so the app shows none of these figures as facts.</p>
+<h4>The alternatives</h4>
+<ul>
+<li><strong>Doing nothing.</strong> No effort. Falls short: no number, no plan and no proof.</li>
+<li><strong>Lifetime ISA apps (Moneybox, Tembo, Plum).</strong> A 25% government bonus and deposit
+calculators. Falls short: nothing about the repayment or whether it is affordable.</li>
+<li><strong>Readiness apps (Klink, ClearScore).</strong> A readiness score with actions to take. Falls short:
+no link to a house or its repayment.</li>
+<li><strong>Rent reporting (CreditLadder).</strong> Rent paid on time builds a credit file. Falls short: it
+proves rent, not the mortgage payment.</li>
+<li><strong>Track record mortgages.</strong> On-time rent can stand in for a big deposit. Falls short: a
+lender product, not a saving habit.</li>
+<li><strong>Prize-linked saving (Premium Bonds, Long Game).</strong> Prizes keep people saving. Falls short:
+no goal and no house.</li>
+</ul>
+<p>Sources: Moneybox Lifetime ISA (moneyboxapp.com/isa/lifetime) and home buying
+(moneyboxapp.com/home-buying); Tembo (tembomoney.com); Plum&#39;s launch (ffnews.com, 2026); Klink
+(mortgagesolutions.co.uk, December 2024); ClearScore Homes (clearscore.com/homes); Tembo on
+CreditLadder and track record mortgages (tembomoney.com/learn); Long Game (fastcompany.com);
+gamification study, City, University of London (openaccess.city.ac.uk/26272).</p>
+<h4>What the evidence says</h4>
+<ul>
+<li>A UK study of 331 people found that a gamified app helped people save almost 20% more against
+their goal (City, University of London). Rewards are worth keeping.</li>
+<li>Lifetime ISAs pay a 25% bonus, up to £1,000 a year, for buyers aged 18 to 39. A new First
+Time Buyer ISA is due to replace it for new accounts (homeowners&#39; guides, November 2026).</li>
+<li>Lenders often lend up to 4 to 4.5 times income, and look at outgoings, debts and deposit
+(ClearScore). The app already uses 4.5 times.</li>
+</ul>
+<h4>Features worth taking</h4>
+<ul>
+<li><strong>F1. Rent versus repayment</strong> (track record mortgages): renters already pay rent, so they
+practise only the gap between rent and the repayment.</li>
+<li><strong>F2. Deposit date</strong> (Moneybox calculator): &quot;goal reached in N months&quot; is a finish line, which
+motivates more than a percentage.</li>
+<li><strong>F3. Bonus booster</strong> (Lifetime ISA apps): show what a 25% bonus would add to the pot.</li>
+<li><strong>F4. Readiness checklist</strong> (Klink, ClearScore): readiness is more than months saved.</li>
+<li><strong>F5. Rent on time as proof</strong> (CreditLadder): evidence the bank can weigh.</li>
+<li><strong>F6. Monthly prize draw for full streaks</strong> (Premium Bonds, Long Game): prizes keep savers.</li>
+<li><strong>F7. Hand-off to a mortgage adviser</strong> (Moneybox home buying): the habit ends in a real step.</li>
+</ul>
+<h4>What this means</h4>
+<p>No alternative joins the house, its repayment and a monthly habit that becomes evidence. F1 to
+F3 make that join sharper and are cheap to build. F4 to F7 need the bank&#39;s data or products, so
+they belong on the roadmap.</p>
+</section>
+<section id="personas">
+<h3>Personas</h3>
+<p>All three people are made up.</p>
+<h4>Priya, 29: the main persona</h4>
+<ul>
+<li>Situation: rents a one-bed flat in a city, household income about £65,000 with a partner.</li>
+<li>Goal: a small house of their own within three years.</li>
+<li>Frustrations: no idea what she would repay, fear of a poor rate, saving feels pointless when
+the target keeps moving.</li>
+<li>How she uses it: picks the little cottage, sees £1,578 a month, and starts the saver so she
+can find out whether she can really keep that up.</li>
+</ul>
+<h4>Sam, 34</h4>
+<ul>
+<li>Situation: back living with a parent to save faster, self-employed, income varies.</li>
+<li>Goal: prove to a lender that an uneven income still covers a mortgage.</li>
+<li>Frustrations: lenders want years of accounts; a missed month feels like failure.</li>
+<li>How Sam uses it: values the record of months saved, and needs Skip to forgive a bad month
+without wiping out what is saved.</li>
+</ul>
+<h4>Aisha and Tom, 26 and 27</h4>
+<ul>
+<li>Situation: a couple renting together, both on starter salaries.</li>
+<li>Goal: a first family home, so they look at bigger houses.</li>
+<li>Frustrations: the big houses come out above 4.5 times their income and they do not know why.</li>
+<li>How they use it: the plan step tells them plainly when a loan is out of reach and suggests a
+smaller house or a bigger deposit. Saving together is a later idea (see the roadmap).</li>
+</ul>
+</section>
+<section id="user-journeys">
+<h3>User Journeys</h3>
+<p>Priya&#39;s journey, the same as the PRD&#39;s main journey.</p>
+<table>
+<thead>
+<tr>
+<th>Step</th>
+<th>Does</th>
+<th>Thinks</th>
+<th>Feels</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1. Need</td>
+<td>Scrolls house listings on her phone</td>
+<td>&quot;Could I ever afford one?&quot;</td>
+<td>Hopeful, doubtful</td>
+</tr>
+<tr>
+<td>2. Start</td>
+<td>Opens the app, taps Find my house</td>
+<td>&quot;This looks quick and friendly&quot;</td>
+<td>Curious</td>
+</tr>
+<tr>
+<td>3. House</td>
+<td>Picks the little cottage, £300,000</td>
+<td>&quot;That is the one I would want&quot;</td>
+<td>Excited</td>
+</tr>
+<tr>
+<td>4. About her</td>
+<td>Enters deposit, income, rent, rate</td>
+<td>&quot;Nothing real is stored, fine&quot;</td>
+<td>Cautious</td>
+</tr>
+<tr>
+<td>5. Plan</td>
+<td>Sees £1,578 a month, 90% loan to value</td>
+<td>&quot;Only £478 more than rent&quot;</td>
+<td>Relieved</td>
+</tr>
+<tr>
+<td>6. Saver</td>
+<td>Starts the saver, saves month one</td>
+<td>&quot;I can at least try&quot;</td>
+<td>Determined</td>
+</tr>
+<tr>
+<td>7. Habit</td>
+<td>Saves monthly, earns lights, then snow</td>
+<td>&quot;Three in a row!&quot;</td>
+<td>Proud</td>
+</tr>
+<tr>
+<td>8. Slip</td>
+<td>Skips a month, the streak resets</td>
+<td>&quot;The money is still there&quot;</td>
+<td>Annoyed, then OK</td>
+</tr>
+<tr>
+<td>9. Outcome</td>
+<td>Sees readiness and the deposit goal</td>
+<td>&quot;I could talk to a lender&quot;</td>
+<td>Confident</td>
+</tr>
+</tbody></table>
+<h4>Moments that matter</h4>
+<ul>
+<li>Step 5, the big number. If it only shocks, she leaves. The app answers at once with &quot;practise
+that payment&quot;, so the shock turns into a plan.</li>
+<li>Step 7, month three. Most savings habits fade here, so this is the second reward.</li>
+<li>Step 8, the slip. Skip must never feel like losing everything: the pot keeps what was saved.</li>
+</ul>
+<h4>Where it could fail</h4>
+<ul>
+<li>Two minutes of form filling is too long on a phone: presets fill the fields for her.</li>
+<li>She does not trust the figures: every figure is labelled illustrative.</li>
+<li>A month goes by and she forgets: reminders are a later idea (see the roadmap).</li>
+</ul>
+<h4>Screens and their states</h4>
+<ul>
+<li><strong>Intro:</strong> first visit; returning saver (opens at their step).</li>
+<li><strong>Pick a house:</strong> one house always selected (the little cottage first).</li>
+<li><strong>About you:</strong> a zero or blank value counts as 0; rent above the repayment still practises £50.</li>
+<li><strong>Plan:</strong> within 4.5 times income (a tick and the highest price) or above it (a cross and the
+price that fits).</li>
+<li><strong>Saver:</strong> month 0 (no rewards yet), a broken streak, every reward won, twelve months done
+(Save and Skip stop, the button says &quot;Year complete&quot;), deposit goal reached.</li>
+</ul>
+<h4>UX measures</h4>
+<ul>
+<li>Time from intro to the saver: under two minutes.</li>
+<li>Drop-off at each of the three steps.</li>
+<li>Savers still saving at month three, the point where most habits fade.</li>
+</ul>
+</section>
+<section id="product-roadmap">
+<h3>Product Roadmap</h3>
+<h4>Now: the first release (live)</h4>
+<ul>
+<li>Three house presets and a short &quot;about you&quot; form.</li>
+<li>The plan: loan, loan to value and the monthly repayment, with the 4.5 times income check.</li>
+<li>The saver: Save and Skip, a streak, a 12-door advent calendar, four festive rewards that
+decorate the house, a 15% deposit goal and an illustrated readiness score and rate.</li>
+<li>Progress kept on the device. No sign-in.</li>
+</ul>
+<h4>Next</h4>
+<ul>
+<li>Test it with people in the room and update the PRD with what they say.</li>
+<li>Export the saved record as a one-page summary a lender could review (the PRD&#39;s next step).</li>
+<li>A custom house: any name and price, not only the presets.</li>
+<li>Monthly reminders, so the habit does not depend on memory.</li>
+</ul>
+<h4>Later</h4>
+<ul>
+<li>Save together as a couple, with one shared pot.</li>
+<li>Point savers to a Lifetime ISA for the government bonus.</li>
+<li>Connect to a real savings account, with consent, instead of practice money.</li>
+</ul>
+<h4>Left out</h4>
+<p>Real money, bank connections, credit checks, accounts and real rates. Each needs a real bank,
+regulation and security work that a one-day prototype cannot do.</p>
+<h4>What would change the order</h4>
+<p>If interviews show the big repayment number scares people off, the next release softens the
+plan step before anything else. If a lender says the record is not useful evidence, the export
+drops down the list and the saver is framed as deposit saving only.</p>
+</section>
+<h2 id="design-architecture">Design (Architecture)</h2>
+<section id="data-architecture">
+<h3>Data Architecture</h3>
+<h4>Entities</h4>
+<pre><code class="language-text">State ──1:1── House
+  │
+  └──1:0..1── Pot ──1:many── Month (saved or missed)
+Reward (fixed list of four) ── earned when the best streak reaches its months
+</code></pre>
+<table>
+<thead>
+<tr>
+<th>Entity</th>
+<th>Fields</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>State</td>
+<td>step, house, pot, amount</td>
+<td>One per device</td>
+</tr>
+<tr>
+<td>House</td>
+<td>name, price, deposit, income, years, rate</td>
+<td>Entered or picked by the saver</td>
+</tr>
+<tr>
+<td>Pot</td>
+<td>months (saved or missed, in order), saved (£)</td>
+<td>Created by Start my saver</td>
+</tr>
+<tr>
+<td>Reward</td>
+<td>months, name, note</td>
+<td>Fixed in the code, not stored</td>
+</tr>
+</tbody></table>
+<p>Plan, readiness and the deposit goal are worked out from these each time, never stored.</p>
+<h4>Where it lives</h4>
+<p>In the browser&#39;s local storage, under one key, on the saver&#39;s own device. Nothing is sent
+anywhere: there is no server, no analytics and no account.</p>
+<h4>Who can see it</h4>
+<p>Only someone using that browser on that device.</p>
+<h4>How long it is kept</h4>
+<p>Until the saver taps Start again, or clears the browser&#39;s site data.</p>
+<h4>Data rules</h4>
+<p>The figures are the saver&#39;s own sample numbers, not bank data. The app never asks for a name,
+an address or account details. All demo content is fictional.</p>
+</section>
+<section id="application-architecture">
+<h3>Application Architecture</h3>
+<h4>Building blocks</h4>
+<table>
+<thead>
+<tr>
+<th>Block</th>
+<th>File</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Layout</td>
+<td><code>next/app/layout.tsx</code></td>
+<td>Header with links to Home and the PRD, and the footer</td>
+</tr>
+<tr>
+<td>Page</td>
+<td><code>next/app/page.tsx</code></td>
+<td>Picks the screen for the current step: intro, steps or saver</td>
+</tr>
+<tr>
+<td>Steps</td>
+<td><code>next/components/Steps.tsx</code></td>
+<td>The house, about you and plan screens</td>
+</tr>
+<tr>
+<td>Saver</td>
+<td><code>next/components/Saver.tsx</code></td>
+<td>Save and Skip, advent calendar, goal, rewards, readiness</td>
+</tr>
+<tr>
+<td>House picture</td>
+<td><code>next/components/HousePicture.tsx</code></td>
+<td>The SVG house that gains decorations</td>
+</tr>
+<tr>
+<td>Logic</td>
+<td><code>next/lib/saver.ts</code></td>
+<td>Mortgage maths, the pot, streaks, rewards, readiness, goal</td>
+</tr>
+<tr>
+<td>Store</td>
+<td><code>next/lib/store.ts</code></td>
+<td>Holds the state, saves it on the device, formats money</td>
+</tr>
+</tbody></table>
+<p>Only the logic knows the rules. The screens show its results and call it on each tap.</p>
+<h4>Main flow</h4>
+<pre><code class="language-text"> Landing page ──&gt; App: intro ──&gt; House ──&gt; About you ──&gt; Plan
+                                   ^__________|____________|  (Back)
+                                                           |
+                                                     Start my saver
+                                                           v
+                     Save / Skip ──&gt; logic: save() or skip() ──&gt; new pot
+                                                           |
+                       store: update state, write to local storage
+                                                           v
+                Saver re-renders: house level, calendar, goal, readiness
+</code></pre>
+<p>On reload the store reads local storage and the app opens on the same step.</p>
+</section>
+<section id="technology-architecture">
+<h3>Technology Architecture</h3>
+<table>
+<thead>
+<tr>
+<th>Choice</th>
+<th>Reason</th>
+<th>Cost</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Next.js 16 with React 19</td>
+<td>Components per screen; static export, so no server is needed</td>
+<td>Free</td>
+</tr>
+<tr>
+<td>TypeScript</td>
+<td>Catches mistakes in the mortgage maths and the state</td>
+<td>Free</td>
+</tr>
+<tr>
+<td>Webpack (Next&#39;s older bundler)</td>
+<td>Its code still loads once inlined into one file</td>
+<td>Free</td>
+</tr>
+<tr>
+<td>Shared hackday theme (CSS)</td>
+<td>One festive look across landing page, PRD and app</td>
+<td>Free</td>
+</tr>
+<tr>
+<td>Browser local storage</td>
+<td>Keeps progress on the device with no account or server</td>
+<td>Free</td>
+</tr>
+<tr>
+<td>GitHub Pages</td>
+<td>Free static hosting from a public repository, publishable today</td>
+<td>Free</td>
+</tr>
+<tr>
+<td>Node test runner</td>
+<td>Tests the logic with no extra test framework</td>
+<td>Free</td>
+</tr>
+</tbody></table>
+<h4>What runs where</h4>
+<ul>
+<li>Everything runs in the visitor&#39;s browser. There is no backend and no database.</li>
+<li>GitHub Pages serves three static pages: the landing page, the PRD and the app.</li>
+</ul>
+<h4>How it is built and published</h4>
+<ol>
+<li><code>node scripts/hackday-site.ts app</code> runs <code>next build --webpack</code>, then inlines the scripts,
+styles and fonts into <code>app/index.html</code>.</li>
+<li><code>node scripts/hackday-site.ts docs</code> turns <code>PRD.md</code> and these design topics into
+<code>docs/index.html</code>.</li>
+<li><code>node scripts/hackday-site.ts check</code> checks the pages link to each other and are up to date.</li>
+<li>Each commit goes to <code>develop</code>, is pushed, and the pages are copied to the Pages repository.</li>
+</ol>
+<p>All dependencies are pinned to exact versions at least two weeks old.</p>
+</section>
+<section id="architectural-options">
+<h3>Architectural Options</h3>
+<p>Both options are static pages on free hosting with no backend, as the hackday limits require.</p>
+<h4>Option A: a single HTML file</h4>
+<p>Plain HTML, CSS and JavaScript in one file, with the logic in a small script.</p>
+<ul>
+<li>Benefits: nothing to install or build, opens anywhere, easy for anyone to read.</li>
+<li>Drawbacks: one screen of state grows messy as steps and the saver grow. No components and no
+type checking, so changes are easier to break.</li>
+<li>Cost: free. Effort: lowest to start, rising as the app grows.</li>
+</ul>
+<h4>Option B: a Next.js SPA, built into one HTML file</h4>
+<p>React components with TypeScript, exported as a static site, then inlined into one HTML file.</p>
+<ul>
+<li>Benefits: one component per screen, typed logic shared with the tests, and a familiar stack
+for a team to carry on.</li>
+<li>Drawbacks: a build step and about 30 packages. The default bundler (Turbopack) loads its code
+by URL, which breaks once inlined, so the build uses webpack instead.</li>
+<li>Cost: free. Effort: more set-up, less effort per change afterwards.</li>
+</ul>
+<h4>The choice: Option B</h4>
+<p>The first release started as Option A. The guided steps and the saver made it clear the app
+would keep growing, and it needed a redesign before it could be shown to users, so it moved to
+Option B. The deploy is still one HTML file, so hosting did not change.</p>
+<h4>What would make us revisit it</h4>
+<p>If a later release needs a backend (a real lender export, reminders or saving together), the
+static export is no longer enough and the hosting choice must be reopened.</p>
+</section>
+<p class="actions">
+<a class="btn" href="../app/index.html">Open the app</a>
+</p>
+</main>
+<footer><div class="wrap">
+<p>A learning project. Fictional or public sample content only.</p>
+</div></footer>
+</body>
+</html>

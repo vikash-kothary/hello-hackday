@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 240" role="img"
+  aria-label="A gingerbread house with snow, lights, a wreath, a star and a tree">
+  <rect x="0" y="210" width="300" height="30" rx="8" fill="#1f3027"/>
+  <rect x="70" y="120" width="150" height="95" rx="6" fill="#b8743d"/>
+  <rect x="185" y="72" width="16" height="40" fill="#8a5226"/>
+  <path d="M55 128 L145 58 L235 128 Z" fill="#8a5226"/>
+  <path d="M55 128 L145 58 L235 128" fill="none" stroke="#fff7ea" stroke-width="6"
+    stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M62 124 L145 66 L228 124 L214 124 L145 78 L76 124 Z" fill="#fff7ea"/>
+  <rect x="128" y="160" width="34" height="55" rx="17" fill="#8a5226"/>
+  <rect x="88" y="142" width="28" height="26" rx="4" fill="#f0c05a" stroke="#fff7ea"
+    stroke-width="3"/>
+  <rect x="174" y="142" width="28" height="26" rx="4" fill="#f0c05a" stroke="#fff7ea"
+    stroke-width="3"/>
+  <g fill="#fff7ea"><circle cx="92" cy="190" r="4"/><circle cx="112" cy="190" r="4"/>
+    <circle cx="178" cy="190" r="4"/><circle cx="198" cy="190" r="4"/></g>
+  <g fill="#f3eee3" opacity=".7"><circle cx="40" cy="30" r="3"/><circle cx="250" cy="50" r="3"/>
+    <circle cx="70" cy="70" r="3"/><circle cx="230" cy="20" r="3"/>
+    <circle cx="280" cy="95" r="3"/></g>
+  <circle cx="70" cy="126" r="5" fill="#f08070"/><circle cx="95" cy="107" r="5" fill="#f0c05a"/>
+  <circle cx="120" cy="88" r="5" fill="#8fd0a6"/><circle cx="145" cy="68" r="5" fill="#f08070"/>
+  <circle cx="170" cy="88" r="5" fill="#f0c05a"/><circle cx="195" cy="107" r="5" fill="#8fd0a6"/>
+  <circle cx="220" cy="126" r="5" fill="#f08070"/>
+  <circle cx="145" cy="180" r="10" fill="none" stroke="#8fd0a6" stroke-width="5"/>
+  <path d="M262 210 L240 210 L251 150 Z M266 185 L236 185 L251 130 Z" fill="#8fd0a6"/>
+  <path d="M145 28 l6 13 14 1-11 9 4 14-13-8-13 8 4-14-11-9 14-1z" fill="#f0c05a"/>
+</svg>

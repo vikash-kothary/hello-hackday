@@ -1,0 +1,47 @@
+/* The landing page: a full-width hero, three compared states, then a closing band. */
+.hero-band {
+  background: linear-gradient(135deg, var(--bg) 0%, var(--surface-2) 100%);
+  padding: 1.5rem 1rem 2.5rem; text-align: center; border-bottom: 1px solid var(--line);
+}
+.badge {
+  display: inline-block; border: 1px solid var(--accent); color: var(--accent);
+  border-radius: 2rem; padding: .3rem .9rem; font-size: .8rem; margin-bottom: 1rem;
+}
+.hero-art { display: block; width: 100%; max-width: 9rem; height: auto; margin: 0 auto .75rem; }
+.hero-band h1 { max-width: 46rem; margin: 0 auto 1rem; line-height: 1.15; }
+.hero-band h1 span { display: block; color: var(--accent); }
+.hero-band .lead { max-width: 36rem; margin: 0 auto 1.75rem; }
+.hero-band .actions, .closing .actions { justify-content: center; text-align: center; }
+.tab { display: flex; flex-direction: column; justify-content: flex-start; }
+.win-title { text-align: center; margin: 2.5rem 0 0; font-size: 1.5rem; }
+.tabs { display: flex; border-bottom: 1px solid var(--line); margin-top: 1rem; }
+.tab {
+  flex: 1; background: none; border: none; border-bottom: 3px solid transparent; font: inherit;
+  color: var(--muted); text-align: left; padding: .8rem .6rem; cursor: pointer;
+}
+.tab small { display: block; font-size: .7rem; text-transform: uppercase; letter-spacing: .05em; }
+.tab b { font-size: 1rem; }
+.tab[aria-selected="true"] { color: var(--c); border-bottom-color: var(--c); }
+.panel {
+  border: 1px solid var(--c); border-radius: var(--radius); padding: 1.25rem; margin: 1.5rem 0;
+  display: grid; gap: 1rem;
+}
+.panel[hidden] { display: none; }
+.panel h2 { margin: 0 0 .5rem; font-size: 1.3rem; }
+.meta { display: flex; gap: 1.5rem; font-size: .9rem; }
+.meta small { display: block; color: var(--muted); text-transform: uppercase; font-size: .7rem; }
+.marks { list-style: none; padding: 0; margin: 0; }
+.marks li { padding: .3rem 0 .3rem 1.6rem; position: relative; }
+.marks li::before { position: absolute; left: 0; color: var(--c); font-weight: 700; }
+.no li::before { content: "✗"; }
+.yes li::before { content: "✓"; }
+.closing {
+  background: var(--surface-2); border-radius: var(--radius); text-align: center;
+  padding: 2rem 1.25rem; margin: 0 0 3rem;
+}
+@media (min-width: 720px) {
+  .hero-art { max-width: 15rem; }
+  .hero-band { padding: 4.5rem 2rem 5rem; }
+  .panel { grid-template-columns: 1.2fr 1fr; padding: 2rem; }
+  .tab { padding: 1rem; }
+}

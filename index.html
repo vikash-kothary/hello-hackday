@@ -3,73 +3,76 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>hello-hackday</title>
+<title>Gingerbread House</title>
 <link rel="stylesheet" href="theme/theme.css">
+<link rel="stylesheet" href="landing.css">
 </head>
 <body>
+<header class="site-header"><div class="wrap bar">
+<a class="brand" href="index.html">Gingerbread <span>House</span></a>
+<nav aria-label="Product">
+<span aria-current="page">Home</span>
+<a href="docs/index.html">PRD</a>
+<a href="app/index.html">App</a>
+</nav>
+</div></header>
+<section class="hero-band">
+<img class="hero-art" src="gingerbread.svg" alt="" width="300" height="240">
+<span class="badge">A festive first-home saver from Customer First Bank</span>
+<h1>Get the keys without the money shock.
+<span>Live like a homeowner before you are one.</span></h1>
+<p class="lead">Each month, put away the gap between your rent and your future mortgage. By
+moving day the payment already feels normal, your deposit has grown, and you have a year of proof
+for a lender.</p>
+<p class="actions"><a class="btn" href="app/index.html">Open the app</a></p>
+</section>
 <main class="wrap">
-<h1>hello-hackday</h1>
-<p class="lead">This app is locked. Enter the six-word passphrase you were given.</p>
-<form id="gate" autocomplete="off">
-<label for="passphrase">Passphrase</label>
-<input id="passphrase" type="password" name="passphrase" required autocapitalize="none"
-  autocorrect="off" spellcheck="false">
-<p class="actions"><button class="btn" type="submit">Unlock</button></p>
-<p id="gate-note" role="status"></p>
-</form>
-<script id="payload" type="application/json">{"v":1,"iter":600000,"salt":"RBa2fKUufubJGAlnoMlihw==","iv":"nDGBuDSW8Xuyw78m","data":"I4VoyNxXPuh5p91b56eL22xoxam5XLpfrxeSBQFtTclHPqFMh8EuQmba3Vo6k2ToP9A+Kp1Vx3Xoz9GvrgLmficRX4kGSlFYPrOxN1+9sHbBCmrFC3Q29VGFJNY4sP5I1DlJt5HLL2moQwnjyMViEnfzXVM3E0mVXtQfSzWAspzA7zN+58dfZZipLfK1eOBqAbmxnG6B3AeqwVkIPe8h9Lj2KOZiR/CUobPPenaUxVYmgTb5eB3timPCGASddjRZnrc6Q+xRRc8jV4qURwb6QFHf4iYurNB6D+d0Ok0THO/oX/UrKUvRigXsZNh1e1YDJ1/RSr/ExlA2CVnrtIwqGkbxoBqThoUE9Aa2tFiz7taMQDhl5O8oI5FcSluzBpqUVA/gCGQq4iiW7h0MLbUG0m/9IcltL/J8ZHHuqZ8d4QZNWkzwkKJTfQBrQFZiHemPjymj5SCGZdzBrTXIYdG/kSEHOEMqGwdzbv1+WEayaXWOzhN70FoS4wmNU/pfkMgtbOyKAVuJNWQs4gTj9sgAaEe58bH1VNlXAb28Eu7YL3ErjSkzhNUkTSx3hrS8s7RcAWpBjkMhtBYyYxLVk8JLm7wbwVpa5d0yhcEj9OLwLxbvleUNf/IhZaVvUSFzn5AZY9eUrZZKVZc4+AjQqQReLuA5FyvT3ztKv+97NlLNmGi7vJRFYtNU9jcAft97owimnDxrw8P6Z7Bi9Ikt0aHS0gsjrLnFFVLG3wETCcKBFjUPPJRMHaSAiv8dCAJI9zYSU465Cp/RFjOa+N+jax1YnxL/ZSwzxQh+lVDF51nkdzG82un3NQ4yqCHhYRXg7chnrkS9vDc+vGq/4mkNQELf0ScU6Zn5YLjNToS7595Hp/F+GW0Y23ClThMgb9SN5ZO9fdz9zWmcxtwDcEqoZfJ6giv+o8PvBgaQgnRpTzy75zOD2u8fAzuwIgPoGZDLiZV9RY3LEj5e1X4paYhA3HgaYVjr+1bsK2HJiCf6I9thAiBI20viCz0oTaFcxtZnbYcrtgPVBSgojGmcRmqzwy/d0+drL5OiIlqjYSJkHdb7mamB7XMJslX3zXN+01EyLKECiu3DD6ZfMOGXBaR+8ldozYEdX0S9t1aHHBkM/ZuiyW2Yn2VmSkhW4gUp5Omu9PQxclsfttoA2VZNsTwsDY+f6IAkGhPPR3IEOCaITKmhDN87L3vxlp/iuWzg6r9R2tUf6Xo8K3955ZudieIn87ruiMHjnRIsFxPOD9M5dDyqBPu18OkYH0J3f9sqGD8gozd9uM+WA/xJxuAEXx1uR6cmuRM1qAxK1bvx5mq5lkrrujQYjWtBVnKIX5htxz8EU78qMp5y9VtKzPYM5Z9MPyly8SanXV4VI3NkERk4E18HWkqhjv37BLWFFXkD3gcZMKWhsF9H3jw6BcqyA+byemDloFKeuOii+fZzvxCAPDXpAi1NdTG5xCSqHRgnjTxWJOcmzv70lxGw"}</script>
-<script>
-(() => {
-  const form = document.getElementById("gate");
-  const note = document.getElementById("gate-note");
-  const payload = JSON.parse(document.getElementById("payload").textContent);
-  const bytes = (text) => Uint8Array.from(atob(text), (c) => c.charCodeAt(0));
-  const keyFrom = async (phrase) => {
-    const material = await crypto.subtle.importKey(
-      "raw", new TextEncoder().encode(phrase), "PBKDF2", false, ["deriveKey"]);
-    return crypto.subtle.deriveKey(
-      { name: "PBKDF2", salt: bytes(payload.salt), iterations: payload.iter, hash: "SHA-256" },
-      material, { name: "AES-GCM", length: 256 }, false, ["decrypt"]);
-  };
-  const open = async (key) => new TextDecoder().decode(await crypto.subtle.decrypt(
-    { name: "AES-GCM", iv: bytes(payload.iv) }, key, bytes(payload.data)));
-  const db = () => new Promise((resolve, reject) => {
-    const request = indexedDB.open("hackday-gate", 1);
-    request.onupgradeneeded = () => request.result.createObjectStore("keys");
-    request.onsuccess = () => resolve(request.result);
-    request.onerror = () => reject(request.error);
-  });
-  const remember = async (key) =>
-    (await db()).transaction("keys", "readwrite").objectStore("keys").put(key, payload.salt);
-  const recall = async () => new Promise(async (resolve) => {
-    const request = (await db()).transaction("keys").objectStore("keys").get(payload.salt);
-    request.onsuccess = () => resolve(request.result);
-    request.onerror = () => resolve(undefined);
-  });
-  const show = (html) => { document.open(); document.write(html); document.close(); };
-  const auto = async () => {
-    try { const key = await recall(); if (key) show(await open(key)); } catch {}
-  };
-  form.addEventListener("submit", async (event) => {
-    event.preventDefault();
-    if (!window.crypto || !crypto.subtle) {
-      note.textContent = "This page needs a secure (https) address to unlock.";
-      return;
-    }
-    note.textContent = "Checking...";
-    const phrase = form.elements.passphrase.value.trim().toLowerCase().split(/\s+/).join(" ");
-    try {
-      const key = await keyFrom(phrase);
-      const html = await open(key);
-      try { await remember(key); } catch {}
-      show(html);
-    } catch {
-      note.textContent = "That passphrase did not work. Check the six words and try again.";
-    }
-  });
-  auto();
-})();
-</script>
+<h2 class="win-title">A win-win: good for people, good for the bank</h2>
+<div class="tabs" role="tablist">
+<button class="tab" role="tab" style="--c: var(--festive)" aria-selected="true"
+ aria-controls="users"><small>For people</small><b>Why users win</b></button>
+<button class="tab" role="tab" style="--c: var(--accent)" aria-selected="false"
+ aria-controls="banks"><small>For the bank</small><b>Why banks win</b></button>
+</div>
+<section class="panel" id="users" role="tabpanel" style="--c: var(--festive)">
+<div><h2>The mortgage stops feeling like a big change.</h2>
+<p>You build the habit of paying your mortgage before you have one. You already pay rent, so
+each month you put away only the gap. By moving day the payment is part of normal life.</p>
+<div class="meta"><div><small>You get</small>A deposit and a habit</div>
+<div><small>It takes</small>Two minutes, then a tap a month</div></div></div>
+<ul class="marks yes"><li>Your monthly repayment, and the gap above your rent</li>
+<li>A deposit that grows towards 15%, with a date to reach it</li>
+<li>Festive rewards that decorate your house as your streak grows</li>
+<li>A year of proof to show a lender, for a better rate</li></ul>
+</section>
+<section class="panel" id="banks" role="tabpanel" style="--c: var(--accent)" hidden>
+<div><h2>First-time buyers who arrive ready, with proof they can pay.</h2>
+<p>A new savings product that meets buyers years before a mortgage. Every month saved is a
+deposit held by the bank and evidence that the customer can afford the loan.</p>
+<div class="meta"><div><small>The bank gets</small>Savers who become borrowers</div>
+<div><small>The evidence</small>Real monthly behaviour</div></div></div>
+<ul class="marks yes"><li>A new product that brings in first-time buyers early</li>
+<li>Repayment data that lowers the risk and cost of lending</li>
+<li>Cheaper acquisition: the mortgage is the next step in an app they use</li>
+<li>Deposits on the balance sheet, and fair outcomes the bank can show</li></ul>
+</section>
+<section class="closing">
+<h2>Want the thinking behind it?</h2>
+<p>The PRD covers the user, the problem, the vision, competitors, personas, journeys, the
+roadmap and the architecture.</p>
+<p class="actions"><a class="btn secondary" href="docs/index.html">Read the PRD</a></p>
+</section>
 </main>
+<footer><div class="wrap">
+<p>Customer First Bank. Every figure is illustrative, not an offer.</p>
+</div></footer>
+<script>
+for (const tab of document.querySelectorAll(".tab")) tab.onclick = () => {
+  for (const t of document.querySelectorAll(".tab")) {
+    t.setAttribute("aria-selected", t === tab);
+    document.getElementById(t.getAttribute("aria-controls")).hidden = t !== tab;
+  }
+};
+</script>
 </body>
 </html>

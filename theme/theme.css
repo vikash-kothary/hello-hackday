@@ -30,15 +30,17 @@ a:focus-visible, .btn:focus-visible, summary:focus-visible { outline: 3px solid 
   outline-offset: 3px; }
 .wrap { max-width: var(--max); margin: 0 auto; padding-inline: 20px; }
 .site-header { border-bottom: 1px solid var(--line); }
-.site-header .bar { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem 2rem;
-  padding-top: .9rem; padding-bottom: .9rem; }
-.brand { font-weight: 600; font-size: 1.05rem; color: var(--text); text-decoration: none; }
+.site-header .bar { display: flex; align-items: center; justify-content: space-between;
+  gap: 1rem; padding-top: .6rem; padding-bottom: .6rem; }
+.brand { font-weight: 600; font-size: .95rem; white-space: nowrap; color: var(--text);
+  text-decoration: none; }
 .brand span { color: var(--accent); font-style: italic; font-weight: 500; }
-nav { display: flex; gap: 1.2rem; }
+nav { display: flex; gap: .9rem; font-size: .95rem; }
 nav a, nav [aria-current] { padding: .4rem 0; color: var(--text); text-decoration: none; }
 nav a:hover { color: var(--accent); }
 nav [aria-current] { font-weight: 600; border-bottom: 2px solid var(--accent); }
-main { flex: 1 0 auto; width: 100%; padding-block: 2.5rem 3rem; }
+main { flex: 1 0 auto; width: 100%; padding-block: 1.25rem 2rem; }
+@media (min-width: 720px) { main { padding-block: 2.5rem 3rem; } }
 h1 { font-size: clamp(2.2rem, 6vw, 4rem); font-weight: 500; line-height: 1.05;
   letter-spacing: -.03em; margin: 0 0 1rem; }
 h2 { font-size: clamp(1.7rem, 3.6vw, 2.5rem); font-weight: 500; line-height: 1.15;
@@ -63,9 +65,16 @@ input { font: inherit; width: 100%; max-width: 24rem; padding: .7rem 1.1rem; col
 section { margin-top: 1.5rem; }
 code, pre { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: .92em; }
 pre { overflow-x: auto; background: var(--surface); padding: 1rem; border-radius: var(--radius); }
-table { border-collapse: collapse; }
+table { border-collapse: collapse; display: block; max-width: 100%; overflow-x: auto; }
 th, td { border: 1px solid var(--line); padding: .4rem .7rem; text-align: left; }
 img { max-width: 100%; height: auto; }
 footer { border-top: 1px solid var(--line); color: var(--muted); font-size: .88rem;
   padding: 2rem 0 3rem; }
 @media (prefers-reduced-motion: reduce) { .btn:hover { transform: none; } }
+/* A PRD paragraph that opens in bold (a user story, or the summary) is a card, with its list. */
+#prd p:has(> strong:first-child) {
+  background: var(--surface); border-left: 4px solid var(--festive); margin: 1.5rem 0 0;
+  padding: .8rem 1rem; border-radius: 0 var(--radius) 0 0; }
+#prd p:has(> strong:first-child) + ul {
+  background: var(--surface); border-left: 4px solid var(--festive); margin: 0 0 1.5rem;
+  padding: .2rem 1rem .8rem 2.2rem; border-radius: 0 0 var(--radius) 0; }
