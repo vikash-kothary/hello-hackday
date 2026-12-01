@@ -11,7 +11,7 @@
 <a class="brand" href="../index.html">Gingerbread <span>House</span></a>
 <nav aria-label="Product">
 <a href="../index.html">Home</a>
-<span aria-current="page">PRD</span>
+<span aria-current="page">Docs</span>
 <a href="../app/index.html">App</a>
 </nav>
 </div></header>
@@ -45,7 +45,8 @@ or if they can pay it for 25 years. Calculators give one number, then stop.</li>
 committed spending and a stress test (FCA MCOB 11.6). A first-time buyer has no record of a
 mortgage payment, so the lender must use a forecast, not behaviour.</li>
 <li><strong>Banks pay to meet buyers late.</strong> About 87% of mortgage lending goes through brokers, and a
-lender pays about 0.35% to 0.4% of the loan to the broker (<a href="https://salarytax.uk/professions/mortgage-broker">IMLA forecast</a>).
+lender pays about 0.35% to 0.4% of the loan to the broker (IMLA forecast,
+<a href="https://salarytax.uk/professions/mortgage-broker">via salarytax.uk</a>).
 The bank usually meets the buyer only at the application.</li>
 </ol>
 <h3 id="prd-goals">Goals</h3>
@@ -599,7 +600,7 @@ into the pot, clearing red flags, and saving as a couple.</li>
 <li>AC-6.3 Given an action, when the bank pushes &quot;Send&quot;, then the user sees it as a message.</li>
 </ul>
 <h4>Main user flow</h4>
-<pre><code class="language-text">Landing → Demo (8 slides) → Build house (6 questions) → About you (4 questions)
+<pre><code class="language-text">Landing → Story (9 slides) → Build house (6 questions) → About you (4 questions)
         → Plan → Save (road map, messages) ⇄ Progress ⇄ Coach ⇄ Plan ⇄ Details
 Bank:   Customers → one view: profile, accounts, signals, decision, actions → Issue offer
 </code></pre>
@@ -900,7 +901,7 @@ Bank:   Customers → one view: profile, accounts, signals, decision, actions �
 <td data-label="Status">Later</td>
 </tr>
 </tbody></table>
-<h4>4.5 Demo and site</h4>
+<h4>4.5 Story, video and site</h4>
 <table>
 <thead>
 <tr>
@@ -912,7 +913,7 @@ Bank:   Customers → one view: profile, accounts, signals, decision, actions �
 </thead>
 <tbody><tr>
 <td data-label="ID">DEM-01</td>
-<td data-label="Requirement">A demo of eight slides, from the landing page&#39;s main button</td>
+<td data-label="Requirement">A nine-slide story, from &quot;Read the story&quot; in the landing page&#39;s last box</td>
 <td data-label="Priority">Must</td>
 <td data-label="Status">Done</td>
 </tr>
@@ -925,6 +926,18 @@ Bank:   Customers → one view: profile, accounts, signals, decision, actions �
 <tr>
 <td data-label="ID">DEM-03</td>
 <td data-label="Requirement">The landing page, the PRD and the app are one push from each other</td>
+<td data-label="Priority">Must</td>
+<td data-label="Status">Done</td>
+</tr>
+<tr>
+<td data-label="ID">DEM-04</td>
+<td data-label="Requirement">A 70-second video on the landing page, played from the hero&#39;s main button</td>
+<td data-label="Priority">Must</td>
+<td data-label="Status">Done</td>
+</tr>
+<tr>
+<td data-label="ID">DEM-05</td>
+<td data-label="Requirement">One User/Bank switch on the landing page, the docs and the app</td>
 <td data-label="Priority">Must</td>
 <td data-label="Status">Done</td>
 </tr>
@@ -1267,11 +1280,12 @@ says &quot;not a final mortgage offer&quot;.</li>
 <p>Each screen has four versions. <strong>A</strong> is built now. <strong>B</strong>, <strong>C</strong> and <strong>D</strong> are design options from
 the ideate stage. An independent reviewer scored all four (see 7.11); pick one, then we build it.</p>
 <h4>7.1 Landing page</h4>
-<p><strong>A. Problem-led hero (built).</strong> Headline from the renter&#39;s view, the house, &quot;Watch the demo&quot;,
-then two tabs: why users win and why banks win.</p>
+<p><strong>A. Problem-led hero (built).</strong> Headline from the renter&#39;s view, the house, &quot;Watch the video&quot;
+(the showcase), then two tabs: why users win and why banks win. &quot;Read the story&quot; sits with
+&quot;Read the docs&quot; in the closing box, so the video is the one &quot;demo&quot;.</p>
 <pre><code class="language-text">[ badge ]  Get the keys without the money shock.   [house]
            Live like a homeowner before you are one.
-           [Watch the demo] [Open the app]
+           [Watch the video] [Open the app]
 [Why users win | Why banks win]  → ✓ points
 </code></pre>
 <p>Trade-off: clear story, but the bank case is one tap away.</p>
@@ -1293,10 +1307,10 @@ bank. Each panel animates as it scrolls in.</p>
 <pre><code class="language-text">[ I&#39;m saving for a home → ]  [ I&#39;m a bank → ]
 </code></pre>
 <p>Trade-off: each audience gets its own path, but the win-win link is weaker.</p>
-<h4>7.2 Demo presentation</h4>
-<p><strong>A. Eight slides (built).</strong> Problem, options, insight, how it works, why users win, why banks
+<h4>7.2 The story (slides)</h4>
+<p><strong>A. Nine slides (built).</strong> Problem, options, insight, how it works, why users win, why banks
 win, then &quot;Build my dream house&quot;. Text left, picture right; arrows and dots.</p>
-<pre><code class="language-text">2 / 8                      Skip the demo
+<pre><code class="language-text">2 / 9                      Skip the story
 THE PROBLEM
 A first mortgage is a cliff edge.   [4.5x] [25 yrs]
 • ... • ...          ● ○ ○ ○     [Back] [Next]
@@ -2106,6 +2120,7 @@ static export is no longer enough and the hosting choice must be reopened.</p>
   mark();
 })();
 </script>
+<script src="../persona.js" defer></script>
 <p class="actions">
 <a class="btn" href="../app/index.html">Open the app</a>
 </p>

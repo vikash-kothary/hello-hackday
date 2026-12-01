@@ -12,7 +12,7 @@
 <a class="brand" href="index.html">Gingerbread <span>House</span></a>
 <nav aria-label="Product">
 <span aria-current="page">Home</span>
-<a href="docs/index.html">PRD</a>
+<a href="docs/index.html">Docs</a>
 <a href="app/index.html">App</a>
 </nav>
 </div></header>
@@ -24,8 +24,16 @@
 <p class="lead">Each month, put away the gap between your rent and your future mortgage. By
 moving day the payment already feels normal, your deposit has grown, and you have a year of proof
 for a lender.</p>
-<p class="actions"><a class="btn" href="app/index.html#demo">Watch the demo</a>
+<p class="actions"><a class="btn" href="#showcase">Watch the video</a>
 <a class="btn secondary" href="app/index.html">Open the app</a></p>
+</section>
+<section class="showcase wrap" id="showcase" aria-labelledby="showcase-title">
+<h2 id="showcase-title">See it in 70 seconds</h2>
+<video src="showcase.mp4" poster="showcase.jpg" controls controlslist="nofullscreen"
+ playsinline preload="metadata" width="1920" height="1080">The showcase video: the problem,
+the idea, the app and the bank's view.</video>
+<p class="actions"><button class="btn secondary full" type="button"
+ aria-pressed="false">Full screen</button></p>
 </section>
 <main class="wrap">
 <h2 class="win-title">A win-win: good for people, good for the bank</h2>
@@ -59,9 +67,10 @@ deposit held by the bank and evidence that the customer can afford the loan.</p>
 </section>
 <section class="closing">
 <h2>Want the thinking behind it?</h2>
-<p>The PRD covers the user, the problem, the vision, competitors, personas, journeys, the
-roadmap and the architecture.</p>
-<p class="actions"><a class="btn secondary" href="docs/index.html">Read the PRD</a></p>
+<p>The story makes the case in nine slides, then lets you build your own plan. The docs cover
+the business case, how underwriting works, the journeys, the requirements and the design record.</p>
+<p class="actions"><a class="btn" href="app/index.html#demo">Read the story</a>
+<a class="btn secondary" href="docs/index.html">Read the docs</a></p>
 </section>
 </main>
 <footer><div class="wrap">
@@ -75,5 +84,7 @@ for (const tab of document.querySelectorAll(".tab")) tab.onclick = () => {
   }
 };
 </script>
+<script src="persona.js" defer></script>
+<script src="showcase.js" defer></script>
 </body>
 </html>

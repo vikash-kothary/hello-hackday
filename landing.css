@@ -14,6 +14,19 @@
 .hero-band .actions, .closing .actions { justify-content: center; text-align: center; }
 .hero-band p, .closing p { margin-inline: auto; }
 .tab { display: flex; flex-direction: column; justify-content: flex-start; }
+.showcase { margin-top: 2rem; }
+.showcase h2 { text-align: center; font-size: 1.5rem; margin: 0 0 1rem; }
+.showcase video { display: block; width: 100%; height: auto; border-radius: var(--radius);
+  border: 1px solid var(--line); background: var(--surface); }
+.showcase .actions { justify-content: flex-end; margin: .75rem 0 0; }
+/* Full screen: the video fills the window, even where true full screen is not allowed. */
+.showcase.is-full { position: fixed; inset: 0; z-index: 100; max-width: none; margin: 0;
+  padding: 0; background: #000; display: grid; place-items: center; }
+.showcase.is-full h2 { display: none; }
+body:has(.showcase.is-full) { overflow: hidden; }
+.showcase.is-full video { width: 100%; height: 100%; object-fit: contain; border: 0;
+  border-radius: 0; background: #000; }
+.showcase.is-full .actions { position: absolute; top: 1rem; right: 1rem; margin: 0; }
 .win-title { text-align: center; margin: 2.5rem 0 0; font-size: 1.5rem; }
 .tabs { display: flex; border-bottom: 1px solid var(--line); margin-top: 1rem; }
 .tab {
@@ -33,7 +46,7 @@
 .meta small { display: block; color: var(--muted); text-transform: uppercase; font-size: .75rem; }
 .marks { list-style: none; padding: 0; margin: 0; }
 .marks li { padding: .3rem 0 .3rem 1.6rem; position: relative; }
-.marks li::before { position: absolute; left: 0; color: var(--c); font-weight: 700; }
+.marks li::before { position: absolute; left: 0; color: var(--c); font-weight: 600; }
 .no li::before { content: "✗"; }
 .yes li::before { content: "✓"; }
 .closing {
