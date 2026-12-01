@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>hello-hackday</title>
-<style>body{font:1.1rem/1.6 system-ui,sans-serif;margin:0;padding:1.5rem;max-width:32rem}label{display:block;font-weight:600;margin-bottom:.4rem}input{font:inherit;width:100%;padding:.7rem;box-sizing:border-box}.btn{font:inherit;padding:.7rem 1.2rem;margin-top:1rem;cursor:pointer}</style>
+<link rel="stylesheet" href="theme/theme.css">
 </head>
 <body>
-<main>
+<main class="wrap">
 <h1>hello-hackday</h1>
 <p class="lead">This app is locked. Enter the six-word passphrase you were given.</p>
 <form id="gate" autocomplete="off">
@@ -17,22 +17,38 @@
 <p class="actions"><button class="btn" type="submit">Unlock</button></p>
 <p id="gate-note" role="status"></p>
 </form>
-<script id="payload" type="application/json">{"v":1,"iter":600000,"salt":"piY8r8nzIOydLqpZ2MRKOw==","iv":"iHkbJXi3KhVy/E1k","data":"TGiWwtMvabH7WeqxjWbnwq8ndyhPkMosg0XwoffgMYJy7KjrLVimlbVdbOUdGnLuV+IeS76EJFeUQATkTPfgvDFmJpkNqnsIWEIVlX0KDhg4Ur/yk3+cHjWDjDNXMDKMH9gftljKgt28qyY9HeOS+NG0S4v6F4K5PVYOe83Wk4t39ffS4V9RCmoQTqCfocxq7c2RMzwpRb46r9gARNCGOPqFKpTDmgg9l/RjhfGPRGaUfZ31Ua8b3A/FBuI4SVkQE6irne+dWuJmMkbzE2pwJbInP86z2uxx/rN520xX2tI+i50Oq3eEnauTiaklurf/IzOyYXJWwWMyi4jUPOlGhNm5U295ELkvjSX8F56WBkPmMG2OVHcOURwPTmDzmLyNnXCsGmgtGMOs4042FeIJV+7aiuexUwAzPvmJ1f8SA/v7r059ZC2Hrdm38IOq2lmbqYC5DyMQE5d787yTsVwHCMZ+T0ATHsBDKAwHud06RXiF+qrgTNckUTdn5gqGaojmvUtyXtITKGCujR1dZN0ALRCGVdpfXTU7R/NNDokIofBkqCn5D4N8kDtwZr2MBHq0o3D60/JNWvisMLBWhyeVhB9MaPbZ67fxi7z62Wt7woja0csvbapg+OvGR14TsIy2kOW3ZduVf9g3TvWfkSZ7vjqmU4krpMMVbYUvHWmihgo8IDrx5hmmGCO4VvHzOCt85CHwfcqKrnypfF+8dJUzOui6kQckMN9B8JGxycV3Yae1RzkPOFO+18RqsM3vPzZzMf0Pt/OtgwI9d9iLxJnLWiuR2k5luozHu5q/1j9rCQliw1FuyJLCvQpzogeVKWoNM0sIA8zl2UY7apOzsmbNqD/XfGz+KZiR5bUAJ9XJHojeFIA18cA2398ryxHMoPnJu35UYSF8gjwBpBOc/OYrM/BOSPQ9Eks8R5u8jpgGtQC2cEVes1nFehe3eJzcT0+SHGbzqKfKhNH+J21y8h5xWKmGpN2ikVKymN2uJreZ9TXWyr7Xu2CziP8eGTtOruIsISgs6xsTrsFGATdj7A+/i9ieF8QmLwbwaiDhBXeEsb7PY/INOYHi/sFJHcTn5NEbYogjfY491cFVPA2/82tBTrIbH3MXQpC2mbGfOg6RI3TXf3Flq/04akMemOCG1he6vsG9MKjRiduHvX/lo6fQn+vEU2cXhW45oXn4VFkPF7BLYcfYjH1OwH9yoXqFV8P3kQbaZyi5ZircP5TA+5zPVtrmRGKzJmislz2E4mK2MfRf9WnUdcphJWHzdycle3Keh80WNWc9jo7+uvTSck4gvofU8D/VDxg0MrRi2cokaIxxBy7Bav1xNYL5NHDyPcY5quzMgHMfveY21ADqlnN/kgn7JZqARjldevW1sMwvhMkz9M+4t63eEu4/rwCPY8ZJJYDXl9ZmrT2byEE6GY6lALd6qEfeDElIwFa8Om9h4A3fE5kBpzRnzKzzXwvxdouFmhs5Z8Jkwv3Pptss54Yqt8wJCo0eBzSJrB+wlh2PK+ZxJ+KVVjfk9UKNQfdxRvP46aP0oyIXH+Aucf/diR8TDSDyw2fYEr9ErWWKewj63Osh+QKkrdAvR2iBZFo+PHiY8K8SOMTRgngZtCF0b7RwyKklUW8PS4YtJULaMSqxAOtGWB1oDJzUzgIvjol/37KaOl0BxJr1jKlHPeHsWxYbw5KsRceaJKDgCI59jBrsAwyoMaIQ6YX6kaesm7/F6IMxst4zhozSfQ6lVwfxeV9kYCkxGFAT0noDERmqjs/n"}</script>
+<script id="payload" type="application/json">{"v":1,"iter":600000,"salt":"RBa2fKUufubJGAlnoMlihw==","iv":"nDGBuDSW8Xuyw78m","data":"I4VoyNxXPuh5p91b56eL22xoxam5XLpfrxeSBQFtTclHPqFMh8EuQmba3Vo6k2ToP9A+Kp1Vx3Xoz9GvrgLmficRX4kGSlFYPrOxN1+9sHbBCmrFC3Q29VGFJNY4sP5I1DlJt5HLL2moQwnjyMViEnfzXVM3E0mVXtQfSzWAspzA7zN+58dfZZipLfK1eOBqAbmxnG6B3AeqwVkIPe8h9Lj2KOZiR/CUobPPenaUxVYmgTb5eB3timPCGASddjRZnrc6Q+xRRc8jV4qURwb6QFHf4iYurNB6D+d0Ok0THO/oX/UrKUvRigXsZNh1e1YDJ1/RSr/ExlA2CVnrtIwqGkbxoBqThoUE9Aa2tFiz7taMQDhl5O8oI5FcSluzBpqUVA/gCGQq4iiW7h0MLbUG0m/9IcltL/J8ZHHuqZ8d4QZNWkzwkKJTfQBrQFZiHemPjymj5SCGZdzBrTXIYdG/kSEHOEMqGwdzbv1+WEayaXWOzhN70FoS4wmNU/pfkMgtbOyKAVuJNWQs4gTj9sgAaEe58bH1VNlXAb28Eu7YL3ErjSkzhNUkTSx3hrS8s7RcAWpBjkMhtBYyYxLVk8JLm7wbwVpa5d0yhcEj9OLwLxbvleUNf/IhZaVvUSFzn5AZY9eUrZZKVZc4+AjQqQReLuA5FyvT3ztKv+97NlLNmGi7vJRFYtNU9jcAft97owimnDxrw8P6Z7Bi9Ikt0aHS0gsjrLnFFVLG3wETCcKBFjUPPJRMHaSAiv8dCAJI9zYSU465Cp/RFjOa+N+jax1YnxL/ZSwzxQh+lVDF51nkdzG82un3NQ4yqCHhYRXg7chnrkS9vDc+vGq/4mkNQELf0ScU6Zn5YLjNToS7595Hp/F+GW0Y23ClThMgb9SN5ZO9fdz9zWmcxtwDcEqoZfJ6giv+o8PvBgaQgnRpTzy75zOD2u8fAzuwIgPoGZDLiZV9RY3LEj5e1X4paYhA3HgaYVjr+1bsK2HJiCf6I9thAiBI20viCz0oTaFcxtZnbYcrtgPVBSgojGmcRmqzwy/d0+drL5OiIlqjYSJkHdb7mamB7XMJslX3zXN+01EyLKECiu3DD6ZfMOGXBaR+8ldozYEdX0S9t1aHHBkM/ZuiyW2Yn2VmSkhW4gUp5Omu9PQxclsfttoA2VZNsTwsDY+f6IAkGhPPR3IEOCaITKmhDN87L3vxlp/iuWzg6r9R2tUf6Xo8K3955ZudieIn87ruiMHjnRIsFxPOD9M5dDyqBPu18OkYH0J3f9sqGD8gozd9uM+WA/xJxuAEXx1uR6cmuRM1qAxK1bvx5mq5lkrrujQYjWtBVnKIX5htxz8EU78qMp5y9VtKzPYM5Z9MPyly8SanXV4VI3NkERk4E18HWkqhjv37BLWFFXkD3gcZMKWhsF9H3jw6BcqyA+byemDloFKeuOii+fZzvxCAPDXpAi1NdTG5xCSqHRgnjTxWJOcmzv70lxGw"}</script>
 <script>
 (() => {
   const form = document.getElementById("gate");
   const note = document.getElementById("gate-note");
   const payload = JSON.parse(document.getElementById("payload").textContent);
   const bytes = (text) => Uint8Array.from(atob(text), (c) => c.charCodeAt(0));
-  const open = async (phrase) => {
+  const keyFrom = async (phrase) => {
     const material = await crypto.subtle.importKey(
       "raw", new TextEncoder().encode(phrase), "PBKDF2", false, ["deriveKey"]);
-    const key = await crypto.subtle.deriveKey(
+    return crypto.subtle.deriveKey(
       { name: "PBKDF2", salt: bytes(payload.salt), iterations: payload.iter, hash: "SHA-256" },
       material, { name: "AES-GCM", length: 256 }, false, ["decrypt"]);
-    const plain = await crypto.subtle.decrypt(
-      { name: "AES-GCM", iv: bytes(payload.iv) }, key, bytes(payload.data));
-    return new TextDecoder().decode(plain);
+  };
+  const open = async (key) => new TextDecoder().decode(await crypto.subtle.decrypt(
+    { name: "AES-GCM", iv: bytes(payload.iv) }, key, bytes(payload.data)));
+  const db = () => new Promise((resolve, reject) => {
+    const request = indexedDB.open("hackday-gate", 1);
+    request.onupgradeneeded = () => request.result.createObjectStore("keys");
+    request.onsuccess = () => resolve(request.result);
+    request.onerror = () => reject(request.error);
+  });
+  const remember = async (key) =>
+    (await db()).transaction("keys", "readwrite").objectStore("keys").put(key, payload.salt);
+  const recall = async () => new Promise(async (resolve) => {
+    const request = (await db()).transaction("keys").objectStore("keys").get(payload.salt);
+    request.onsuccess = () => resolve(request.result);
+    request.onerror = () => resolve(undefined);
+  });
+  const show = (html) => { document.open(); document.write(html); document.close(); };
+  const auto = async () => {
+    try { const key = await recall(); if (key) show(await open(key)); } catch {}
   };
   form.addEventListener("submit", async (event) => {
     event.preventDefault();
@@ -43,14 +59,15 @@
     note.textContent = "Checking...";
     const phrase = form.elements.passphrase.value.trim().toLowerCase().split(/\s+/).join(" ");
     try {
-      const html = await open(phrase);
-      document.open();
-      document.write(html);
-      document.close();
+      const key = await keyFrom(phrase);
+      const html = await open(key);
+      try { await remember(key); } catch {}
+      show(html);
     } catch {
       note.textContent = "That passphrase did not work. Check the six words and try again.";
     }
   });
+  auto();
 })();
 </script>
 </main>
